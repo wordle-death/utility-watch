@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261123861": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 1.0,
-   "customer_hours_observed": 37.989444444444445,
-   "customers": 38,
-   "etr": null,
-   "first_seen": "2026-11-28T18:49:23Z",
-   "id": "261123861",
-   "in_progress_first_seen": "2026-11-28T18:49:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-11-28T19:49:22Z",
-   "lat": 33.452520769584694,
-   "lon": -111.8160543332385,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 38,
-   "pending": false,
-   "places": [
-    "N MESA  DR TO N STAPLEY  DR AND E LEHI  RD TO E MCLELLAN  RD"
-   ],
-   "planned": false,
-   "start": "2026-11-28T18:47:51Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261123038": "2026-11-22T05:49:23Z",
   "261123058": "2026-11-22T00:34:22Z",
@@ -94,6 +67,7 @@
   "261123765": "2026-11-27T13:49:25Z",
   "261123769": "2026-11-27T16:04:23Z",
   "261123830": "2026-11-28T09:19:24Z",
-  "261123831": "2026-11-28T10:34:23Z"
+  "261123831": "2026-11-28T10:34:23Z",
+  "261123861": "2026-11-28T20:04:23Z"
  }
 }
