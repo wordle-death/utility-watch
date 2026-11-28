@@ -4,14 +4,14 @@
   "261123861": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 1.0,
-   "customer_hours_observed": 9.5,
+   "customer_hours_observed": 19.052777777777777,
    "customers": 38,
    "etr": null,
    "first_seen": "2026-11-28T18:49:23Z",
    "id": "261123861",
    "in_progress_first_seen": "2026-11-28T18:49:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-28T19:04:23Z",
+   "last_seen": "2026-11-28T19:19:28Z",
    "lat": 33.452520769584694,
    "lon": -111.8160543332385,
    "max_gap_minutes": 15,
@@ -29,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261123013": "2026-11-21T19:04:31Z",
   "261123038": "2026-11-22T05:49:23Z",
   "261123058": "2026-11-22T00:34:22Z",
   "261123074": "2026-11-22T05:49:23Z",
