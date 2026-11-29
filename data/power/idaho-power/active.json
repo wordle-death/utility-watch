@@ -2,19 +2,19 @@
  "empty_streak": 0,
  "events": {
   "2600002842": {
-   "cause": "Under Investigation",
+   "cause": "Object In Line",
    "customer_hours_before_first_seen": 7.8,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 6.72,
    "customers": 27,
    "etr": "2026-11-30T00:00:00Z",
    "first_seen": "2026-11-29T22:34:29Z",
    "id": "2600002842",
    "in_progress_first_seen": "2026-11-29T22:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-29T22:34:29Z",
+   "last_seen": "2026-11-29T22:49:25Z",
    "lat": 43.58119676,
    "lon": -116.25253589,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 27,
    "pending": false,
@@ -24,10 +24,38 @@
    "planned": false,
    "start": "2026-11-29T22:17:07Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On the Way",
    "zips": [
     "83705",
     "83709"
+   ]
+  },
+  "2600002843": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 14.1,
+   "customer_hours_observed": 0.0,
+   "customers": 28,
+   "etr": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-11-29T22:49:25Z",
+   "id": "2600002843",
+   "in_progress_first_seen": "2026-11-29T22:49:25Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-11-29T22:49:25Z",
+   "lat": 43.54721724,
+   "lon": -116.76092702,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 28,
+   "pending": false,
+   "places": [
+    "CALDWELL"
+   ],
+   "planned": false,
+   "start": "2026-11-29T22:19:15Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83607"
    ]
   }
  },
