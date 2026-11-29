@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261123881": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-11-29T01:04:22Z",
+   "id": "261123881",
+   "in_progress_first_seen": "2026-11-29T01:04:22Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-11-29T01:04:22Z",
+   "lat": 33.5211512127606,
+   "lon": -112.134884447706,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [
+    "N 39TH  AVE TO N 31ST  AVE AND W BETHANY HOME  RD TO W MISSOURI  AVE"
+   ],
+   "planned": true,
+   "start": "2026-11-29T00:58:18Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261123038": "2026-11-22T05:49:23Z",
   "261123074": "2026-11-22T05:49:23Z",
