@@ -1,38 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600002836": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 22.9,
-   "customer_hours_observed": 133.4752777777778,
-   "customers": 89,
-   "etr": "2026-11-29T21:00:00Z",
-   "first_seen": "2026-11-29T18:49:23Z",
-   "id": "2600002836",
-   "in_progress_first_seen": "2026-11-29T18:49:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-11-29T20:19:22Z",
-   "lat": 43.59276206,
-   "lon": -116.67569436,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 89,
-   "pending": false,
-   "places": [
-    "CALDWELL",
-    "NAMPA"
-   ],
-   "planned": false,
-   "start": "2026-11-29T18:33:56Z",
-   "start_basis": "reported",
-   "status": "On the Way",
-   "zips": [
-    "83607",
-    "83651",
-    "83686"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600001857": "2026-11-24T22:34:25Z",
   "2600001874": "2026-11-24T19:49:23Z",
@@ -94,6 +62,7 @@
   "2600002778": "2026-11-28T23:34:21Z",
   "2600002822": "2026-11-29T12:04:31Z",
   "2600002829": "2026-11-29T16:04:26Z",
-  "2600002834": "2026-11-29T19:34:26Z"
+  "2600002834": "2026-11-29T19:34:26Z",
+  "2600002836": "2026-11-29T20:34:22Z"
  }
 }
