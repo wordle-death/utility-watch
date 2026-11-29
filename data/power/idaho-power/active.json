@@ -4,14 +4,14 @@
   "2600002842": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 7.8,
-   "customer_hours_observed": 26.955,
+   "customer_hours_observed": 33.705,
    "customers": 27,
    "etr": "2026-11-30T00:00:00Z",
    "first_seen": "2026-11-29T22:34:29Z",
    "id": "2600002842",
    "in_progress_first_seen": "2026-11-29T22:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-29T23:34:23Z",
+   "last_seen": "2026-11-29T23:49:23Z",
    "lat": 43.58119676,
    "lon": -116.25253589,
    "max_gap_minutes": 15,
@@ -30,45 +30,17 @@
     "83709"
    ]
   },
-  "2600002843": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 14.1,
-   "customer_hours_observed": 20.984444444444442,
-   "customers": 28,
-   "etr": "2026-11-30T00:00:00Z",
-   "first_seen": "2026-11-29T22:49:25Z",
-   "id": "2600002843",
-   "in_progress_first_seen": "2026-11-29T22:49:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-11-29T23:34:23Z",
-   "lat": 43.54721724,
-   "lon": -116.76092702,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 28,
-   "pending": false,
-   "places": [
-    "CALDWELL"
-   ],
-   "planned": false,
-   "start": "2026-11-29T22:19:15Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83607"
-   ]
-  },
   "2600002847": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 21.1,
-   "customer_hours_observed": 39.02166666666667,
+   "customer_hours_observed": 58.52166666666667,
    "customers": 78,
    "etr": "2026-11-30T02:00:00Z",
    "first_seen": "2026-11-29T23:04:22Z",
    "id": "2600002847",
    "in_progress_first_seen": "2026-11-29T23:04:22Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-29T23:34:23Z",
+   "last_seen": "2026-11-29T23:49:23Z",
    "lat": 42.45436106,
    "lon": -114.12738413,
    "max_gap_minutes": 15,
@@ -147,6 +119,7 @@
   "2600002822": "2026-11-29T12:04:31Z",
   "2600002829": "2026-11-29T16:04:26Z",
   "2600002834": "2026-11-29T19:34:26Z",
-  "2600002836": "2026-11-29T20:34:22Z"
+  "2600002836": "2026-11-29T20:34:22Z",
+  "2600002843": "2026-11-29T23:49:23Z"
  }
 }
