@@ -1,37 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600002829": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 8.0,
-   "customer_hours_observed": 0.0,
-   "customers": 27,
-   "etr": "2026-11-29T19:00:00Z",
-   "first_seen": "2026-11-29T15:49:24Z",
-   "id": "2600002829",
-   "in_progress_first_seen": "2026-11-29T15:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-11-29T15:49:24Z",
-   "lat": 42.90955462,
-   "lon": -114.96647602,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 27,
-   "pending": false,
-   "places": [
-    "BLISS",
-    "HAGERMAN"
-   ],
-   "planned": false,
-   "start": "2026-11-29T15:31:43Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83314",
-    "83332"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600001857": "2026-11-24T22:34:25Z",
   "2600001874": "2026-11-24T19:49:23Z",
@@ -92,6 +61,7 @@
   "2600002764": "2026-11-28T16:04:24Z",
   "2600002769": "2026-11-28T19:19:28Z",
   "2600002778": "2026-11-28T23:34:21Z",
-  "2600002822": "2026-11-29T12:04:31Z"
+  "2600002822": "2026-11-29T12:04:31Z",
+  "2600002829": "2026-11-29T16:04:26Z"
  }
 }
