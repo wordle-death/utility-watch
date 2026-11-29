@@ -4,14 +4,14 @@
   "261123883": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 297.00000000000006,
+   "customer_hours_observed": 306.02000000000004,
    "customers": 36,
    "etr": null,
    "first_seen": "2026-11-29T01:49:22Z",
    "id": "261123883",
    "in_progress_first_seen": "2026-11-29T01:49:22Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-29T10:04:22Z",
+   "last_seen": "2026-11-29T10:19:24Z",
    "lat": 33.50441499524945,
    "lon": -111.9411392868625,
    "max_gap_minutes": 15,
@@ -29,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261123083": "2026-11-22T10:04:22Z",
   "261123084": "2026-11-22T17:04:23Z",
   "261123084#2": "2026-11-22T17:04:23Z",
   "261123089": "2026-11-22T13:19:28Z",
