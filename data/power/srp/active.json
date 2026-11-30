@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261123979": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 1.5,
+   "customer_hours_observed": 0.0,
+   "customers": 14,
+   "etr": null,
+   "first_seen": "2026-11-30T13:04:23Z",
+   "id": "261123979",
+   "in_progress_first_seen": "2026-11-30T13:04:23Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-11-30T13:04:23Z",
+   "lat": 33.315003955286954,
+   "lon": -111.8600211935775,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 14,
+   "pending": false,
+   "places": [
+    "N ARROWHEAD  DR TO N HARTFORD  ST AND W RAY  RD TO W CHANDLER  BLVD"
+   ],
+   "planned": false,
+   "start": "2026-11-30T12:57:56Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261123152": "2026-11-23T13:49:30Z",
   "261123194": "2026-11-23T17:34:23Z",
