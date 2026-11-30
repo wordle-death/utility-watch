@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261123958": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 2.6,
+   "customer_hours_observed": 0.0,
+   "customers": 11,
+   "etr": null,
+   "first_seen": "2026-11-30T08:19:25Z",
+   "id": "261123958",
+   "in_progress_first_seen": "2026-11-30T08:19:25Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-11-30T08:19:25Z",
+   "lat": 33.582595050647754,
+   "lon": -112.1547957593005,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 11,
+   "pending": false,
+   "places": [
+    "N 47TH  AVE TO N 43RD  AVE AND W CHOLLA  ST TO W MOUNTAIN VIEW  RD"
+   ],
+   "planned": false,
+   "start": "2026-11-30T08:05:25Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261123152": "2026-11-23T13:49:30Z",
   "261123165": "2026-11-23T09:19:23Z",
