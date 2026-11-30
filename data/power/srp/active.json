@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261123971": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 32.9,
-   "customer_hours_observed": 1496.5825,
-   "customers": 1197,
+  "261123977": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
    "etr": null,
-   "first_seen": "2026-11-30T10:34:24Z",
-   "id": "261123971",
-   "in_progress_first_seen": "2026-11-30T10:34:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-11-30T11:49:25Z",
-   "lat": 33.3603447560576,
-   "lon": -111.909421076619,
-   "max_gap_minutes": 15,
+   "first_seen": "2026-11-30T12:04:32Z",
+   "id": "261123977",
+   "in_progress_first_seen": "2026-11-30T12:04:32Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-11-30T12:04:32Z",
+   "lat": 33.4220305733425,
+   "lon": -112.30443335832601,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 1197,
+   "peak_customers": 1,
    "pending": false,
    "places": [
-    "S LAKESHORE  DR TO N PRICE  FWY AND E BASELINE  RD TO E ELLIOT  RD"
+    "S 119TH  AVE TO S 111TH  AVE AND W DURANGO  ST TO W BROADWAY  RD"
    ],
-   "planned": false,
-   "start": "2026-11-30T10:32:45Z",
+   "planned": true,
+   "start": "2026-11-30T11:54:04Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -86,6 +86,7 @@
   "261123932": "2026-11-30T04:34:23Z",
   "261123941": "2026-11-30T02:19:23Z",
   "261123958": "2026-11-30T09:34:25Z",
-  "261123969": "2026-11-30T11:49:25Z"
+  "261123969": "2026-11-30T11:49:25Z",
+  "261123971": "2026-11-30T12:04:32Z"
  }
 }
