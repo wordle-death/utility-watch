@@ -4,14 +4,14 @@
   "2600002333": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 21.3,
-   "customer_hours_observed": 82.38999999999999,
+   "customer_hours_observed": 98.92666666666665,
    "customers": 66,
    "etr": "2026-11-30T22:00:00Z",
    "first_seen": "2026-11-30T17:34:29Z",
    "id": "2600002333",
    "in_progress_first_seen": "2026-11-30T17:34:29Z",
    "kind": "PLANNED",
-   "last_seen": "2026-11-30T18:49:23Z",
+   "last_seen": "2026-11-30T19:04:25Z",
    "lat": 42.86068318,
    "lon": -112.47726163,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600002885": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 50.7,
-   "customer_hours_observed": 63.96444444444445,
+   "customer_hours_observed": 80.0,
    "customers": 64,
    "etr": "2026-11-30T19:30:00Z",
    "first_seen": "2026-11-30T17:49:25Z",
    "id": "2600002885",
    "in_progress_first_seen": "2026-11-30T17:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-30T18:49:23Z",
+   "last_seen": "2026-11-30T19:04:25Z",
    "lat": 43.48895638,
    "lon": -116.64568788,
    "max_gap_minutes": 15,
@@ -60,14 +60,14 @@
   "2600002888": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 2.7,
-   "customer_hours_observed": 2.475,
+   "customer_hours_observed": 4.980555555555556,
    "customers": 10,
    "etr": "2026-11-30T21:00:00Z",
    "first_seen": "2026-11-30T18:34:32Z",
    "id": "2600002888",
    "in_progress_first_seen": "2026-11-30T18:34:32Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-30T18:49:23Z",
+   "last_seen": "2026-11-30T19:04:25Z",
    "lat": 43.46919821,
    "lon": -114.26622745,
    "max_gap_minutes": 15,
@@ -83,6 +83,34 @@
    "status": "On-site",
    "zips": [
     "83313"
+   ]
+  },
+  "2600002896": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 62.6,
+   "customer_hours_observed": 0.0,
+   "customers": 274,
+   "etr": "2026-11-30T22:00:00Z",
+   "first_seen": "2026-11-30T19:04:25Z",
+   "id": "2600002896",
+   "in_progress_first_seen": "2026-11-30T19:04:25Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-11-30T19:04:25Z",
+   "lat": 42.78007668,
+   "lon": -114.8813534,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 274,
+   "pending": false,
+   "places": [
+    "HAGERMAN"
+   ],
+   "planned": false,
+   "start": "2026-11-30T18:50:42Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83332"
    ]
   }
  },
