@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261123932": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 69.4977777777778,
-   "customers": 8,
-   "etr": null,
-   "first_seen": "2026-11-29T23:34:23Z",
-   "id": "261123932",
-   "in_progress_first_seen": "2026-11-29T23:34:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-11-30T04:19:22Z",
-   "lat": 33.3900919953142,
-   "lon": -111.6672077138265,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 29,
-   "pending": false,
-   "places": [
-    "S 72ND  ST TO S HAWES  RD AND E PUEBLO  AVE TO E BASELINE  RD"
-   ],
-   "planned": false,
-   "start": "2026-11-29T23:34:20Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261123134": "2026-11-23T05:19:23Z",
   "261123141": "2026-11-23T05:04:30Z",
@@ -86,6 +59,7 @@
   "261123908#2": "2026-11-30T00:19:30Z",
   "261123909": "2026-11-29T16:34:24Z",
   "261123914": "2026-11-29T18:34:22Z",
+  "261123932": "2026-11-30T04:34:23Z",
   "261123941": "2026-11-30T02:19:23Z"
  }
 }
