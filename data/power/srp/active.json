@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261123978": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.0,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-11-30T12:19:24Z",
-   "id": "261123978",
-   "in_progress_first_seen": "2026-11-30T12:19:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-11-30T12:19:24Z",
-   "lat": 33.4207456815623,
-   "lon": -111.54995995341,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N SAN MARCOS  DR TO N IDAHO  RD AND W TEPEE  ST TO W APACHE  TRL"
-   ],
-   "planned": true,
-   "start": "2026-11-30T12:05:05Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261123152": "2026-11-23T13:49:30Z",
   "261123194": "2026-11-23T17:34:23Z",
@@ -88,6 +61,7 @@
   "261123958": "2026-11-30T09:34:25Z",
   "261123969": "2026-11-30T11:49:25Z",
   "261123971": "2026-11-30T12:04:32Z",
-  "261123977": "2026-11-30T12:19:24Z"
+  "261123977": "2026-11-30T12:19:24Z",
+  "261123978": "2026-11-30T12:34:22Z"
  }
 }
