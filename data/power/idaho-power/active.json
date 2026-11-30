@@ -1,20 +1,48 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600002878": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 6.5,
+  "2600002333": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 21.3,
    "customer_hours_observed": 0.0,
+   "customers": 66,
+   "etr": "2026-11-30T22:00:00Z",
+   "first_seen": "2026-11-30T17:34:29Z",
+   "id": "2600002333",
+   "in_progress_first_seen": "2026-11-30T17:34:29Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-11-30T17:34:29Z",
+   "lat": 42.86068318,
+   "lon": -112.47726163,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 66,
+   "pending": false,
+   "places": [
+    "POCATELLO"
+   ],
+   "planned": true,
+   "start": "2026-11-30T17:15:05Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83204"
+   ]
+  },
+  "2600002878": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 6.5,
+   "customer_hours_observed": 5.033333333333333,
    "customers": 20,
-   "etr": "2026-11-30T21:00:00Z",
+   "etr": "2026-11-30T18:30:00Z",
    "first_seen": "2026-11-30T17:19:23Z",
    "id": "2600002878",
    "in_progress_first_seen": "2026-11-30T17:19:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-30T17:19:23Z",
+   "last_seen": "2026-11-30T17:34:29Z",
    "lat": 42.95771753,
    "lon": -114.77242868,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 20,
    "pending": false,
@@ -24,7 +52,7 @@
    "planned": false,
    "start": "2026-11-30T16:59:45Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On-site",
    "zips": [
     "83330"
    ]
@@ -32,17 +60,17 @@
   "2600002879": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 14.6,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 12.583333333333332,
    "customers": 50,
    "etr": "2026-11-30T19:00:00Z",
    "first_seen": "2026-11-30T17:19:23Z",
    "id": "2600002879",
    "in_progress_first_seen": "2026-11-30T17:19:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-11-30T17:19:23Z",
+   "last_seen": "2026-11-30T17:34:29Z",
    "lat": 43.48895638,
    "lon": -116.64568788,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 50,
    "pending": false,
