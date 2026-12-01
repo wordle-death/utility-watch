@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003003": {
+   "cause": "Not Found",
+   "customer_hours_before_first_seen": 15.3,
+   "customer_hours_observed": 0.0,
+   "customers": 46,
+   "etr": "2026-12-02T01:00:00Z",
+   "first_seen": "2026-12-01T23:19:24Z",
+   "id": "2600003003",
+   "in_progress_first_seen": "2026-12-01T23:19:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-01T23:19:24Z",
+   "lat": 43.7640137,
+   "lon": -116.55441374,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 46,
+   "pending": false,
+   "places": [
+    "MIDDLETON"
+   ],
+   "planned": false,
+   "start": "2026-12-01T22:59:26Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83644"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002005": "2026-11-25T20:19:22Z",
   "2600002113": "2026-11-25T21:34:22Z",
