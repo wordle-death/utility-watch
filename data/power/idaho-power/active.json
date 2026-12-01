@@ -4,14 +4,14 @@
   "2600002934": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 31.5,
-   "customer_hours_observed": 74.97222222222223,
+   "customer_hours_observed": 99.97222222222223,
    "customers": 100,
    "etr": "2026-12-01T13:30:00Z",
    "first_seen": "2026-12-01T12:19:25Z",
    "id": "2600002934",
    "in_progress_first_seen": "2026-12-01T12:19:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-01T13:04:24Z",
+   "last_seen": "2026-12-01T13:19:24Z",
    "lat": 43.66424708,
    "lon": -116.66655301,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-01T12:00:30Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83605"
    ]
