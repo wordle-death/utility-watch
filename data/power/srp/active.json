@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261224163": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 12.6,
+   "customer_hours_observed": 0.0,
+   "customers": 58,
+   "etr": null,
+   "first_seen": "2026-12-01T14:49:25Z",
+   "id": "261224163",
+   "in_progress_first_seen": "2026-12-01T14:49:25Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-01T14:49:25Z",
+   "lat": 33.5366015796238,
+   "lon": -112.1090582862435,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 58,
+   "pending": false,
+   "places": [
+    "N BLACK CANYON  HWY TO N 19TH  AVE AND W ORANGEWOOD  AVE TO W MARYLAND  AVE"
+   ],
+   "planned": true,
+   "start": "2026-12-01T14:36:21Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261123355": "2026-11-24T17:34:24Z",
   "261123364": "2026-11-24T16:49:30Z",
