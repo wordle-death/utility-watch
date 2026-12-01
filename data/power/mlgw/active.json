@@ -4,14 +4,14 @@
   "1546854": {
    "cause": null,
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 177.74027777777772,
+   "customer_hours_observed": 179.24027777777772,
    "customers": 6,
    "etr": null,
    "first_seen": "2026-11-30T23:04:23Z",
    "id": "1546854",
    "in_progress_first_seen": "2026-11-30T23:04:23Z",
    "kind": null,
-   "last_seen": "2026-12-01T10:49:24Z",
+   "last_seen": "2026-12-01T11:04:24Z",
    "lat": 35.05763,
    "lon": -89.86737,
    "max_gap_minutes": 15,
@@ -27,7 +27,6 @@
   }
  },
  "logged_recent": {
-  "1544390": "2026-11-24T11:04:23Z",
   "1544391": "2026-11-24T11:49:23Z",
   "1544392": "2026-11-24T13:34:29Z",
   "1544393": "2026-11-24T14:19:24Z",
