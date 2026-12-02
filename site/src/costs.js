@@ -37,29 +37,53 @@ const ICE_RESIDENTIAL = [
   [480, 25.55],
   [1440, 54.52],
 ];
-// For context only, not used in the totals: one business customer's cost of a two-hour outage (2023 dollars).
-export const ICE_BUSINESS_2H = inflate(2839, 2023);
+// Non-residential (commercial and industrial) customers, one combined class in ICE 2.0, cost per outage by length
+// (2023 dollars). ES Table 3, p. xiii of the report below. Same valid range: up to 24 hours.
+const ICE_BUSINESS = [
+  [5, 609],
+  [120, 2839],
+  [480, 6172],
+  [1440, 12646],
+];
 export const ICE_SOURCE = {
   cite: "Berkeley Lab, ICE Calculator 2.0 Phase I final report (2025)",
   url: "https://eta-publications.lbl.gov/sites/default/files/2025-06/ice_2.0_phase_i_final_report_29may2025.pdf",
 };
 
-/** Residential cost of one outage of the given length, in current dollars; straight line on a log-time scale. */
-export function iceResidential(minutes) {
-  const m = Math.min(Math.max(minutes, ICE_RESIDENTIAL[0][0]), ICE_RESIDENTIAL[ICE_RESIDENTIAL.length - 1][0]);
-  for (let i = 1; i < ICE_RESIDENTIAL.length; i++) {
-    const [a, ca] = ICE_RESIDENTIAL[i - 1], [b, cb] = ICE_RESIDENTIAL[i];
+/** Cost of one outage from a table of published points, in current dollars; straight line on a log-time scale. */
+function interpolate(points, minutes) {
+  const m = Math.min(Math.max(minutes, points[0][0]), points[points.length - 1][0]);
+  for (let i = 1; i < points.length; i++) {
+    const [a, ca] = points[i - 1], [b, cb] = points[i];
     if (m <= b) return inflate(ca + (Math.log(m / a) / Math.log(b / a)) * (cb - ca), 2023);
   }
   return null;
 }
+export const iceResidential = (minutes) => interpolate(ICE_RESIDENTIAL, minutes);
+export const iceBusiness = (minutes) => interpolate(ICE_BUSINESS, minutes);
 
-/** Yearly residential cost per customer: outages per customer (SAIFI) × cost of an average-length outage (CAIDI). */
-export function powerPerCustomer(saidi, saifi) {
+/**
+ * Yearly cost per customer: outages per customer (SAIFI) × cost of an average-length outage (CAIDI = SAIDI ÷ SAIFI).
+ * The utility reports SAIFI and SAIDI for all its customers together, so homes and businesses are assumed to have
+ * the same outages. Pass iceBusiness for a business customer.
+ */
+export function powerPerCustomer(saidi, saifi, cost = iceResidential) {
   if (saidi == null || saifi == null) return null;
   if (saifi === 0 && saidi === 0) return 0; // no outages reported
   if (saifi === 0 || saidi === 0) return null; // the two figures disagree: treat as unknown, not as zero
-  return saifi * iceResidential(saidi / saifi);
+  return saifi * cost(saidi / saifi);
+}
+
+export const SALES_SOURCE = "https://www.eia.gov/electricity/data/eia861/";
+
+/**
+ * Business customers in a year, from the utility's federal sales filing: commercial plus industrial.
+ * Transportation (in New Orleans, one account: the streetcar system) and "other" are left out.
+ * Null when either class is missing, so a gap is never read as zero businesses.
+ */
+export function businessCustomers(byClass) {
+  if (!byClass || byClass.commercial == null || byClass.industrial == null) return null;
+  return byClass.commercial + byClass.industrial;
 }
 
 /** Water cost for a year's advisories: households in each advisory × the per-household range. */

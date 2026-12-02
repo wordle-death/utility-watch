@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { CPI, WATER, advisoryCost, iceResidential, money, outageCost, powerPerCustomer, waterForYear } from "../src/costs.js";
+import { CPI, WATER, advisoryCost, businessCustomers, iceBusiness, iceResidential, money, outageCost, powerPerCustomer, waterForYear } from "../src/costs.js";
 
 const now = (x, year) => (x * CPI.current) / CPI[year];
 
@@ -45,4 +45,19 @@ test("incident costs", () => {
   assert.equal(o.customers, 100);
   assert.ok(Math.abs(o.cost - 100 * iceResidential(120)) < 1e-9);
   assert.equal(outageCost({ customer_hours: 0, duration_hours: 0 }), null);
+});
+
+test("business outage cost uses the ICE non-residential points", () => {
+  assert.ok(Math.abs(iceBusiness(120) - now(2839, 2023)) < 1e-9);
+  assert.ok(Math.abs(iceBusiness(5) - now(609, 2023)) < 1e-9);
+  assert.ok(Math.abs(iceBusiness(1440) - now(12646, 2023)) < 1e-9);
+  assert.equal(iceBusiness(3000), iceBusiness(1440));
+  assert.ok(Math.abs(powerPerCustomer(480, 2, iceBusiness) - 2 * iceBusiness(240)) < 1e-9);
+  assert.ok(iceBusiness(240) > iceBusiness(120) && iceBusiness(240) < iceBusiness(480));
+});
+
+test("business customers are commercial plus industrial, unknown if either is missing", () => {
+  assert.equal(businessCustomers({ commercial: 19293, industrial: 1216, residential: 188385, transportation: 1 }), 20509);
+  assert.equal(businessCustomers({ commercial: 10 }), null);
+  assert.equal(businessCustomers(null), null);
 });
