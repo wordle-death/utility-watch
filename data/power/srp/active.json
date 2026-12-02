@@ -4,14 +4,14 @@
   "261224291": {
    "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 3.0,
+   "customer_hours_observed": 4.5,
    "customers": 6,
    "etr": null,
    "first_seen": "2026-12-01T23:19:24Z",
    "id": "261224291",
    "in_progress_first_seen": "2026-12-01T23:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-01T23:49:24Z",
+   "last_seen": "2026-12-02T00:04:24Z",
    "lat": 33.19589875269875,
    "lon": -111.57855089217949,
    "max_gap_minutes": 15,
@@ -27,28 +27,28 @@
    "status": null,
    "zips": []
   },
-  "261224294": {
+  "261224297": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.6,
-   "customer_hours_observed": 1.5,
-   "customers": 6,
+   "customer_hours_before_first_seen": 115.4,
+   "customer_hours_observed": 0.0,
+   "customers": 639,
    "etr": null,
-   "first_seen": "2026-12-01T23:34:24Z",
-   "id": "261224294",
-   "in_progress_first_seen": "2026-12-01T23:34:24Z",
+   "first_seen": "2026-12-02T00:04:24Z",
+   "id": "261224297",
+   "in_progress_first_seen": "2026-12-02T00:04:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-01T23:49:24Z",
-   "lat": 33.541701568068646,
-   "lon": -112.090494057299,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-02T00:04:24Z",
+   "lat": 33.46012301171915,
+   "lon": -111.979507575413,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 6,
+   "peak_customers": 639,
    "pending": false,
    "places": [
-    "N 19TH  AVE TO N 7TH  AVE AND W ORANGEWOOD  AVE TO E GLENDALE  AVE"
+    "N 44TH  ST TO N 52ND  ST AND E MCDOWELL  RD TO E VAN BUREN  ST"
    ],
    "planned": true,
-   "start": "2026-12-01T23:28:40Z",
+   "start": "2026-12-01T23:53:34Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -130,6 +130,7 @@
   "261224210": "2026-12-01T18:34:25Z",
   "261224236": "2026-12-01T20:34:25Z",
   "261224252": "2026-12-01T23:49:24Z",
-  "261224266": "2026-12-01T23:49:24Z"
+  "261224266": "2026-12-01T23:49:24Z",
+  "261224294": "2026-12-02T00:04:24Z"
  }
 }
