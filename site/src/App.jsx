@@ -6,8 +6,9 @@ import nationalData from "./data/national.json";
 const nationalCount = nationalData.utilities.length;
 import { YearBars, MinutesLines } from "./charts.jsx";
 import { FLAGS, day, dayTime, millions, short, whole } from "./format.js";
-import { CPI_SOURCE, CURRENT_DOLLARS, ICE_BUSINESS_2H, ICE_SOURCE, WATER, advisoryCost, money, outageCost,
-  powerPerCustomer, waterForYear } from "./costs.js";
+import { CPI_SOURCE, CURRENT_DOLLARS, ICE_SOURCE, SALES_SOURCE, WATER, advisoryCost, businessPower, iceBusiness,
+  iceResidential, money,
+  outageCost, powerPerCustomer, waterForYear } from "./costs.js";
 
 const FIRST_YEAR = 2010; // the one 2009 advisory on record has no map and no count
 
@@ -289,9 +290,18 @@ function costs(latest, year) {
     perHousehold: { low: perCustomer, high: perCustomer }, city: { low: perCustomer * homes, high: perCustomer * homes },
   };
   const add = (key) => (w && p ? { low: w[key].low + p[key].low, high: w[key].high + p[key].high } : null);
+  // Businesses: commercial and industrial customers in the same year's filing, same outages, ICE business cost.
+  const business = businessPower(latest.saidi_with, latest.saifi_with, latest.customers_by_class, latest.mwh_by_class);
+  if (business) {
+    business.withoutStorms = businessPower(latest.saidi_without, latest.saifi_without, latest.customers_by_class,
+      latest.mwh_by_class)?.perCustomer;
+  }
+  const households = add("city");
   return {
     year, homes, waterDetail: water, perCustomer, withoutStorms, water: w || {}, power: p || {},
-    perHousehold: add("perHousehold"), city: add("city"),
+    perHousehold: add("perHousehold"), city: households, business,
+    // Households plus businesses; only when both are known, so a missing piece is never shown as a smaller total.
+    total: households && business ? { low: households.low + business.city.low, high: households.high + business.city.high } : null,
     caidi: latest.saifi_with ? latest.saidi_with / latest.saifi_with : null,
   };
 }
@@ -431,17 +441,39 @@ function CostMethod({ cost }) {
           total; from those, the average outage lasted {whole(cost.caidi)} minutes. The yearly cost is the number of
           outages times the ICE cost of an average-length outage: {money(cost.perCustomer)} per customer, storms
           included ({money(cost.withoutStorms)} leaving out major storms). Each household is counted as one residential
-          customer; Entergy's {whole(city.power.years.find((y) => y.year === cost.year)?.customers)} customers also include
-          businesses, which are not counted here.{" "}
+          customer.{" "}
           <a href={ICE_SOURCE.url} target="_blank" rel="noreferrer">Source</a>
         </p>}
       </div>
       <div className="flex flex-col gap-2">
+        <h3>Power to businesses: {cost.business ? range(cost.business.city) : "not yet"} citywide</h3>
+        {!cost.business ? <p className="muted">Entergy's count of business customers for {cost.year} is not available
+          yet, so no business cost is shown.</p> : <>
+        <p className="muted">
+          The same ICE study gives a separate cost for commercial and industrial customers: about{" "}
+          {money(iceBusiness(120))} for a two-hour outage, against {money(iceResidential(120))} for a home. Entergy
+          reported {whole(cost.business.customers)} commercial and industrial customers in {cost.year}, using{" "}
+          {whole(cost.business.kw)} kW each on average (
+          <a href={SALES_SOURCE} target="_blank" rel="noreferrer">federal sales filing</a>). The range runs between
+          ICE's cost for its own average business (about 14 kW) and its cost per kW applied to New Orleans businesses'
+          average size: {range(cost.business.perCustomer)} per business customer a year, storms included
+          ({range(cost.business.withoutStorms)} leaving out major storms).{" "}
+          <a href={ICE_SOURCE.url} target="_blank" rel="noreferrer">Source</a>
+        </p>
+        <p className="muted">
+          Three reasons to treat this as rough. ICE's survey covered customers of eight utilities in the East, Midwest and
+          Pacific Northwest, not the Gulf South. Entergy reports outages for all its customers together, so businesses
+          are assumed to have the same outages as homes; if larger businesses have fewer or shorter ones (some are served by
+          sturdier downtown lines), the figure is too high, by an amount we can't yet measure. And it is an average: a corner store's
+          cost is far below it and a hospital's far above.
+          {cost.business.capped ? " This year's average outage lasted longer than a day, which ICE does not cover, so it" +
+            " is priced as a day long and the cost is too low." : ""}
+        </p></>}
+      </div>
+      <div className="flex flex-col gap-2">
         <h3>Not included yet</h3>
         <ul className="muted flex flex-col gap-1" style={{ margin: 0, paddingLeft: 18 }}>
-          <li>Businesses. ICE puts one business customer's cost of a two-hour outage at about {money(ICE_BUSINESS_2H)}{" "}
-            (<a href={ICE_SOURCE.url} target="_blank" rel="noreferrer">source</a>), so this is likely the largest missing
-            piece.</li>
+          <li>Businesses during boil-water advisories (restaurants, cafes, food makers).</li>
           <li>School and daycare closures during boil-water advisories, and the lost work and wages that follow.</li>
           <li>The spread of outage lengths. Pricing every outage at the average length can push the estimate either
             way, and ICE does not cover outages longer than a day.</li>
@@ -503,9 +535,14 @@ function NewOrleans() {
               estimated from Entergy's federal filing: minutes per customer × {whole(latest.customers)} customers,
               storms included
             </Tile>
-            <Tile service="cost" label="Cost to households citywide, preliminary" figure={range(cost.city)}>
-              {cost.reason ? cost.reason : <>water {range(cost.water.city)} plus power {range(cost.power.city)}, in 2026
-              dollars; businesses, schools and daycares not yet included.{waterNote(cost)} <a href="#cost">How</a></>}
+            <Tile service="cost" label={cost.total ? "Cost to homes and businesses, preliminary" : "Cost to households citywide, preliminary"}
+              figure={range(cost.total || cost.city)}>
+              {cost.reason ? cost.reason : <>estimated. Households: water {range(cost.water.city)}, power{" "}
+              {range(cost.power.city)}.{" "}
+              {cost.business ? <>Businesses: power {range(cost.business.city)}, a rough figure from one federal study.</>
+                : <>Businesses not yet included.</>}{" "}
+              In 2026 dollars; schools, daycares and businesses' boil-water costs not yet included.{waterNote(cost)}{" "}
+              <a href="#cost">How</a></>}
             </Tile>
           </div>
         </div>
@@ -516,9 +553,9 @@ function NewOrleans() {
       <Power power={city.power} built={city.built_at} />
       <hr className="rule" />
 
-      <Section eyebrow="Cost" title="What this costs households">
+      <Section eyebrow="Cost" title="What this costs households and businesses">
         <div id="cost" className="note">Preliminary. These figures use published studies as stand-ins until the method has
-          been reviewed, and they leave out costs to businesses, schools and daycares. Treat them as a first range, not a
+          been reviewed, and they leave out boil-water costs to businesses, schools and daycares. Treat them as a first range, not a
           finding.</div>
         <Incidents />
         <CostMethod cost={cost} />
