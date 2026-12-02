@@ -96,13 +96,16 @@ function interpolate(points, minutes) {
   return null;
 }
 /** ICE up to a day; past a day, ICE's 24-hour cost times the Puerto Rico multiple for that length. */
-const priced = (points, shape) => (minutes) => interpolate(points, minutes) * longFactor(shape, minutes);
+const priced = (points, shape) => (minutes) => {
+  const base = Number.isFinite(minutes) ? interpolate(points, minutes) : null;
+  return base == null ? null : base * longFactor(shape, minutes);
+};
 export const iceResidential = priced(ICE_RESIDENTIAL, "residential");
-// Businesses past a day: low uses the small-business shape, high the large-business shape.
+// Businesses past a day use the small and medium business shape: New Orleans businesses average about 18 kW, close to
+// ICE's own average of about 14 kW. The large-business shape (19 large firms and 45 public agencies in the survey)
+// would roughly double the cost of a multi-day outage; it is not used.
 export const iceBusiness = priced(ICE_BUSINESS, "smallBusiness");
-export const iceBusinessHigh = priced(ICE_BUSINESS, "largeBusiness");
 export const iceBusinessPerKw = priced(ICE_BUSINESS_PER_KW, "smallBusiness");
-export const iceBusinessPerKwHigh = priced(ICE_BUSINESS_PER_KW, "largeBusiness");
 
 /**
  * Yearly cost per customer: outages per customer (SAIFI) × cost of an average-length outage (CAIDI = SAIDI ÷ SAIFI).
@@ -122,21 +125,39 @@ export function powerPerCustomer(saidi, saifi, cost = iceResidential) {
  * own average length keeps one hurricane from turning every short outage that year into a multi-day one.
  * Falls back to the single average when the figures without storms are missing or do not fit inside the totals.
  */
-export function powerYear(y, cost = iceResidential) {
-  const all = powerPerCustomer(y.saidi_with, y.saifi_with, cost);
-  if (all == null || y.saidi_without == null || y.saifi_without == null) return all;
-  const everyday = powerPerCustomer(y.saidi_without, y.saifi_without, cost);
-  const stormSaidi = y.saidi_with - y.saidi_without, stormSaifi = y.saifi_with - y.saifi_without;
-  if (everyday == null || stormSaidi < 0 || stormSaifi < 0) return all;
-  const storm = powerPerCustomer(stormSaidi, stormSaifi, cost);
-  return storm == null ? all : everyday + storm;
+// The storm share of outages per customer is rounded to 0.01 in the filing, so a very small share gives a meaningless
+// average length (0.01 outages carrying 47 hours would be a 196-day "average outage"). Below this, no split.
+export const MIN_STORM_SAIFI = 0.05;
+
+/**
+ * How a year's outages divide between major storms and everyday outages.
+ * { split: true, everyday, storm } with each part's { saidi, saifi }, or { split: false, reason } when the year is
+ * priced as one average instead: "no_storms", "missing" figures, figures that "disagree", or "too_few" storm outages.
+ */
+export function stormSplit(y) {
+  if ([y.saidi_with, y.saifi_with, y.saidi_without, y.saifi_without].some((v) => v == null)) {
+    return { split: false, reason: "missing" };
+  }
+  const saidi = y.saidi_with - y.saidi_without, saifi = y.saifi_with - y.saifi_without;
+  if (saidi < 0 || saifi < 0 || y.saifi_without <= 0 || y.saidi_without <= 0) return { split: false, reason: "disagree" };
+  if (saidi === 0 && saifi === 0) return { split: false, reason: "no_storms" };
+  if (saifi < MIN_STORM_SAIFI - 1e-9 || saidi <= 0) return { split: false, reason: "too_few" };
+  return { split: true, everyday: { saidi: y.saidi_without, saifi: y.saifi_without }, storm: { saidi, saifi } };
 }
 
-/** Average length of the year's major-storm outages in minutes, or null when there were none. */
+export function powerYear(y, cost = iceResidential) {
+  const all = powerPerCustomer(y.saidi_with, y.saifi_with, cost);
+  const s = stormSplit(y);
+  if (all == null || !s.split) return all;
+  const everyday = powerPerCustomer(s.everyday.saidi, s.everyday.saifi, cost);
+  const storm = powerPerCustomer(s.storm.saidi, s.storm.saifi, cost);
+  return everyday == null || storm == null ? all : everyday + storm;
+}
+
+/** Average length of the year's major-storm outages in minutes, when they are priced apart; otherwise null. */
 export function stormMinutes(y) {
-  if ([y.saidi_with, y.saifi_with, y.saidi_without, y.saifi_without].some((v) => v == null)) return null;
-  const saifi = y.saifi_with - y.saifi_without;
-  return saifi > 0 && y.saidi_with > y.saidi_without ? (y.saidi_with - y.saidi_without) / saifi : null;
+  const s = stormSplit(y);
+  return s.split ? s.storm.saidi / s.storm.saifi : null;
 }
 
 export const SALES_SOURCE = "https://www.eia.gov/electricity/data/eia861/";
@@ -166,11 +187,10 @@ export function businessPower(y, withStorms = true) {
   const customers = businessCustomers(y.customers_by_class);
   const kw = businessAverageKw(y.customers_by_class, y.mwh_by_class);
   const figures = withStorms ? y : { saidi_with: y.saidi_without, saifi_with: y.saifi_without };
-  const options = [
-    powerYear(figures, iceBusiness), powerYear(figures, iceBusinessHigh),
-    kw && powerYear(figures, iceBusinessPerKw) * kw, kw && powerYear(figures, iceBusinessPerKwHigh) * kw,
-  ];
-  if (customers == null || kw == null || options.some((v) => v == null || Number.isNaN(v))) return null;
+  if (customers == null || !kw) return null; // no customers or no sales: unknown, not zero
+  const perEvent = powerYear(figures, iceBusiness), perKw = powerYear(figures, iceBusinessPerKw);
+  if (perEvent == null || perKw == null) return null;
+  const options = [perEvent, perKw * kw];
   const low = Math.min(...options), high = Math.max(...options);
   return { customers, kw, perCustomer: { low, high }, city: { low: low * customers, high: high * customers } };
 }

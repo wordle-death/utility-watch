@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { CPI, LONG_MAX_DAYS, WATER, iceBusinessHigh, longFactor, powerYear, stormMinutes, advisoryCost, businessAverageKw, businessCustomers, businessPower, iceBusiness, iceBusinessPerKw, iceResidential, money, outageCost, powerPerCustomer, waterForYear } from "../src/costs.js";
+import { CPI, LONG_MAX_DAYS, WATER, MIN_STORM_SAIFI, longFactor, powerYear, stormMinutes, stormSplit, iceBusinessPerKw as perKw, advisoryCost, businessAverageKw, businessCustomers, businessPower, iceBusiness, iceBusinessPerKw, iceResidential, money, outageCost, powerPerCustomer, waterForYear } from "../src/costs.js";
 
 const now = (x, year) => (x * CPI.current) / CPI[year];
 
@@ -55,8 +55,7 @@ test("business outage cost uses the ICE non-residential points", () => {
   assert.ok(Math.abs(iceBusiness(5) - now(609, 2023)) < 1e-9);
   assert.ok(Math.abs(iceBusiness(1440) - now(12646, 2023)) < 1e-9);
   assert.ok(Math.abs(iceBusiness(14 * 1440) - iceBusiness(1440) * (13000 / 3700)) < 1e-9);
-  assert.ok(iceBusinessHigh(14 * 1440) > iceBusiness(14 * 1440));
-  assert.equal(iceBusinessHigh(600), iceBusiness(600));
+  assert.ok(Math.abs(perKw(3 * 1440) - perKw(1440) * longFactor("smallBusiness", 3 * 1440)) < 1e-9);
   assert.ok(Math.abs(powerPerCustomer(480, 2, iceBusiness) - 2 * iceBusiness(240)) < 1e-9);
   assert.ok(iceBusiness(240) > iceBusiness(120) && iceBusiness(240) < iceBusiness(480));
 });
@@ -77,8 +76,9 @@ test("business power range covers both ICE readings and both long-outage shapes"
   assert.ok(Math.abs(r.city.high - 100 * Math.max(perEvent, perKw)) < 1e-6);
   assert.equal(businessPower({ ...y, mwh_by_class: null }), null);
   assert.equal(businessPower({ ...y, customers_by_class: { commercial: 5 } }), null);
-  const long = businessPower({ ...y, saidi_with: 2 * 3 * 1440 }); // two 3-day outages
-  assert.ok(long.perCustomer.high > long.perCustomer.low);
+  assert.equal(businessPower({ ...y, mwh_by_class: { commercial: 0, industrial: 0 } }), null); // no sales: unknown
+  const calm = businessPower({ ...y, saidi_without: 120, saifi_without: 1 }, false); // leaving out storms
+  assert.ok(Math.abs(calm.perCustomer.low - Math.min(iceBusiness(120), iceBusinessPerKw(120) * 20)) < 1e-6);
   assert.ok(Math.abs(iceBusiness(120) / iceBusinessPerKw(120) - 2839 / 202) < 1e-9);
 });
 
@@ -104,3 +104,28 @@ test("storms are priced apart from everyday outages", () => {
   assert.ok(Math.abs(powerYear({ ...y, saifi_without: 4 }) - 3 * iceResidential(1480)) < 1e-9);
 });
 
+
+test("a missing length is unknown, never $0", () => {
+  for (const f of [iceResidential, iceBusiness, iceBusinessPerKw]) {
+    assert.equal(f(NaN), null);
+    assert.equal(f(undefined), null);
+  }
+});
+
+test("cost is continuous at a day and grows between 1 and 14 days", () => {
+  assert.ok(Math.abs(iceResidential(1440 - 1e-6) - iceResidential(1440)) < 1e-6);
+  assert.ok(Math.abs(iceResidential(1440 + 1e-6) - iceResidential(1440)) < 1e-6);
+  const seven = longFactor("residential", 7 * 1440);
+  assert.ok(Math.abs(seven - (1 + (6 / 13) * (200 / 15 - 1))) < 1e-12);
+});
+
+test("too few storm outages are not priced apart", () => {
+  const y = { saidi_with: 3000, saifi_with: 1.46, saidi_without: 173.2, saifi_without: 1.45 };
+  assert.deepEqual(stormSplit(y), { split: false, reason: "too_few" });
+  assert.ok(Math.abs(powerYear(y) - 1.46 * iceResidential(3000 / 1.46)) < 1e-9);
+  assert.equal(stormMinutes(y), null);
+  assert.equal(stormSplit({ ...y, saifi_with: 1.45 + MIN_STORM_SAIFI }).split, true);
+  assert.equal(stormSplit({ ...y, saifi_with: 1.45, saidi_with: 500 }).reason, "too_few");
+  assert.equal(stormSplit({ saidi_with: 100, saifi_with: 1 }).reason, "missing");
+  assert.equal(stormSplit({ ...y, saifi_without: 0, saidi_without: 0 }).reason, "disagree");
+});

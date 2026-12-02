@@ -8,7 +8,7 @@ import { YearBars, MinutesLines } from "./charts.jsx";
 import { FLAGS, day, dayTime, millions, short, whole } from "./format.js";
 import { CPI_SOURCE, CURRENT_DOLLARS, ICE_SOURCE, SALES_SOURCE, WATER, advisoryCost, businessPower, iceBusiness,
   iceResidential, money,
-  outageCost, powerYear, stormMinutes, LONG_SOURCE, LONG_MAX_DAYS, waterForYear } from "./costs.js";
+  outageCost, powerYear, stormMinutes, stormSplit, LONG_SOURCE, LONG_MAX_DAYS, waterForYear } from "./costs.js";
 
 const FIRST_YEAR = 2010; // the one 2009 advisory on record has no map and no count
 
@@ -297,22 +297,32 @@ function costs(latest, year) {
   return {
     year, homes, waterDetail: water, perCustomer, withoutStorms, water: w || {}, power: p || {},
     perHousehold: add("perHousehold"), city: households, business,
-    everydayMinutes: latest.saifi_without ? latest.saidi_without / latest.saifi_without : null,
-    stormMinutes: stormMinutes(latest),
+    split: stormSplit(latest),
+    averageMinutes: latest.saifi_with ? latest.saidi_with / latest.saifi_with : null,
   };
 }
 
-/** "26 hours", "3.0 days" */
+/** "45 minutes", "26 hours", "3.0 days" */
 function duration(minutes) {
+  if (minutes == null) return "–";
+  if (minutes < 180) return `${whole(minutes)} minutes`;
   return minutes < 2880 ? `${whole(minutes / 60)} hours` : `${(minutes / 1440).toFixed(1)} days`;
 }
+
+// Why a year's outages are priced as one average instead of storms apart from everyday outages.
+const SPLIT_NOTE = {
+  no_storms: "There were no major storms.",
+  missing: "The figures without major storms are missing, so all outages are priced together.",
+  disagree: "The figures with and without major storms don't fit together, so all outages are priced together.",
+  too_few: "Major storms caused too few outages to price on their own (under 0.05 per customer), so all outages are priced together.",
+};
 
 /** Power costs for every year the filing has, so hurricane years can be compared with ordinary ones. */
 function PowerByYear() {
   const rows = city.power.years.filter((y) => y.saidi_with != null && y.customers_by_class).map((y) => {
     const homes = y.customers_by_class.residential;
     const perHome = powerYear(y);
-    return { year: y.year, storm: stormMinutes(y), homes: perHome != null && homes ? perHome * homes : null,
+    return { year: y.year, split: stormSplit(y), homes: perHome != null && homes ? perHome * homes : null,
       business: businessPower(y)?.city };
   }).reverse();
   if (!rows.length) return null;
@@ -320,17 +330,20 @@ function PowerByYear() {
     <div className="flex flex-col gap-2">
       <h3>Power costs by year</h3>
       <p className="muted">
-        Hurricane years cost far more, and most of that cost comes from outages longer than a day, which the ICE
-        figures do not cover. Past a day, this site follows the shape Berkeley Lab measured for outages of 1 to 30 days
-        in Puerto Rico: each length's median cost as a multiple of the one-day cost, applied to ICE's 24-hour figure
-        (households: about 13 times at 14 days, 40 times at 30; businesses: 3.5 to 12 times at 14 days, 9 to 35 times
-        at 30). Outages longer than {LONG_MAX_DAYS} days are priced as {LONG_MAX_DAYS} days.{" "}
+        Hurricane years cost far more. Major-storm outages are priced apart from everyday ones, at their own average
+        length, and in some years that is longer than a day, which the ICE figures do not cover. Past a day, this site
+        follows the shape Berkeley Lab measured for outages of 1 to 30 days in Puerto Rico: each length's median cost
+        as a multiple of the one-day cost, applied to ICE's 24-hour figure (households: about 13 times at 14 days, 40
+        times at 30; small and medium businesses: 3.5 times at 14 days, 9 times at 30). Outages longer than{" "}
+        {LONG_MAX_DAYS} days are priced as {LONG_MAX_DAYS} days.{" "}
         <a href={LONG_SOURCE.url} target="_blank" rel="noreferrer">Source</a>
       </p>
       <p className="muted">
         This is the roughest part of the method. Puerto Rico is an island where people have few ways to leave or
-        borrow power, the study reports medians from a 2024 survey, and its multiples are applied here to figures from
-        a different survey. Households use Entergy's count of residential customers for each year, not the Census
+        borrow power. The study's multiples compare medians from a 2024 survey and are applied here to figures from a
+        different survey; household figures there are what people said they would pay, not what they spent. Using the
+        study's shape for large businesses and public agencies instead would roughly double businesses' cost in a
+        multi-day outage. Households use Entergy's count of residential customers for each year, not the Census
         count used above.
       </p>
       <div className="scroll-x">
@@ -340,7 +353,9 @@ function PowerByYear() {
             {rows.map((r) => (
               <tr key={r.year}>
                 <td>{r.year}</td>
-                <td>{r.storm ? duration(r.storm) : "none"}</td>
+                <td>{r.split.split ? duration(r.split.storm.saidi / r.split.storm.saifi)
+                  : r.split.reason === "no_storms" ? "none" : <span className="chip" title={SPLIT_NOTE[r.split.reason]}>
+                    priced with everyday outages</span>}</td>
                 <td>{money(r.homes)}</td>
                 <td>{r.business ? range(r.business) : "–"}</td>
               </tr>
@@ -385,7 +400,7 @@ function Incidents() {
       <p className="small muted" style={{ padding: "0 18px" }}>
         {kind === "water"
           ? `Top ${TOP} of ${rows.length} advisories with a household count, since ${rows.length ? day([...rows].sort((a, b) => (a.issued_at < b.issued_at ? -1 : 1))[0].issued_at) : "–"}. Households × ${money(WATER.low.perHousehold)}–${money(WATER.high.perHousehold)} each. The cost does not yet grow with an advisory's length, so the whole-East-Bank advisories tie; they are listed longest first.`
-          : `Top ${TOP} of ${rows.length} unplanned outages, out of ${logged.length} logged since ${day(city.power.live.collecting_since)} (planned and scheduled work are left out for now). Valued as if every customer out were a home, using the ICE cost of an outage that long; businesses cost more, so these are low.`}
+          : `Top ${TOP} of ${rows.length} unplanned outages, out of ${logged.length} logged since ${day(city.power.live.collecting_since)} (planned and scheduled work are left out for now). Valued as if every customer out were a home, using the ICE cost of an outage that long (past a day, ICE's 24-hour cost times the long-outage multiple below); businesses cost more, so these are low.`}
       </p>
       <div className="scroll-x">
         <table>
@@ -424,7 +439,9 @@ function Incidents() {
                   <tr key={i}>
                     <td style={{ whiteSpace: "nowrap" }}>{dayTime(e.start)}</td>
                     <td className="num">{whole(e.value.customers)}</td>
-                    <td className="num">{e.duration_hours.toFixed(1)}</td>
+                    <td className="num">{e.duration_hours.toFixed(1)}
+                      {e.duration_hours > 24 &&
+                        <span className="chip" title="Longer than the ICE figures cover; priced with the long-outage multiple">over a day</span>}</td>
                     <td>{!e.cause || /^pending$/i.test(e.cause) ? "Not yet given" : e.cause.split(" - ").slice(-1)[0].replace(/\s*\(describe in remarks\)/i, "")}</td>
                     <td className="num">{money(e.value.cost)}</td>
                   </tr>
@@ -484,10 +501,13 @@ function CostMethod({ cost }) {
           The Department of Energy's Interruption Cost Estimate (ICE) Calculator, a widely used federal tool, gives a
           residential customer's cost for one outage by its length. Entergy New Orleans reported to the federal
           government how many outages its average customer had in {cost.year} and how many minutes they lasted in
-          total, with and without major storms. Everyday outages and storm outages are priced separately, each at its
-          own average length: {whole(cost.everydayMinutes)} minutes for everyday outages
-          {cost.stormMinutes ? `, ${duration(cost.stormMinutes)} for storm outages` : ", and there were no major storms"}.
-          The yearly cost is each group's number of outages times the ICE cost of an outage that long:{" "}
+          total, with and without major storms.{" "}
+          {cost.split.split ? <>Everyday outages and storm outages are priced separately, each at its own average
+            length: {duration(cost.split.everyday.saidi / cost.split.everyday.saifi)} for everyday outages,{" "}
+            {duration(cost.split.storm.saidi / cost.split.storm.saifi)} for storm outages. The yearly cost is each
+            group's number of outages times the ICE cost of an outage that long:</>
+            : <>{SPLIT_NOTE[cost.split.reason]} The average outage lasted {duration(cost.averageMinutes)}, and the yearly
+            cost is the number of outages times the ICE cost of an outage that long:</>}{" "}
           {money(cost.perCustomer)} per customer, storms included ({money(cost.withoutStorms)} leaving out major
           storms). Each household is counted as one residential customer.{" "}
           <a href={ICE_SOURCE.url} target="_blank" rel="noreferrer">Source</a>
