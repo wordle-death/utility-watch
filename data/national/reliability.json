@@ -115,6 +115,18 @@
    "years": [
     {
      "customers": 189713.0,
+     "customers_by_class": {
+      "commercial": 16070,
+      "industrial": 2124,
+      "residential": 148943,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2745351.0,
+      "industrial": 481245.0,
+      "residential": 1869807.0,
+      "transportation": 11343.0
+     },
      "saidi_with": null,
      "saidi_with_national_avg": 227.2,
      "saidi_with_national_median": 146.0,
@@ -136,6 +148,18 @@
     },
     {
      "customers": 170106.0,
+     "customers_by_class": {
+      "commercial": 16353,
+      "industrial": 2124,
+      "residential": 151377,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2802820.0,
+      "industrial": 452482.0,
+      "residential": 1965927.0,
+      "transportation": 11513.0
+     },
      "saidi_with": null,
      "saidi_with_national_avg": 236.2,
      "saidi_with_national_median": 140.4,
@@ -157,6 +181,18 @@
     },
     {
      "customers": 199066.0,
+     "customers_by_class": {
+      "commercial": 17066,
+      "industrial": 2161,
+      "residential": 161498,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2969646.0,
+      "industrial": 461236.0,
+      "residential": 2106413.0,
+      "transportation": 11829.0
+     },
      "saidi_with": 225.8,
      "saidi_with_national_avg": 209.0,
      "saidi_with_national_median": 154.5,
@@ -178,6 +214,18 @@
     },
     {
      "customers": 201778.0,
+     "customers_by_class": {
+      "commercial": 18293,
+      "industrial": 2173,
+      "residential": 177949,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 3052201.0,
+      "industrial": 440608.0,
+      "residential": 2230878.0,
+      "transportation": 12227.0
+     },
      "saidi_with": 204.3,
      "saidi_with_national_avg": 268.4,
      "saidi_with_national_median": 157.1,
@@ -199,6 +247,18 @@
     },
     {
      "customers": 203570.0,
+     "customers_by_class": {
+      "commercial": 18397,
+      "industrial": 2106,
+      "residential": 179633,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 3027528.0,
+      "industrial": 428867.0,
+      "residential": 2154642.0,
+      "transportation": 12941.0
+     },
      "saidi_with": 298.4,
      "saidi_with_national_avg": 505.9,
      "saidi_with_national_median": 167.8,
@@ -220,6 +280,18 @@
     },
     {
      "customers": 205983.0,
+     "customers_by_class": {
+      "commercial": 18760,
+      "industrial": 2044,
+      "residential": 181829,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 3054758.0,
+      "industrial": 447686.0,
+      "residential": 2400963.0,
+      "transportation": 12915.0
+     },
      "saidi_with": 162.1,
      "saidi_with_national_avg": 349.2,
      "saidi_with_national_median": 154.91,
@@ -241,6 +313,18 @@
     },
     {
      "customers": 208035.0,
+     "customers_by_class": {
+      "commercial": 18994,
+      "industrial": 1866,
+      "residential": 183618,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 3021231.0,
+      "industrial": 437611.0,
+      "residential": 2353210.0,
+      "transportation": 11886.0
+     },
      "saidi_with": 224.7,
      "saidi_with_national_avg": 295.5,
      "saidi_with_national_median": 164.16,
@@ -262,6 +346,18 @@
     },
     {
      "customers": 211219.0,
+     "customers_by_class": {
+      "commercial": 19120,
+      "industrial": 1784,
+      "residential": 186060,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2721766.0,
+      "industrial": 422642.0,
+      "residential": 2294334.0,
+      "transportation": 10814.0
+     },
      "saidi_with": 2103.3,
      "saidi_with_national_avg": 456.1,
      "saidi_with_national_median": 177.28,
@@ -283,6 +379,18 @@
     },
     {
      "customers": 212671.0,
+     "customers_by_class": {
+      "commercial": 19235,
+      "industrial": 1701,
+      "residential": 188222,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2725211.0,
+      "industrial": 414658.0,
+      "residential": 2258307.0,
+      "transportation": 9484.0
+     },
      "saidi_with": 7453.8,
      "saidi_with_national_avg": 476.4,
      "saidi_with_national_median": 161.92,
@@ -304,6 +412,18 @@
     },
     {
      "customers": 212183.0,
+     "customers_by_class": {
+      "commercial": 19496,
+      "industrial": 1608,
+      "residential": 187760,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2857439.0,
+      "industrial": 408527.0,
+      "residential": 2364348.0,
+      "transportation": 10181.0
+     },
      "saidi_with": 190.2,
      "saidi_with_national_avg": 333.0,
      "saidi_with_national_median": 176.09,
@@ -325,6 +445,18 @@
     },
     {
      "customers": 212547.0,
+     "customers_by_class": {
+      "commercial": 19539,
+      "industrial": 1505,
+      "residential": 188026,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2901244.0,
+      "industrial": 421748.0,
+      "residential": 2405914.0,
+      "transportation": 10455.0
+     },
      "saidi_with": 141.5,
      "saidi_with_national_avg": 366.5,
      "saidi_with_national_median": 177.2,
@@ -346,6 +478,18 @@
     },
     {
      "customers": 211631.0,
+     "customers_by_class": {
+      "commercial": 19331,
+      "industrial": 1335,
+      "residential": 188178,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2874888.0,
+      "industrial": 395547.0,
+      "residential": 2353677.0,
+      "transportation": 10026.0
+     },
      "saidi_with": 586.4,
      "saidi_with_national_avg": 662.6,
      "saidi_with_national_median": 199.65,
@@ -367,6 +511,18 @@
     },
     {
      "customers": 211670.0,
+     "customers_by_class": {
+      "commercial": 19293,
+      "industrial": 1216,
+      "residential": 188385,
+      "transportation": 1
+     },
+     "mwh_by_class": {
+      "commercial": 2819933.0,
+      "industrial": 378389.0,
+      "residential": 2367498.0,
+      "transportation": 9358.0
+     },
      "saidi_with": 208.9,
      "saidi_with_national_avg": 268.4,
      "saidi_with_national_median": 177.65,
@@ -390,6 +546,7 @@
   }
  },
  "ranking_rule": "IEEE-standard reporters with at least 1000 customers",
+ "sales_source_url": "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/core_eia861__yearly_sales.parquet",
  "source": "EIA Form 861 reliability data via PUDL (Catalyst Cooperative)",
  "source_url": "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/core_eia861__yearly_reliability.parquet",
  "unit": "One row per utility per state. A utility that serves several states is ranked once in each.",
