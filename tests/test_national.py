@@ -79,3 +79,20 @@ class ReliabilityTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SalesTests(unittest.TestCase):
+    def test_customers_by_class_counts_each_premise_once(self):
+        sales = pd.DataFrame([
+            ("2025-01-01", 1, "LA", "residential", 100, "bundled"),
+            ("2025-01-01", 1, "LA", "commercial", 20, "bundled"),
+            ("2025-01-01", 1, "LA", "commercial", 5, "delivery"),
+            ("2025-01-01", 1, "LA", "commercial", 5, "energy"),   # same premises as the delivery row
+            ("2025-01-01", 1, "TX", "commercial", 99, "bundled"),  # another state
+            ("2024-01-01", 1, "LA", "industrial", None, "bundled"),
+        ], columns=["report_date", "utility_id_eia", "state", "customer_class", "customers", "service_type"])
+        self.assertEqual(reliability.customers_by_class(sales, 1, "LA"), {2025: {"residential": 100, "commercial": 25}})
+
+    def test_customers_by_class_rejects_a_changed_table(self):
+        with self.assertRaises(ValueError):
+            reliability.customers_by_class(pd.DataFrame({"report_date": []}), 1, "LA")

@@ -24,6 +24,9 @@ from pathlib import Path
 import pandas as pd
 
 URL = "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/core_eia861__yearly_reliability.parquet"
+# Customers by class (residential, commercial, industrial, transportation), from the same federal form.
+SALES_URL = "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/core_eia861__yearly_sales.parquet"
+SALES_COLUMNS = {"report_date", "utility_id_eia", "state", "customer_class", "customers", "service_type"}
 OUT = Path(__file__).resolve().parent.parent / "data" / "national" / "reliability.json"
 MIN_CUSTOMERS = 1000  # ignore very small systems when ranking
 MIN_POOL = 500  # fewer comparable utilities than this in the latest year means the source table changed
@@ -146,6 +149,26 @@ def build(df):
     }
 
 
+def customers_by_class(sales, utility_id, state):
+    """{year: {class: customers}} for one utility in one state.
+
+    Customers who buy energy from one company and delivery from another appear twice
+    (service types "energy" and "delivery"); "bundled" and "delivery" rows are counted,
+    so each premise is counted once.
+    """
+    missing = SALES_COLUMNS - set(sales.columns)
+    if missing:
+        raise ValueError(f"sales table is missing columns {sorted(missing)}")
+    rows = sales[(sales["utility_id_eia"] == utility_id) & (sales["state"] == state)
+                 & sales["service_type"].astype("string").str.lower().isin(["bundled", "delivery"])]
+    out = {}
+    for (year, cls), group in rows.groupby([pd.to_datetime(rows["report_date"]).dt.year, "customer_class"]):
+        value = pd.to_numeric(group["customers"], errors="coerce").sum(min_count=1)
+        if not pd.isna(value):
+            out.setdefault(int(year), {})[str(cls)] = int(value)
+    return out
+
+
 def find(df, name_part):
     names = df["utility_name_eia"].astype("string")
     return df[names.str.contains(name_part, case=False, na=False)]
@@ -155,6 +178,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument("--inspect", action="store_true")
     parser.add_argument("--find", default="Entergy New Orleans")
+    parser.add_argument("--no-sales", action="store_true", help="skip the customers-by-class table")
     args = parser.parse_args(argv)
 
     raw = pd.read_parquet(URL)
@@ -172,13 +196,28 @@ def main(argv=None):
     print(matches.to_string())
     for match in matches.itertuples():
         print(json.dumps(profile(df, match.utility_id_eia, match.state), indent=1))
+    sales = None if args.no_sales else pd.read_parquet(SALES_URL)
+    if sales is not None and args.inspect:
+        print("sales rows", len(sales))
+        print(sales.dtypes.to_string())
+        for column in ("customer_class", "service_type", "business_model"):
+            if column in sales:
+                print(sales[column].value_counts(dropna=False).head(12).to_string())
+        for match in matches.itertuples():
+            sample = sales[(sales["utility_id_eia"] == match.utility_id_eia) & (sales["state"] == match.state)]
+            print(sample.sort_values("report_date").tail(12).to_string())
+            print(json.dumps(customers_by_class(sales, match.utility_id_eia, match.state)))
     if args.inspect:
         return 0
     result = build(df)
-    result["profiles"] = {
-        f"{m.utility_id_eia}-{m.state}": {"name": m.utility_name_eia, "years": profile(df, m.utility_id_eia, m.state)}
-        for m in matches.itertuples()
-    }
+    result["profiles"] = {}
+    for m in matches.itertuples():
+        years = profile(df, m.utility_id_eia, m.state)
+        by_class = customers_by_class(sales, m.utility_id_eia, m.state) if sales is not None else {}
+        for entry in years:
+            entry["customers_by_class"] = by_class.get(entry["year"])
+        result["profiles"][f"{m.utility_id_eia}-{m.state}"] = {"name": m.utility_name_eia, "years": years}
+    result["sales_source_url"] = SALES_URL
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print("wrote", OUT, "utilities", len(result["utilities_latest_year"]))
