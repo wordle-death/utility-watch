@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261224297": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 115.4,
-   "customer_hours_observed": 2236.5,
-   "customers": 639,
-   "etr": null,
-   "first_seen": "2026-12-02T00:04:24Z",
-   "id": "261224297",
-   "in_progress_first_seen": "2026-12-02T00:04:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-02T03:34:24Z",
-   "lat": 33.46012301171915,
-   "lon": -111.979507575413,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 639,
-   "pending": false,
-   "places": [
-    "N 44TH  ST TO N 52ND  ST AND E MCDOWELL  RD TO E VAN BUREN  ST"
-   ],
-   "planned": true,
-   "start": "2026-12-01T23:53:34Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261224312": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 8.4,
-   "customer_hours_observed": 158.97055555555553,
+   "customer_hours_observed": 172.22055555555553,
    "customers": 53,
    "etr": null,
    "first_seen": "2026-12-02T00:34:26Z",
    "id": "261224312",
    "in_progress_first_seen": "2026-12-02T00:34:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T03:34:24Z",
+   "last_seen": "2026-12-02T03:49:24Z",
    "lat": 33.43868784960095,
    "lon": -112.19651765564049,
    "max_gap_minutes": 15,
@@ -56,14 +30,14 @@
   "261224331": {
    "cause": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 22.5,
-   "customer_hours_observed": 47.026111111111106,
+   "customer_hours_observed": 70.5261111111111,
    "customers": 94,
    "etr": null,
    "first_seen": "2026-12-02T03:04:23Z",
    "id": "261224331",
    "in_progress_first_seen": "2026-12-02T03:04:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T03:34:24Z",
+   "last_seen": "2026-12-02T03:49:24Z",
    "lat": 33.8027689971614,
    "lon": -111.23297913222001,
    "max_gap_minutes": 15,
@@ -82,14 +56,14 @@
   "261224332": {
    "cause": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.5002777777777778,
+   "customer_hours_observed": 0.7502777777777778,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-02T03:04:23Z",
    "id": "261224332",
    "in_progress_first_seen": "2026-12-02T03:04:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T03:34:24Z",
+   "last_seen": "2026-12-02T03:49:24Z",
    "lat": 33.8110659905888,
    "lon": -111.266361450247,
    "max_gap_minutes": 15,
@@ -107,9 +81,7 @@
   }
  },
  "logged_recent": {
-  "261123540": "2026-11-25T03:34:30Z",
   "261123577": "2026-11-25T08:04:23Z",
-  "261123582": "2026-11-25T03:34:30Z",
   "261123596": "2026-11-25T11:19:27Z",
   "261123600": "2026-11-25T15:04:23Z",
   "261123601": "2026-11-25T13:19:23Z",
@@ -184,6 +156,7 @@
   "261224266": "2026-12-01T23:49:24Z",
   "261224291": "2026-12-02T00:19:25Z",
   "261224294": "2026-12-02T00:04:24Z",
+  "261224297": "2026-12-02T03:49:24Z",
   "261224327": "2026-12-02T02:34:25Z"
  }
 }
