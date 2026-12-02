@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { utilityCost } from "../src/costs.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const data = (...parts) => join(root, "data", ...parts);
@@ -109,6 +110,21 @@ const shareBetter = (u, measure) => {
   const pool = national.utilities_latest_year.filter((v) => comparable(v, measure));
   return Math.round((pool.filter((v) => v[measure] < u[measure]).length / pool.length) * 1000) / 10;
 };
+// Every utility's history, served as a separate file the utility pages load on demand. The national data job writes
+// it; until it has run, the site works without it (no costs on the lookup, utility pages say the data is missing).
+const historyPath = data("national", "utilities.json");
+const history = existsSync(historyPath) ? read(historyPath) : null;
+const publicData = join(root, "site", "public", "data");
+mkdirSync(publicData, { recursive: true });
+if (history) writeFileSync(join(publicData, "utilities.json"), JSON.stringify(history));
+const costFor = (u) => {
+  const raw = history?.utilities?.[`${u.id}-${u.state}`];
+  const row = raw?.rows.map((r) => Object.fromEntries(history.fields.map((f, i) => [f, r[i]])))
+    .find((r) => r.year === national.latest_year);
+  if (!row) return {};
+  const c = utilityCost(row);
+  return { cost_home: c.perHome, cost_homes: c.homes, cost_business: c.business };
+};
 const nationalOut = {
   built_at: out.built_at,
   latest_year: national.latest_year,
@@ -119,7 +135,9 @@ const nationalOut = {
     id: u.id, name: u.name, state: u.state, type: u.entity_type, customers: u.customers,
     with: u.saidi_with, without: u.saidi_without, ieee: isIeee(u),
     better_with: shareBetter(u, "saidi_with"), better_without: shareBetter(u, "saidi_without"),
+    ...costFor(u),
   })),
+  has_history: Boolean(history),
 };
 
 mkdirSync(join(root, "site", "src", "data"), { recursive: true });

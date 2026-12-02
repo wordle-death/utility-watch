@@ -3,6 +3,8 @@ import data from "./data/national.json";
 import { MinutesLines } from "./charts.jsx";
 import { Section, Tile } from "./App.jsx";
 import { whole } from "./format.js";
+import { money } from "./costs.js";
+import { MAX_COMPARE } from "./Compare.jsx";
 
 const SERIES = [
   { key: "saidi_with_avg", short: "With storms", color: "var(--series-1)" },
@@ -14,6 +16,7 @@ const SORTS = {
   most: { label: "Most outage time", fn: (m) => (a, b) => (b[m] ?? -1) - (a[m] ?? -1) },
   fewest: { label: "Least outage time", fn: (m) => (a, b) => (a[m] ?? Infinity) - (b[m] ?? Infinity) },
   name: { label: "Name", fn: () => (a, b) => a.name.localeCompare(b.name) },
+  cost: { label: "Highest cost per home", fn: () => (a, b) => (b.cost_home ?? -1) - (a.cost_home ?? -1) },
 };
 const PAGE = 40;
 
@@ -37,6 +40,8 @@ export default function National() {
   const [measure, setMeasure] = useState("with");
   const [sort, setSort] = useState("customers");
   const [shown, setShown] = useState(PAGE);
+  const [picks, setPicks] = useState([]);
+  const toggle = (k) => setPicks((p) => (p.includes(k) ? p.filter((x) => x !== k) : p.length < MAX_COMPARE ? [...p, k] : p));
   const latest = data.by_year[data.by_year.length - 1];
 
   const rows = useMemo(() => {
@@ -111,15 +116,17 @@ export default function National() {
           <table>
             <thead>
               <tr><th>Utility</th><th>State</th><th>Type</th><th className="num">Customers</th>
-                <th className="num">Minutes, {data.latest_year}</th><th>Reliability percentile</th></tr>
+                <th className="num">Minutes, {data.latest_year}</th><th>Reliability percentile</th>
+                {data.has_history && <th className="num">Cost per home, estimated</th>}<th>Compare</th></tr>
             </thead>
             <tbody>
               {rows.slice(0, shown).map((u) => {
                 const s = standing(u, measure);
+                const k = `${u.id}-${u.state}`;
                 return (
                   <tr key={`${u.id}-${u.state}`} className={u.id === 13478 ? "pick" : undefined}>
                     <td style={{ minWidth: 200 }}>
-                      {u.id === 13478 ? <a href="#new-orleans">{u.name}</a> : u.name}
+                      {data.has_history ? <a href={`#utility/${k}`}>{u.name}</a> : u.name}
                     </td>
                     <td>{u.state}</td>
                     <td style={{ whiteSpace: "nowrap" }}>{u.type}</td>
@@ -133,17 +140,33 @@ export default function National() {
                         </div>
                       ) : <span className="small muted">{s.text}</span>}
                     </td>
+                    {data.has_history && <td className="num">{money(u.cost_home)}</td>}
+                    <td>
+                      <input type="checkbox" aria-label={`Compare ${u.name}`} checked={picks.includes(k)}
+                        disabled={!picks.includes(k) && picks.length >= MAX_COMPARE} onChange={() => toggle(k)} />
+                    </td>
                   </tr>
                 );
               })}
-              {rows.length === 0 && <tr><td colSpan="6" className="muted">No utility matches. Try part of the name, or clear the state.</td></tr>}
+              {rows.length === 0 && <tr><td colSpan="8" className="muted">No utility matches. Try part of the name, or clear the state.</td></tr>}
             </tbody>
           </table>
         </div>
+        {picks.length > 0 && (
+          <div className="comparebar">
+            <span className="small">{picks.length} of {MAX_COMPARE} picked</span>
+            <span className="flex gap-3">
+              <button type="button" className="btn" onClick={() => setPicks([])}>Clear</button>
+              <a className="btn" href={`#compare/${picks.join(",")}`}>Compare {picks.length > 1 ? "them" : "it"} →</a>
+            </span>
+          </div>
+        )}
         {rows.length > shown && (
           <div><button type="button" className="btn" onClick={() => setShown(shown + PAGE)}>Show {Math.min(PAGE, rows.length - shown)} more</button></div>
         )}
-        <p className="small muted">Higher is better. A utility in the 90th percentile had as little outage time as, or
+        <p className="small muted">Cost per home is a preliminary estimate of what a year's outages cost each
+          household, storms included, using the <a href="#new-orleans">New Orleans method</a>. Higher is better for the
+          percentile. A utility in the 90th percentile had as little outage time as, or
           less than, about 90% of comparable utilities; one in the 10th had more than about 90% of them.</p>
       </Section>
 

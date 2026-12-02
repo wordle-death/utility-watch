@@ -48,6 +48,28 @@ jobs:
       - run: python -m collectors.swbno_releases --dry-run
       - run: pip install -q -r national/requirements.txt
       - run: python -m national.reliability --inspect --history-to /tmp/national/utilities.json
+      # TEMPORARY (national-tools branch): what the federal service-territory layer offers, for the utility map.
+      - name: Inspect service-territory layer
+        if: github.ref == 'refs/heads/national-tools'
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json, urllib.request
+          base = "https://services6.arcgis.com/tboeqGwETr5ppr5Q/ArcGIS/rest/services/Electric_Retail_Service_Territories/FeatureServer"
+          get = lambda url: json.load(urllib.request.urlopen(url, timeout=60))
+          svc = get(base + "?f=json")
+          print("layers", [(l["id"], l["name"]) for l in svc.get("layers", [])])
+          lid = svc["layers"][0]["id"]
+          layer = get(f"{base}/{lid}?f=json")
+          print("name", layer.get("name"), "maxRecordCount", layer.get("maxRecordCount"), "formats", layer.get("supportedQueryFormats"),
+                "pagination", layer.get("advancedQueryCapabilities", {}).get("supportsPagination"), "edited", layer.get("editingInfo"))
+          print("fields", [f["name"] for f in layer["fields"]])
+          print("count", get(f"{base}/{lid}/query?where=1%3D1&returnCountOnly=true&f=json"))
+          sample = get(f"{base}/{lid}/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=3&f=json")
+          print(json.dumps([f["attributes"] for f in sample["features"]], indent=1)[:3000])
+          n = get(f"{base}/{lid}/query?where=NAME+LIKE+%27%25ENTERGY+NEW+ORLEANS%25%27&outFields=*&returnGeometry=false&f=json")
+          print(json.dumps([f["attributes"] for f in n.get("features", [])], indent=1)[:2000])
+          PY
       # TEMPORARY (national-tools branch): publish the full history to a scratch branch so the site can be checked
       # against real data before the monthly job writes it. Remove before merging.
       - name: Publish history to scratch branch

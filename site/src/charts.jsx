@@ -91,7 +91,9 @@ export function MinutesLines({ rows, series }) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState(null);
   const labels = width >= 620;
-  const height = 300, m = { top: 14, right: labels ? 132 : 14, bottom: 30, left: 48 };
+  // Room for the longest end label: its name plus a value of up to five characters, at about 7px a character.
+  const longest = Math.max(...series.map((s) => s.short.length)) + 6;
+  const height = 300, m = { top: 14, right: labels ? Math.min(220, Math.max(132, longest * 7 + 16)) : 14, bottom: 30, left: 48 };
   const innerW = width - m.left - m.right, innerH = height - m.top - m.bottom;
   const values = rows.flatMap((r) => series.map((s) => r[s.key])).filter((v) => v != null);
   const ticks = niceTicks(Math.max(...values, 1));
@@ -111,6 +113,12 @@ export function MinutesLines({ rows, series }) {
   // Spread the end labels so they never sit on top of each other.
   const ends = series.map((s) => ({ ...s, at: y(rows[last][s.key] ?? 0) })).sort((a, b) => a.at - b.at);
   for (let i = 1; i < ends.length; i++) ends[i].at = Math.max(ends[i].at, ends[i - 1].at + 15);
+  // If that pushed the lowest label past the chart, slide the stack back up.
+  const floor = m.top + innerH + 4;
+  if (ends.length && ends[ends.length - 1].at > floor) {
+    ends[ends.length - 1].at = floor;
+    for (let i = ends.length - 2; i >= 0; i--) ends[i].at = Math.min(ends[i].at, ends[i + 1].at - 15);
+  }
   const move = (event) => {
     const box = event.currentTarget.getBoundingClientRect();
     const i = Math.round(((event.clientX - box.left - m.left) / innerW) * last);

@@ -184,8 +184,10 @@ export function businessAverageKw(customersByClass, mwhByClass) {
  * average business) and its cost per kW times the local businesses' average demand. Null if anything is missing.
  */
 export function businessPower(y, withStorms = true) {
-  const customers = businessCustomers(y.customers_by_class);
-  const kw = businessAverageKw(y.customers_by_class, y.mwh_by_class);
+  // Either the city's class breakdown, or the national history's business totals (commercial plus industrial).
+  const customers = y.customers_by_class ? businessCustomers(y.customers_by_class) : y.business ?? null;
+  const kw = y.customers_by_class ? businessAverageKw(y.customers_by_class, y.mwh_by_class)
+    : customers && y.business_mwh != null ? (y.business_mwh * 1000) / customers / 8760 : null;
   const figures = withStorms ? y : { saidi_with: y.saidi_without, saifi_with: y.saifi_without };
   if (customers == null || !kw) return null; // no customers or no sales: unknown, not zero
   const perEvent = powerYear(figures, iceBusiness), perKw = powerYear(figures, iceBusinessPerKw);
@@ -239,4 +241,16 @@ export function money(n) {
   const m = n / 1e6;
   if (r(m, 0) >= 1000) return `$${r(n / 1e9, 1).toFixed(1)}B`;
   return m < 9.95 ? `$${r(m, 1).toFixed(1)}M` : `$${Math.round(m)}M`;
+}
+
+/**
+ * One utility's yearly power cost from a national history row: per home, all homes (residential customers), and
+ * businesses as a range. Any piece that cannot be computed is null, never zero.
+ */
+export function utilityCost(y) {
+  const perHome = powerYear(y);
+  const homes = perHome != null && y.residential ? perHome * y.residential : null;
+  const business = businessPower(y);
+  return { perHome, homes, business: business?.city ?? null, perBusiness: business?.perCustomer ?? null,
+    businessKw: business?.kw ?? null };
 }
