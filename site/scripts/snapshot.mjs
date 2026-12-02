@@ -146,8 +146,10 @@ const nationalOut = {
     for (const u of national.utilities_latest_year) if (comparable(u, m)) (by[u.state] ??= []).push(u);
     return [m === "saidi_with" ? "with" : "without", Object.fromEntries(Object.entries(by).map(([state, us]) => {
       const customers = us.reduce((a, u) => a + u.customers, 0);
+      // All customers in the state, ranked or not, so the map can say how much of the state the average covers.
+      const all = national.utilities_latest_year.filter((u) => u.state === state).reduce((a, u) => a + (u.customers || 0), 0);
       return [state, { avg: Math.round((us.reduce((a, u) => a + u[m] * u.customers, 0) / customers) * 10) / 10,
-        utilities: us.length, customers }];
+        utilities: us.length, customers, all_customers: all }];
     }))];
   })),
 };

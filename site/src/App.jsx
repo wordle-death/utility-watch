@@ -607,7 +607,7 @@ function NewOrleans() {
             </Tile>
             <Tile service="cost" label="Cost to households citywide, preliminary" figure={range(cost.city)}>
               {cost.reason ? cost.reason : <>estimated: water {range(cost.water.city)} plus power {range(cost.power.city)},
-              in 2026 dollars.{waterNote(cost)}{" "}
+              in {CURRENT_DOLLARS}.{waterNote(cost)}{" "}
               {cost.business ? <>Separately, power outages cost businesses an estimated{" "}
                 <b>{range(cost.business.city)}</b>, a rough figure from one federal study.</>
                 : <>Costs to businesses not yet included.</>}{" "}
@@ -743,7 +743,8 @@ function Footer({ route }) {
 }
 
 export default function App() {
-  const read = () => window.location.hash.replace(/^#/, "");
+  // Keys are plain ("utility/13478-LA"), so nothing is decoded; a trailing slash is ignored.
+  const read = () => window.location.hash.replace(/^#/, "").replace(/\/+$/, "");
   const [route, setRoute] = useState(read);
   useEffect(() => {
     const onChange = () => { setRoute(read()); window.scrollTo(0, 0); };
@@ -770,7 +771,7 @@ export default function App() {
         </div>
       )}
       {route === "new-orleans" && <Stale />}
-      <Page route={base} arg={decodeURIComponent(rest.join("/"))} />
+      <Page route={base} arg={rest.join("/")} />
       <Footer route={base} />
     </>
   );

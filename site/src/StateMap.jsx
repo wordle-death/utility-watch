@@ -20,6 +20,9 @@ const ABBR = {
 const shapes = feature(states, states.objects.states).features;
 const path = geoPath();
 
+const coverage = (v) => `${Math.round((v.customers / Math.max(v.all_customers, v.customers)) * 100)}%`;
+const NAMES = Object.fromEntries(Object.entries(ABBR).map(([name, abbr]) => [abbr, name]));
+
 export function binOf(value, measure) {
   if (value == null) return null;
   const edges = BINS[measure];
@@ -37,7 +40,7 @@ export default function StateMap({ values, measure, selected, onPick }) {
   return (
     <div className="flex flex-col gap-2">
       <div style={{ position: "relative" }}>
-        <svg viewBox="0 0 975 610" role="img" aria-label="Map of average outage minutes by state" style={{ width: "100%", height: "auto" }}>
+        <svg viewBox="0 0 975 610" role="img" aria-label="Map of average outage minutes by state; the same figures are in the table below the map" style={{ width: "100%", height: "auto" }}>
           {drawn.map(({ f, abbr, d }) => {
             const v = values[abbr];
             const bin = binOf(v?.avg, measure);
@@ -54,7 +57,7 @@ export default function StateMap({ values, measure, selected, onPick }) {
         </svg>
         <div className="small" aria-live="polite" style={{ minHeight: "1.5em" }}>
           {hover ? <><b>{Object.keys(ABBR).find((k) => ABBR[k] === hover)}</b>{" "}
-            {info ? `· ${whole(info.avg)} minutes per customer · ${info.utilities} ranked ${info.utilities === 1 ? "utility" : "utilities"}, ${whole(info.customers)} customers`
+            {info ? `· ${whole(info.avg)} minutes per customer · ${info.utilities} ranked ${info.utilities === 1 ? "utility" : "utilities"}, covering ${coverage(info)} of the state's customers`
               : "· no ranked utilities"}</> : <span className="muted">Point at a state for its figure; click to list its utilities.</span>}
         </div>
       </div>
@@ -62,6 +65,22 @@ export default function StateMap({ values, measure, selected, onPick }) {
         {RAMP.map((c, i) => <span key={c}><i style={{ background: c }} />{labels[i]} min</span>)}
         <span><i style={{ background: "var(--wash)" }} />no ranked utility</span>
       </div>
+      <details>
+        <summary className="small">The map's numbers as a table</summary>
+        <div className="scroll-x">
+          <table>
+            <thead><tr><th>State</th><th className="num">Minutes per customer</th><th className="num">Ranked utilities</th>
+              <th className="num">Share of customers covered</th><th>List</th></tr></thead>
+            <tbody>
+              {Object.entries(values).sort((a, b) => NAMES[a[0]]?.localeCompare(NAMES[b[0]] ?? b[0]) ?? 0).map(([abbr, v]) => (
+                <tr key={abbr}><td>{NAMES[abbr] ?? abbr}</td><td className="num">{whole(v.avg)}</td>
+                  <td className="num">{v.utilities}</td><td className="num">{coverage(v)}</td>
+                  <td><button type="button" className="link" onClick={() => onPick(abbr)}>Show utilities</button></td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
     </div>
   );
 }

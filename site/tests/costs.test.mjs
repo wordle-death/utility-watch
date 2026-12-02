@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { CPI, LONG_MAX_DAYS, WATER, MIN_STORM_SAIFI, longFactor, powerYear, stormMinutes, stormSplit, iceBusinessPerKw as perKw, advisoryCost, businessAverageKw, businessCustomers, businessPower, iceBusiness, iceBusinessPerKw, iceResidential, money, outageCost, powerPerCustomer, waterForYear } from "../src/costs.js";
+import { utilityCost, CPI, LONG_MAX_DAYS, WATER, MIN_STORM_SAIFI, longFactor, powerYear, stormMinutes, stormSplit, iceBusinessPerKw as perKw, advisoryCost, businessAverageKw, businessCustomers, businessPower, iceBusiness, iceBusinessPerKw, iceResidential, money, outageCost, powerPerCustomer, waterForYear } from "../src/costs.js";
 
 const now = (x, year) => (x * CPI.current) / CPI[year];
 
@@ -128,4 +128,18 @@ test("too few storm outages are not priced apart", () => {
   assert.equal(stormSplit({ ...y, saifi_with: 1.45, saidi_with: 500 }).reason, "too_few");
   assert.equal(stormSplit({ saidi_with: 100, saifi_with: 1 }).reason, "missing");
   assert.equal(stormSplit({ ...y, saifi_without: 0, saidi_without: 0 }).reason, "disagree");
+});
+
+test("utility cost from a national history row", () => {
+  const row = { saidi_with: 240, saifi_with: 2, saidi_without: 240, saifi_without: 2, residential: 1000, business: 100,
+    business_mwh: 100 * 20 * 8.76 }; // 20 kW each
+  const c = utilityCost(row);
+  assert.ok(Math.abs(c.perHome - 2 * iceResidential(120)) < 1e-9);
+  assert.ok(Math.abs(c.homes - 1000 * c.perHome) < 1e-6);
+  assert.ok(Math.abs(c.businessKw - 20) < 1e-9);
+  assert.ok(c.business.low > 0 && c.business.high >= c.business.low);
+  // Missing pieces are null, never zero.
+  assert.equal(utilityCost({ ...row, residential: null }).homes, null);
+  assert.equal(utilityCost({ ...row, business: null }).business, null);
+  assert.equal(utilityCost({ ...row, saidi_with: null, saifi_with: null }).perHome, null);
 });

@@ -18,6 +18,7 @@ const usAverage = Object.fromEntries(national.by_year.map((y) => [y.year, y]));
 /** Why a row has no standing: so a blank is never mistaken for a good or bad score. */
 export function unranked(row) {
   if (!row) return "No report";
+  if (row.with_below_without) return "Filing doesn't add up; not ranked";
   if (!row.ieee) return "Own method; not ranked";
   if (row.customers != null && row.customers < 1000) return "Too small to rank";
   return "Not reported";
@@ -41,6 +42,15 @@ export function Loading({ error }) {
         : "Loading the utility history…"}</p>
     </main>
   );
+}
+
+/** Why a household or business cost is blank, so a dash is never read as zero. */
+export function costGap(row) {
+  if (!row) return null;
+  if (row.with_below_without) return "the filing's storm figures don't add up";
+  if (row.saidi_with == null || row.saifi_with == null) return "outage figures not reported";
+  if (!row.residential) return "residential customers not reported (common for Texas delivery utilities)";
+  return null;
 }
 
 export default function Utility({ arg }) {
@@ -87,15 +97,20 @@ export default function Utility({ arg }) {
         </div>
         <div className="grid gap-3 sm:grid-cols-3">
           <Tile service="power" label={`Minutes without power per customer, ${last?.year ?? ""}`} figure={whole(latest?.mine)}>
-            measured, as the utility reported it; U.S. average {whole(latest?.us)}, similar utilities {whole(latest?.peers)}
+            measured, as the utility reported it; U.S. average {whole(latest?.us)}
+            {latest?.peers != null ? `, median of ${latest[`peers_${measure}`]} similar utilities (including this one) ${whole(latest.peers)}` : ""}
+            {latest?.with_below_without ? ". This year's filing reports fewer minutes with storms than without, which can't be right, so the with-storms figures are left out" : ""}
           </Tile>
           <Tile service="power" label="Reliability percentile" figure={p ? ordinal(p) : "–"}>
             {p ? `higher is better: as little outage time as, or less than, about ${p}% of ranked utilities` : unranked(latest)}
           </Tile>
           <Tile service="cost" label={`Cost of outages to households, ${last?.year ?? ""}, preliminary`} figure={money(latest?.cost.homes)}>
-            estimated: {money(latest?.cost.perHome)} per home a year
+            {latest?.cost.homes == null && costGap(latest) ? `Not shown: ${costGap(latest)}. ` : ""}
+            {latest?.cost.perHome != null ? `estimated: ${money(latest.cost.perHome)} per home a year` : ""}
             {latest?.cost.business ? <>. Separately, businesses: {range(latest.cost.business)}, a rough figure</> : ""}.
-            In {CURRENT_DOLLARS}. <a href="#method-cost">How</a>
+            In {CURRENT_DOLLARS}.
+            {u.key === "13478-LA" ? " The New Orleans page counts Census households instead of Entergy's residential accounts, so its figure is a little lower." : ""}{" "}
+            <a href="#method-cost">How</a>
           </Tile>
         </div>
       </header>
@@ -108,7 +123,8 @@ export default function Utility({ arg }) {
           <MinutesLines rows={rows} series={series} />
           <p className="small muted">Measured: the utility's own reports on federal Form EIA-861,{" "}
             {measure === "with" ? "every outage counted, storms included" : "leaving out days the utility counted as major storms"}.
-            Similar utilities: {TYPE_NOTE.toLowerCase()} The U.S. average is weighted by customers.</p>
+            Similar utilities: {TYPE_NOTE.toLowerCase()} The median includes this utility. The U.S. average is weighted by
+            customers.</p>
         </div>
       </Section>
 
@@ -147,12 +163,13 @@ export default function Utility({ arg }) {
             standard's rules.</li>
           <li><b>Percentile</b> compares utilities that measure outages the standard way (IEEE 1366) and have at least
             1,000 customers. Others are shown but not ranked.</li>
-          <li><b>Similar utilities:</b> {TYPE_NOTE}</li>
+          <li><b>Similar utilities:</b> {TYPE_NOTE} The median includes the utility itself.</li>
           <li id="method-cost"><b>Costs</b> are estimates, using the method on the{" "}
             <a href="#new-orleans">New Orleans page</a>: the federal ICE calculator's cost of an outage by its length, major
             storms priced apart from everyday outages, and outages past a day priced with a long-outage study from Puerto
             Rico. Households are the utility's residential customers; businesses are its commercial and industrial
-            customers, assumed to have the same outages. Business figures are rough.
+            customers, assumed to have the same outages; a business cost is left blank when the utility did not report
+            both commercial and industrial customers. Business figures are rough.
             {split && !split.split && split.reason === "too_few" ? " In the latest year, storms caused too few outages to price apart." : ""}</li>
         </ul>
       </Section>

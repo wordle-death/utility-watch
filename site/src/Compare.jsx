@@ -5,16 +5,12 @@ import { Section } from "./App.jsx";
 import { whole } from "./format.js";
 import { CURRENT_DOLLARS, money, utilityCost } from "./costs.js";
 import { latestRow } from "./history.js";
-import { Loading, TYPE_NOTE, ordinal, percentile, range, shortName, unranked, useHistory } from "./Utility.jsx";
+import { MAX_COMPARE, parseKeys } from "./keys.js";
+export { MAX_COMPARE };
+import { Loading, TYPE_NOTE, costGap, ordinal, percentile, range, shortName, unranked, useHistory } from "./Utility.jsx";
 
-export const MAX_COMPARE = 4;
 const COLORS = ["var(--series-1)", "var(--series-2)", "var(--series-3)", "var(--series-4)"];
 const key = (u) => `${u.id}-${u.state}`;
-
-/** "13478-LA,6452-GA" → valid, distinct keys, at most four. */
-export function parseKeys(arg) {
-  return [...new Set((arg || "").split(",").map((k) => k.trim()).filter((k) => /^\d+-[A-Z]{2}$/.test(k)))].slice(0, MAX_COMPARE);
-}
 
 export default function Compare({ arg }) {
   const { data, error } = useHistory();
@@ -22,14 +18,19 @@ export default function Compare({ arg }) {
   const [query, setQuery] = useState("");
   const [measure, setMeasure] = useState("with");
   const go = (next) => { window.location.hash = `compare/${next.join(",")}`; };
+  const pool = useMemo(() => (data ? Object.values(data.utilities).map((u) => {
+    const [id, state] = u.key.split("-");
+    return { id: Number(id), state, name: u.name, customers: latestRow(u)?.customers ?? null };
+  }) : national.utilities), [data]);
   const matches = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (q.length < 2) return [];
-    return national.utilities.filter((u) => u.name.toLowerCase().includes(q) && !keys.includes(key(u)))
+    return pool.filter((u) => u.name.toLowerCase().includes(q) && !keys.includes(key(u)))
       .sort((a, b) => (b.customers || 0) - (a.customers || 0)).slice(0, 8);
-  }, [query, keys.join(",")]);
+  }, [query, keys.join(","), pool]);
   if (!data) return <Loading error={error} />;
   const picked = keys.map((k) => data.utilities[k]).filter(Boolean);
+  const go2 = (k) => { setQuery(""); go([...keys.filter((x) => data.utilities[x]), k]); };
   const missing = keys.filter((k) => !data.utilities[k]);
 
   // One row per year, one column per utility.
@@ -54,7 +55,8 @@ export default function Compare({ arg }) {
       (r) => { const p = percentile(r?.[`pct_better_${measure}`]); return p ? ordinal(p) : <span className="small muted">{unranked(r)}</span>; }],
     ["Similar utilities' median minutes", (r) => whole(r?.[`peer_median_${measure}`])],
     ["Cost to households a year, per home (estimated)", (r) => money(r?.cost.perHome)],
-    ["Cost to all households (estimated)", (r) => money(r?.cost.homes)],
+    ["Cost to all households (estimated)", (r) => (r?.cost.homes == null && costGap(r)
+      ? <span className="small muted">Not shown: {costGap(r)}</span> : money(r?.cost.homes))],
     ["Cost to businesses (rough estimate)", (r) => range(r?.cost.business)],
   ];
 
@@ -77,8 +79,11 @@ export default function Compare({ arg }) {
             </span>
           ))}
         </div>
-        {missing.length > 0 && <p className="small muted">Not found and left out: {missing.join(", ")}.</p>}
-        {keys.length < MAX_COMPARE && (
+        {missing.length > 0 && (
+          <p className="small muted">Not found and left out: {missing.join(", ")}.{" "}
+            <button type="button" className="link" onClick={() => go(keys.filter((k) => !missing.includes(k)))}>Remove</button></p>
+        )}
+        {picked.length < MAX_COMPARE && (
           <div className="flex flex-col gap-1" style={{ maxWidth: 520 }}>
             <label className="small muted" htmlFor="compare-search">Add a utility</label>
             <input id="compare-search" type="search" placeholder="Entergy, Georgia Power, City of…" value={query}
@@ -88,7 +93,7 @@ export default function Compare({ arg }) {
                 {matches.map((u) => (
                   <li key={key(u)}>
                     <button type="button" className="link" style={{ textAlign: "left", width: "100%", padding: "6px 8px" }}
-                      onClick={() => { setQuery(""); go([...keys, key(u)]); }}>
+                      onClick={() => go2(key(u))}>
                       {u.name} <span className="muted">· {u.state} · {whole(u.customers)} customers</span>
                     </button>
                   </li>

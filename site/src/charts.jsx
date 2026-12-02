@@ -111,7 +111,8 @@ export function MinutesLines({ rows, series }) {
   };
   const last = rows.length - 1;
   // Spread the end labels so they never sit on top of each other.
-  const ends = series.map((s) => ({ ...s, at: y(rows[last][s.key] ?? 0) })).sort((a, b) => a.at - b.at);
+  const ends = series.filter((s) => rows[last][s.key] != null).map((s) => ({ ...s, at: y(rows[last][s.key]) }))
+    .sort((a, b) => a.at - b.at);
   for (let i = 1; i < ends.length; i++) ends[i].at = Math.max(ends[i].at, ends[i - 1].at + 15);
   // If that pushed the lowest label past the chart, slide the stack back up.
   const floor = m.top + innerH + 4;

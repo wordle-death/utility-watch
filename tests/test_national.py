@@ -159,5 +159,19 @@ class HistoryTests(unittest.TestCase):
             reliability.history(df)
 
 
+
+class ImpossibleFilingTests(unittest.TestCase):
+    def test_with_storms_below_without_is_blanked_and_flagged(self):
+        df = reliability.tidy(pd.DataFrame([{"report_date": "2025-01-01", "utility_id_eia": 13216, "utility_name_eia": "NES",
+            "state": "TN", "entity_type": "Municipal", "customers": 461000, "standard": "ieee",
+            "saidi_w_major_event_days_minutes": 0.0, "saidi_wo_major_event_days_minutes": 83.0,
+            "saifi_w_major_event_days_customers": 0.0, "saifi_wo_major_event_days_customers": 0.9}]))
+        row = df.iloc[0]
+        self.assertTrue(row["with_below_without"])
+        self.assertTrue(pd.isna(row["saidi_with"]) and pd.isna(row["saifi_with"]))
+        self.assertEqual(row["saidi_without"], 83.0)
+        self.assertTrue(reliability.rank(df, 2025, "saidi_with").empty)
+
+
 if __name__ == "__main__":
     unittest.main()

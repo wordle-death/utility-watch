@@ -4,7 +4,7 @@ import { MinutesLines } from "./charts.jsx";
 import { Section, Tile } from "./App.jsx";
 import { whole } from "./format.js";
 import { money } from "./costs.js";
-import { MAX_COMPARE } from "./Compare.jsx";
+import { MAX_COMPARE } from "./keys.js";
 
 const SERIES = [
   { key: "saidi_with_avg", short: "With storms", color: "var(--series-1)" },

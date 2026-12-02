@@ -33,7 +33,7 @@ HISTORY_OUT = OUT.parent / "utilities.json"
 HISTORY_FIELDS = ["year", "customers", "ieee", "saidi_with", "saidi_without", "saifi_with", "saifi_without",
                   "residential", "business", "business_mwh",
                   "pct_better_with", "pct_better_without", "peer_median_with", "peer_median_without",
-                  "peers_with", "peers_without"]
+                  "peers_with", "peers_without", "with_below_without"]
 MIN_HISTORY = 1000  # fewer utilities than this means the source table changed
 MIN_CUSTOMERS = 1000  # ignore very small systems when ranking
 MIN_POOL = 500  # fewer comparable utilities than this in the latest year means the source table changed
@@ -59,12 +59,17 @@ def tidy(raw):
     for measure in ("saidi_with", "saidi_without"):
         bad = (df[measure] < 0) | (df[measure] > MINUTES_IN_YEAR) | ((df[measure] == df["utility_id_eia"]) & (df["utility_id_eia"] >= 1000))
         df.loc[bad, measure] = float("nan")
+    # With storms can never be less than without them. Nashville Electric Service filed 0 with storms and 83 without
+    # (2024, 2025). Blank the with-storms figures and flag the row rather than rank a 0 as the best in the nation.
+    broken = (df["saidi_with"] < df["saidi_without"]) | (df["saifi_with"] < df["saifi_without"])
+    df["with_below_without"] = broken.fillna(False)
+    df.loc[df["with_below_without"], ["saidi_with", "saifi_with"]] = float("nan")
     df = df.dropna(subset=["saidi_with", "saidi_without"], how="all")
     df = df.sort_values("ieee", ascending=False).drop_duplicates(["utility_id_eia", "state", "year"])
     if "data_maturity" not in df:
         df["data_maturity"] = None
     keep = ["utility_id_eia", "utility_name_eia", "state", "entity_type", "year", "customers",
-            "standard", "ieee", "data_maturity", *COLUMNS.values()]
+            "standard", "ieee", "data_maturity", "with_below_without", *COLUMNS.values()]
     return df[keep].sort_values(["year", "utility_id_eia", "state"]).reset_index(drop=True)
 
 
@@ -132,6 +137,7 @@ def build(df):
             "entity_type": row.entity_type, "customers": _num(row.customers), "standard": row.standard,
             "saidi_with": _num(row.saidi_with), "saidi_without": _num(row.saidi_without),
             "saifi_with": _num(row.saifi_with), "saifi_without": _num(row.saifi_without),
+            "with_below_without": bool(row.with_below_without),
         })
     national = []
     for year in sorted(df["year"].unique()):
@@ -260,7 +266,7 @@ def history(df, sales=None):
         entry["rows"].append([
             int(row.year), _num(row.customers), bool(row.ieee), _num(row.saidi_with), _num(row.saidi_without),
             _num(row.saifi_with), _num(row.saifi_without), _num(row.residential), _num(row.business),
-            _num(row.business_mwh), w[0], wo[0], w[1], wo[1], w[2], wo[2],
+            _num(row.business_mwh), w[0], wo[0], w[1], wo[1], w[2], wo[2], bool(row.with_below_without),
         ])
     if len(utilities) < MIN_HISTORY:
         raise ValueError(f"only {len(utilities)} utilities in the history; the source table has changed")
