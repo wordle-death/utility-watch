@@ -1,46 +1,20 @@
 {
  "empty_streak": 0,
  "events": {
-  "261224291": {
-   "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 4.5,
-   "customers": 6,
-   "etr": null,
-   "first_seen": "2026-12-01T23:19:24Z",
-   "id": "261224291",
-   "in_progress_first_seen": "2026-12-01T23:19:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T00:04:24Z",
-   "lat": 33.19589875269875,
-   "lon": -111.57855089217949,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 6,
-   "pending": false,
-   "places": [
-    "N GARY  RD TO N GANTZEL  RD AND W EMPIRE  RD TO W SKYLINE  DR"
-   ],
-   "planned": false,
-   "start": "2026-12-01T23:18:46Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261224297": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 115.4,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 159.92749999999998,
    "customers": 639,
    "etr": null,
    "first_seen": "2026-12-02T00:04:24Z",
    "id": "261224297",
    "in_progress_first_seen": "2026-12-02T00:04:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-02T00:04:24Z",
+   "last_seen": "2026-12-02T00:19:25Z",
    "lat": 33.46012301171915,
    "lon": -111.979507575413,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 639,
    "pending": false,
@@ -131,6 +105,7 @@
   "261224236": "2026-12-01T20:34:25Z",
   "261224252": "2026-12-01T23:49:24Z",
   "261224266": "2026-12-01T23:49:24Z",
+  "261224291": "2026-12-02T00:19:25Z",
   "261224294": "2026-12-02T00:04:24Z"
  }
 }
