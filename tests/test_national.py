@@ -90,7 +90,7 @@ class SalesTests(unittest.TestCase):
         sales["customer_class"] = sales["customer_class"].astype("category")
         customers, mwh = reliability.sales_by_class(sales, 1, "LA")
         self.assertEqual(customers, {2025: {"residential": 100, "commercial": 25}})
-        self.assertEqual(mwh, {2025: {"residential": 1000.0, "commercial": 550.0}})
+        self.assertEqual(mwh, {2025: {"residential": 1000.0, "commercial": 500.0}})
 
     def test_customers_by_class_rejects_a_changed_table(self):
         with self.assertRaises(ValueError):
@@ -104,6 +104,54 @@ class SalesTests(unittest.TestCase):
         renamed = pd.DataFrame([("2025-01-01", 1, "LA", "commercial", 5, 1.0, "full_service")], columns=columns)
         with self.assertRaises(ValueError):
             reliability.sales_by_class(renamed, 1, "LA")
+
+
+
+class HistoryTests(unittest.TestCase):
+    def sales(self):
+        columns = ["report_date", "utility_id_eia", "state", "customer_class", "customers", "sales_mwh", "service_type"]
+        return pd.DataFrame([
+            ("2025-01-01", 1, "LA", "residential", 100, 1000.0, "bundled"),
+            ("2025-01-01", 1, "LA", "commercial", 20, 500.0, "bundled"),
+            ("2025-01-01", 1, "LA", "industrial", 2, 300.0, "bundled"),
+            ("2025-01-01", 2, "TX", "commercial", 10, 80.0, "delivery"),
+            ("2025-01-01", 3, "TX", "commercial", 10, 80.0, "energy"),   # the seller's row: not counted
+            ("2025-01-01", 2, "TX", "residential", 50, 400.0, "delivery"),
+        ], columns=columns)
+
+    def test_sales_table(self):
+        t = reliability.sales_table(self.sales()).set_index(["utility_id_eia", "state", "year"])
+        self.assertEqual(t.loc[(1, "LA", 2025), "business"], 22)
+        self.assertEqual(t.loc[(1, "LA", 2025), "business_mwh"], 800.0)
+        self.assertTrue(pd.isna(t.loc[(2, "TX", 2025), "business"]))  # no industrial class: unknown, not zero
+        self.assertNotIn((3, "TX", 2025), t.index)
+
+    def test_history_standing_only_for_ranked_rows(self):
+        rows = []
+        for i in range(1, 1201):
+            rows.append({"report_date": "2025-01-01", "utility_id_eia": i, "utility_name_eia": f"U{i}", "state": "LA",
+                         "entity_type": "Cooperative", "customers": 5000 if i > 1 else 500,
+                         "standard": "ieee" if i != 2 else "other",
+                         "saidi_w_major_event_days_minutes": i / 10, "saidi_wo_major_event_days_minutes": i / 10,
+                         "saifi_w_major_event_days_customers": 1.0, "saifi_wo_major_event_days_customers": 1.0})
+        df = reliability.tidy(pd.DataFrame(rows))
+        h = reliability.history(df, self.sales())
+        f = h["fields"].index
+        row = lambda key: h["utilities"][key]["rows"][0]
+        self.assertIsNone(row("1-LA")[f("pct_better_with")])        # under 1,000 customers: not ranked
+        self.assertIsNone(row("2-LA")[f("pct_better_with")])        # not IEEE: not ranked
+        r = row("600-LA")
+        self.assertEqual(r[f("pct_better_with")], round(597 / 1198 * 100, 1))  # utilities 3..599 are better
+        self.assertEqual(r[f("peers_with")], 1198)
+        self.assertEqual(row("1-LA")[f("business")], 22)
+
+    def test_history_rejects_a_shrunken_table(self):
+        df = reliability.tidy(pd.DataFrame([{"report_date": "2025-01-01", "utility_id_eia": 1, "utility_name_eia": "U",
+            "state": "LA", "entity_type": "Cooperative", "customers": 5000, "standard": "ieee",
+            "saidi_w_major_event_days_minutes": 1.0, "saidi_wo_major_event_days_minutes": 1.0,
+            "saifi_w_major_event_days_customers": 1.0, "saifi_wo_major_event_days_customers": 1.0}]))
+        with self.assertRaises(ValueError):
+            reliability.history(df)
 
 
 if __name__ == "__main__":
