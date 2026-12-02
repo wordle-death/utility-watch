@@ -45,7 +45,13 @@ jobs:
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
       - run: python -m collectors.swbno_releases --dry-run
       - run: pip install -q -r national/requirements.txt
-      - run: python -m national.reliability --inspect
+      - run: python -m national.reliability --inspect --history-to /tmp/national/utilities.json
+      # The full history, so a branch can be checked against real data before the monthly job writes it.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: national-history
+          path: /tmp/national/utilities.json
+          retention-days: 7
       # Confirm the hosting credentials work, without deploying anything.
       - name: Check Cloudflare credentials
         env:

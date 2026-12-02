@@ -219,6 +219,10 @@ def sales_table(sales):
     out["residential"] = get("customers", "residential")
     out["business"] = get("customers", "commercial") + get("customers", "industrial")
     out["business_mwh"] = get("sales_mwh", "commercial") + get("sales_mwh", "industrial")
+    # Some utilities file all zeros (Texas delivery companies, whose customers are reported by the retail sellers).
+    # No customers in any class means not reported, not a utility without customers.
+    out.loc[(out["residential"].fillna(0) == 0) & (out["business"].fillna(0) == 0),
+            ["residential", "business", "business_mwh"]] = float("nan")
     return out.reset_index()
 
 
@@ -274,6 +278,7 @@ def main(argv=None):
     parser.add_argument("--inspect", action="store_true")
     parser.add_argument("--find", default="Entergy New Orleans")
     parser.add_argument("--no-sales", action="store_true", help="skip the customers-by-class table")
+    parser.add_argument("--history-to", type=Path, help="with --inspect, also write the full history here")
     args = parser.parse_args(argv)
 
     raw = pd.read_parquet(URL)
@@ -308,6 +313,9 @@ def main(argv=None):
         print(sales_table(sales).query("utility_id_eia in [13478, 44372]").tail(6).to_string())
         h = history(df, sales)
         print("history utilities", len(h["utilities"]), "json bytes", len(json.dumps(h, separators=(",", ":"))))
+        if args.history_to:
+            args.history_to.parent.mkdir(parents=True, exist_ok=True)
+            args.history_to.write_text(json.dumps(h, separators=(",", ":")) + "\n", encoding="utf-8")
         print(json.dumps(h["utilities"].get("13478-LA"))[:1500])
     if args.inspect:
         return 0

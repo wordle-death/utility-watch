@@ -117,6 +117,9 @@ class HistoryTests(unittest.TestCase):
             ("2025-01-01", 2, "TX", "commercial", 10, 80.0, "delivery"),
             ("2025-01-01", 3, "TX", "commercial", 10, 80.0, "energy"),   # the seller's row: not counted
             ("2025-01-01", 2, "TX", "residential", 50, 400.0, "delivery"),
+            ("2025-01-01", 4, "TX", "residential", 0, 0.0, "delivery"),   # all zeros: not reported
+            ("2025-01-01", 4, "TX", "commercial", 0, 0.0, "delivery"),
+            ("2025-01-01", 4, "TX", "industrial", 0, 0.0, "delivery"),
         ], columns=columns)
 
     def test_sales_table(self):
@@ -125,6 +128,8 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(t.loc[(1, "LA", 2025), "business_mwh"], 800.0)
         self.assertTrue(pd.isna(t.loc[(2, "TX", 2025), "business"]))  # no industrial class: unknown, not zero
         self.assertNotIn((3, "TX", 2025), t.index)
+        self.assertTrue(pd.isna(t.loc[(4, "TX", 2025), "residential"]))
+        self.assertTrue(pd.isna(t.loc[(4, "TX", 2025), "business"]))
 
     def test_history_standing_only_for_ranked_rows(self):
         rows = []
