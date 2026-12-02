@@ -55,19 +55,20 @@ jobs:
         run: |
           python - <<'PY'
           import json, urllib.request
-          base = "https://services6.arcgis.com/tboeqGwETr5ppr5Q/ArcGIS/rest/services/Electric_Retail_Service_Territories/FeatureServer"
+          base = "https://maps.nccs.nasa.gov/mapping/rest/services/hifld_open/energy/FeatureServer"
           get = lambda url: json.load(urllib.request.urlopen(url, timeout=60))
-          svc = get(base + "?f=json")
-          print("layers", [(l["id"], l["name"]) for l in svc.get("layers", [])])
-          lid = svc["layers"][0]["id"]
+          lid = 26
           layer = get(f"{base}/{lid}?f=json")
           print("name", layer.get("name"), "maxRecordCount", layer.get("maxRecordCount"), "formats", layer.get("supportedQueryFormats"),
                 "pagination", layer.get("advancedQueryCapabilities", {}).get("supportsPagination"), "edited", layer.get("editingInfo"))
           print("fields", [f["name"] for f in layer["fields"]])
+          import time; t = time.time()
+          geo = urllib.request.urlopen(f"{base}/{lid}/query?where=1%3D1&outFields=id,state&returnGeometry=true&maxAllowableOffset=0.02&geometryPrecision=3&outSR=4326&resultRecordCount=500&f=geojson", timeout=120).read()
+          print("500 features simplified bytes", len(geo), "seconds", round(time.time() - t, 1))
           print("count", get(f"{base}/{lid}/query?where=1%3D1&returnCountOnly=true&f=json"))
           sample = get(f"{base}/{lid}/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=3&f=json")
           print(json.dumps([f["attributes"] for f in sample["features"]], indent=1)[:3000])
-          n = get(f"{base}/{lid}/query?where=NAME+LIKE+%27%25ENTERGY+NEW+ORLEANS%25%27&outFields=*&returnGeometry=false&f=json")
+          n = get(f"{base}/{lid}/query?where=upper(name)+LIKE+%27%25ENTERGY+NEW+ORLEANS%25%27&outFields=*&returnGeometry=false&f=json")
           print(json.dumps([f["attributes"] for f in n.get("features", [])], indent=1)[:2000])
           PY
       # TEMPORARY (national-tools branch): publish the full history to a scratch branch so the site can be checked
