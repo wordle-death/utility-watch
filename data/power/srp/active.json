@@ -4,14 +4,14 @@
   "261224610": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 55.0,
-   "customer_hours_observed": 1638.75,
+   "customer_hours_observed": 1969.7775,
    "customers": 1311,
    "etr": null,
    "first_seen": "2026-12-02T17:49:25Z",
    "id": "261224610",
    "in_progress_first_seen": "2026-12-02T17:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T19:04:25Z",
+   "last_seen": "2026-12-02T19:19:34Z",
    "lat": 33.350392219267945,
    "lon": -112.082153173354,
    "max_gap_minutes": 15,
@@ -30,14 +30,14 @@
   "261224636": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 4.1,
-   "customer_hours_observed": 90.74083333333334,
+   "customer_hours_observed": 99.07333333333334,
    "customers": 33,
    "etr": null,
    "first_seen": "2026-12-02T16:19:26Z",
    "id": "261224636",
    "in_progress_first_seen": "2026-12-02T16:19:26Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-02T19:04:25Z",
+   "last_seen": "2026-12-02T19:19:34Z",
    "lat": 33.405212566939,
    "lon": -111.58396049464551,
    "max_gap_minutes": 15,
@@ -49,32 +49,6 @@
    ],
    "planned": true,
    "start": "2026-12-02T16:11:54Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261224727": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 32.0,
-   "customer_hours_observed": 0.0,
-   "customers": 225,
-   "etr": null,
-   "first_seen": "2026-12-02T19:04:25Z",
-   "id": "261224727",
-   "in_progress_first_seen": "2026-12-02T19:04:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T19:04:25Z",
-   "lat": 33.435755344326495,
-   "lon": -111.84034786306799,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 225,
-   "pending": false,
-   "places": [
-    "N EXTENSION  RD TO N CENTER  ST AND W MCLELLAN  RD TO W RIO SALADO  PKWY"
-   ],
-   "planned": false,
-   "start": "2026-12-02T18:55:53Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -196,6 +170,7 @@
   "261224638": "2026-12-02T16:49:25Z",
   "261224640": "2026-12-02T17:19:24Z",
   "261224702": "2026-12-02T18:34:30Z",
-  "261224712": "2026-12-02T18:49:33Z"
+  "261224712": "2026-12-02T18:49:33Z",
+  "261224727": "2026-12-02T19:19:34Z"
  }
 }
