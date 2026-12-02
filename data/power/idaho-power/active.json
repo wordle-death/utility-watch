@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003015": {
-   "cause": "Vehicle Accident",
-   "customer_hours_before_first_seen": 8.7,
-   "customer_hours_observed": 136.5325,
-   "customers": 39,
-   "etr": "2026-12-02T06:30:00Z",
-   "first_seen": "2026-12-02T01:19:24Z",
-   "id": "2600003015",
-   "in_progress_first_seen": "2026-12-02T01:19:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T04:49:27Z",
-   "lat": 43.64899784,
-   "lon": -116.49013259,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 39,
-   "pending": false,
-   "places": [
-    "MERIDIAN"
-   ],
-   "planned": false,
-   "start": "2026-12-02T01:06:02Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83646"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002005": "2026-11-25T20:19:22Z",
   "2600002113": "2026-11-25T21:34:22Z",
@@ -88,6 +59,7 @@
   "2600002943": "2026-12-01T18:04:23Z",
   "2600002951": "2026-12-01T19:34:26Z",
   "2600002985": "2026-12-01T21:49:24Z",
-  "2600003003": "2026-12-02T01:04:25Z"
+  "2600003003": "2026-12-02T01:04:25Z",
+  "2600003015": "2026-12-02T05:04:24Z"
  }
 }
