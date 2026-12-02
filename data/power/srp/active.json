@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261224499": {
-   "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 4.003333333333334,
-   "customers": 2,
-   "etr": null,
-   "first_seen": "2026-12-02T16:34:24Z",
-   "id": "261224499",
-   "in_progress_first_seen": "2026-12-02T16:34:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T18:34:30Z",
-   "lat": 33.73750166761535,
-   "lon": -111.72729076441,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 2,
-   "pending": false,
-   "places": [
-    "N 160TH  ST TO N 168TH  ST AND E RIO VERDE  DR TO E PINNACLE VISTA  DR"
-   ],
-   "planned": false,
-   "start": "2026-12-02T16:33:26Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261224610": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 55.0,
-   "customer_hours_observed": 985.0708333333333,
+   "customer_hours_observed": 1313.9133333333334,
    "customers": 1311,
    "etr": null,
    "first_seen": "2026-12-02T17:49:25Z",
    "id": "261224610",
    "in_progress_first_seen": "2026-12-02T17:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T18:34:30Z",
+   "last_seen": "2026-12-02T18:49:33Z",
    "lat": 33.350392219267945,
    "lon": -112.082153173354,
    "max_gap_minutes": 15,
@@ -56,14 +30,14 @@
   "261224636": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 4.1,
-   "customer_hours_observed": 74.28666666666668,
+   "customer_hours_observed": 82.56416666666668,
    "customers": 33,
    "etr": null,
    "first_seen": "2026-12-02T16:19:26Z",
    "id": "261224636",
    "in_progress_first_seen": "2026-12-02T16:19:26Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-02T18:34:30Z",
+   "last_seen": "2026-12-02T18:49:33Z",
    "lat": 33.405212566939,
    "lon": -111.58396049464551,
    "max_gap_minutes": 15,
@@ -75,32 +49,6 @@
    ],
    "planned": true,
    "start": "2026-12-02T16:11:54Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261224712": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 13.7,
-   "customer_hours_observed": 0.0,
-   "customers": 281,
-   "etr": null,
-   "first_seen": "2026-12-02T18:34:30Z",
-   "id": "261224712",
-   "in_progress_first_seen": "2026-12-02T18:34:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T18:34:30Z",
-   "lat": 33.483046072268195,
-   "lon": -111.8464027289215,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 281,
-   "pending": false,
-   "places": [
-    "N LONGMORE  RD TO N BEELINE  HWY AND E CAMELBACK  RD TO W LEHI  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-02T18:31:34Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -203,6 +151,7 @@
   "261224480": "2026-12-02T07:13:04Z",
   "261224482": "2026-12-02T07:04:23Z",
   "261224498": "2026-12-02T08:49:25Z",
+  "261224499": "2026-12-02T18:49:33Z",
   "261224500": "2026-12-02T07:19:24Z",
   "261224506": "2026-12-02T13:49:24Z",
   "261224516": "2026-12-02T18:34:30Z",
@@ -220,6 +169,7 @@
   "261224618": "2026-12-02T16:34:24Z",
   "261224638": "2026-12-02T16:49:25Z",
   "261224640": "2026-12-02T17:19:24Z",
-  "261224702": "2026-12-02T18:34:30Z"
+  "261224702": "2026-12-02T18:34:30Z",
+  "261224712": "2026-12-02T18:49:33Z"
  }
 }
