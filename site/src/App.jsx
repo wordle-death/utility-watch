@@ -6,7 +6,7 @@ import nationalData from "./data/national.json";
 const nationalCount = nationalData.utilities.length;
 import { YearBars, MinutesLines } from "./charts.jsx";
 import { FLAGS, day, dayTime, millions, short, whole } from "./format.js";
-import { CPI_SOURCE, CURRENT_DOLLARS, ICE_SOURCE, SALES_SOURCE, WATER, advisoryCost, businessCustomers, iceBusiness,
+import { CPI_SOURCE, CURRENT_DOLLARS, ICE_SOURCE, SALES_SOURCE, WATER, advisoryCost, businessPower, iceBusiness,
   iceResidential, money,
   outageCost, powerPerCustomer, waterForYear } from "./costs.js";
 
@@ -291,12 +291,11 @@ function costs(latest, year) {
   };
   const add = (key) => (w && p ? { low: w[key].low + p[key].low, high: w[key].high + p[key].high } : null);
   // Businesses: commercial and industrial customers in the same year's filing, same outages, ICE business cost.
-  const businesses = businessCustomers(latest.customers_by_class);
-  const perBusiness = powerPerCustomer(latest.saidi_with, latest.saifi_with, iceBusiness);
-  const business = businesses != null && perBusiness != null
-    ? { customers: businesses, perCustomer: perBusiness, city: { low: perBusiness * businesses, high: perBusiness * businesses },
-      withoutStorms: powerPerCustomer(latest.saidi_without, latest.saifi_without, iceBusiness) }
-    : null;
+  const business = businessPower(latest.saidi_with, latest.saifi_with, latest.customers_by_class, latest.mwh_by_class);
+  if (business) {
+    business.withoutStorms = businessPower(latest.saidi_without, latest.saifi_without, latest.customers_by_class,
+      latest.mwh_by_class)?.perCustomer;
+  }
   const households = add("city");
   return {
     year, homes, waterDetail: water, perCustomer, withoutStorms, water: w || {}, power: p || {},
@@ -447,19 +446,29 @@ function CostMethod({ cost }) {
         </p>}
       </div>
       <div className="flex flex-col gap-2">
-        <h3>Power to businesses: {cost.business ? money(cost.business.city.low) : "not yet"} citywide</h3>
+        <h3>Power to businesses: {cost.business ? range(cost.business.city) : "not yet"} citywide</h3>
         {!cost.business ? <p className="muted">Entergy's count of business customers for {cost.year} is not available
-          yet, so no business cost is shown.</p> : <p className="muted">
-          The same ICE study gives a separate cost for commercial and industrial customers, measured the same way: about{" "}
-          {money(iceBusiness(120))} for a two-hour outage, against {money(iceResidential(120))} for
-          a home. Entergy reported {whole(cost.business.customers)} commercial and industrial customers in {cost.year}{" "}
-          (<a href={SALES_SOURCE} target="_blank" rel="noreferrer">federal sales filing</a>). Entergy reports outages for
-          all its customers together, so businesses are assumed to have the same outages as homes. At the average
-          outage length that is {money(cost.business.perCustomer)} per business customer, storms included
-          ({money(cost.business.withoutStorms)} leaving out major storms). ICE's business figure is an average across
-          small shops and large plants, so a corner store's cost is far below it and a hospital's far above.{" "}
+          yet, so no business cost is shown.</p> : <>
+        <p className="muted">
+          The same ICE study gives a separate cost for commercial and industrial customers: about{" "}
+          {money(iceBusiness(120))} for a two-hour outage, against {money(iceResidential(120))} for a home. Entergy
+          reported {whole(cost.business.customers)} commercial and industrial customers in {cost.year}, using{" "}
+          {whole(cost.business.kw)} kW each on average (
+          <a href={SALES_SOURCE} target="_blank" rel="noreferrer">federal sales filing</a>). The range runs between
+          ICE's cost for its own average business (about 14 kW) and its cost per kW applied to New Orleans businesses'
+          average size: {range(cost.business.perCustomer)} per business customer a year, storms included
+          ({range(cost.business.withoutStorms)} leaving out major storms).{" "}
           <a href={ICE_SOURCE.url} target="_blank" rel="noreferrer">Source</a>
-        </p>}
+        </p>
+        <p className="muted">
+          Three reasons to treat this as rough. ICE's survey covered customers of eight utilities in the East, Midwest and
+          Pacific Northwest, not the Gulf South. Entergy reports outages for all its customers together, so businesses
+          are assumed to have the same outages as homes; if larger businesses have fewer or shorter ones (some are served by
+          sturdier downtown lines), the figure is too high, by an amount we can't yet measure. And it is an average: a corner store's
+          cost is far below it and a hospital's far above.
+          {cost.business.capped ? " This year's average outage lasted longer than a day, which ICE does not cover, so it" +
+            " is priced as a day long and the cost is too low." : ""}
+        </p></>}
       </div>
       <div className="flex flex-col gap-2">
         <h3>Not included yet</h3>
@@ -526,9 +535,11 @@ function NewOrleans() {
               estimated from Entergy's federal filing: minutes per customer × {whole(latest.customers)} customers,
               storms included
             </Tile>
-            <Tile service="cost" label="Cost citywide, preliminary" figure={range(cost.total || cost.city)}>
-              {cost.reason ? cost.reason : <>households: water {range(cost.water.city)}, power {range(cost.power.city)}.{" "}
-              {cost.business ? <>Businesses: power {money(cost.business.city.low)}.</>
+            <Tile service="cost" label={cost.total ? "Cost to homes and businesses, preliminary" : "Cost to households citywide, preliminary"}
+              figure={range(cost.total || cost.city)}>
+              {cost.reason ? cost.reason : <>estimated. Households: water {range(cost.water.city)}, power{" "}
+              {range(cost.power.city)}.{" "}
+              {cost.business ? <>Businesses: power {range(cost.business.city)}, a rough figure from one federal study.</>
                 : <>Businesses not yet included.</>}{" "}
               In 2026 dollars; schools, daycares and businesses' boil-water costs not yet included.{waterNote(cost)}{" "}
               <a href="#cost">How</a></>}

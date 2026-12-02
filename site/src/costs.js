@@ -45,6 +45,15 @@ const ICE_BUSINESS = [
   [480, 6172],
   [1440, 12646],
 ];
+// The same table per kW of a customer's average demand (2023 dollars). Per event ÷ per kW implies ICE's average
+// business uses about 14 kW, so this lets the cost follow the local businesses' size instead.
+const ICE_BUSINESS_PER_KW = [
+  [5, 43],
+  [120, 202],
+  [480, 440],
+  [1440, 902],
+];
+export const ICE_MAX_MINUTES = 1440;
 export const ICE_SOURCE = {
   cite: "Berkeley Lab, ICE Calculator 2.0 Phase I final report (2025)",
   url: "https://eta-publications.lbl.gov/sites/default/files/2025-06/ice_2.0_phase_i_final_report_29may2025.pdf",
@@ -61,6 +70,7 @@ function interpolate(points, minutes) {
 }
 export const iceResidential = (minutes) => interpolate(ICE_RESIDENTIAL, minutes);
 export const iceBusiness = (minutes) => interpolate(ICE_BUSINESS, minutes);
+export const iceBusinessPerKw = (minutes) => interpolate(ICE_BUSINESS_PER_KW, minutes);
 
 /**
  * Yearly cost per customer: outages per customer (SAIFI) × cost of an average-length outage (CAIDI = SAIDI ÷ SAIFI).
@@ -84,6 +94,32 @@ export const SALES_SOURCE = "https://www.eia.gov/electricity/data/eia861/";
 export function businessCustomers(byClass) {
   if (!byClass || byClass.commercial == null || byClass.industrial == null) return null;
   return byClass.commercial + byClass.industrial;
+}
+
+/** Average demand of a business customer in kW: commercial and industrial MWh sold ÷ customers ÷ hours in a year. */
+export function businessAverageKw(customersByClass, mwhByClass) {
+  const n = businessCustomers(customersByClass);
+  if (!n || !mwhByClass || mwhByClass.commercial == null || mwhByClass.industrial == null) return null;
+  return ((mwhByClass.commercial + mwhByClass.industrial) * 1000) / n / 8760;
+}
+
+/**
+ * Yearly power cost to businesses, as a range between two ways of applying ICE: its cost per event (ICE's own
+ * average business) and its cost per kW times the local businesses' average demand. Null if anything is missing.
+ */
+export function businessPower(saidi, saifi, customersByClass, mwhByClass) {
+  const customers = businessCustomers(customersByClass);
+  const kw = businessAverageKw(customersByClass, mwhByClass);
+  const perEvent = powerPerCustomer(saidi, saifi, iceBusiness);
+  const perKw = powerPerCustomer(saidi, saifi, iceBusinessPerKw);
+  if (customers == null || kw == null || perEvent == null || perKw == null) return null;
+  const a = perEvent, b = perKw * kw;
+  return {
+    customers, kw, perCustomer: { low: Math.min(a, b), high: Math.max(a, b) },
+    city: { low: Math.min(a, b) * customers, high: Math.max(a, b) * customers },
+    // ICE stops at a day: a longer average outage is priced as a day long, so the cost is too low.
+    capped: saifi > 0 && saidi / saifi > ICE_MAX_MINUTES,
+  };
 }
 
 /** Water cost for a year's advisories: households in each advisory × the per-household range. */

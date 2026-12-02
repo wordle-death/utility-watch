@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { CPI, WATER, advisoryCost, businessCustomers, iceBusiness, iceResidential, money, outageCost, powerPerCustomer, waterForYear } from "../src/costs.js";
+import { CPI, WATER, advisoryCost, businessAverageKw, businessCustomers, businessPower, iceBusiness, iceBusinessPerKw, iceResidential, money, outageCost, powerPerCustomer, waterForYear } from "../src/costs.js";
 
 const now = (x, year) => (x * CPI.current) / CPI[year];
 
@@ -60,4 +60,20 @@ test("business customers are commercial plus industrial, unknown if either is mi
   assert.equal(businessCustomers({ commercial: 19293, industrial: 1216, residential: 188385, transportation: 1 }), 20509);
   assert.equal(businessCustomers({ commercial: 10 }), null);
   assert.equal(businessCustomers(null), null);
+});
+
+test("business power range runs between ICE per event and ICE per kW at local size", () => {
+  const customers = { commercial: 90, industrial: 10 };
+  const mwh = { commercial: 8760, industrial: 8760 }; // 17,520 MWh ÷ 100 customers ÷ 8,760 h = 20 kW
+  assert.ok(Math.abs(businessAverageKw(customers, mwh) - 20) < 1e-9);
+  const r = businessPower(240, 2, customers, mwh);
+  const perEvent = 2 * iceBusiness(120), perKw = 2 * iceBusinessPerKw(120) * 20;
+  assert.ok(Math.abs(r.perCustomer.low - Math.min(perEvent, perKw)) < 1e-9);
+  assert.ok(Math.abs(r.city.high - 100 * Math.max(perEvent, perKw)) < 1e-9);
+  assert.equal(r.capped, false);
+  assert.equal(businessPower(3000, 1, customers, mwh).capped, true);
+  assert.equal(businessPower(240, 2, customers, null), null);
+  assert.equal(businessPower(240, 2, { commercial: 5 }, mwh), null);
+  // ICE's own table implies an average business of about 14 kW.
+  assert.ok(Math.abs(iceBusiness(120) / iceBusinessPerKw(120) - 2839 / 202) < 1e-9);
 });

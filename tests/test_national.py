@@ -77,22 +77,34 @@ class ReliabilityTests(unittest.TestCase):
         self.assertEqual(result["national_by_year"][0]["saidi_with_median"], 550.0)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class SalesTests(unittest.TestCase):
     def test_customers_by_class_counts_each_premise_once(self):
         sales = pd.DataFrame([
-            ("2025-01-01", 1, "LA", "residential", 100, "bundled"),
-            ("2025-01-01", 1, "LA", "commercial", 20, "bundled"),
-            ("2025-01-01", 1, "LA", "commercial", 5, "delivery"),
-            ("2025-01-01", 1, "LA", "commercial", 5, "energy"),   # same premises as the delivery row
-            ("2025-01-01", 1, "TX", "commercial", 99, "bundled"),  # another state
-            ("2024-01-01", 1, "LA", "industrial", None, "bundled"),
-        ], columns=["report_date", "utility_id_eia", "state", "customer_class", "customers", "service_type"])
-        self.assertEqual(reliability.customers_by_class(sales, 1, "LA"), {2025: {"residential": 100, "commercial": 25}})
+            ("2025-01-01", 1, "LA", "residential", 100, 1000.0, "bundled"),
+            ("2025-01-01", 1, "LA", "commercial", 20, 500.0, "bundled"),
+            ("2025-01-01", 1, "LA", "commercial", 5, 0.0, "delivery"),
+            ("2025-01-01", 1, "LA", "commercial", 5, 50.0, "energy"),   # same premises as the delivery row
+            ("2025-01-01", 1, "TX", "commercial", 99, 9.0, "bundled"),  # another state
+            ("2024-01-01", 1, "LA", "industrial", None, None, "bundled"),
+        ], columns=["report_date", "utility_id_eia", "state", "customer_class", "customers", "sales_mwh", "service_type"])
+        sales["customer_class"] = sales["customer_class"].astype("category")
+        customers, mwh = reliability.sales_by_class(sales, 1, "LA")
+        self.assertEqual(customers, {2025: {"residential": 100, "commercial": 25}})
+        self.assertEqual(mwh, {2025: {"residential": 1000.0, "commercial": 550.0}})
 
     def test_customers_by_class_rejects_a_changed_table(self):
         with self.assertRaises(ValueError):
             reliability.customers_by_class(pd.DataFrame({"report_date": []}), 1, "LA")
+
+    def test_no_rows_or_unknown_service_types_fail(self):
+        columns = ["report_date", "utility_id_eia", "state", "customer_class", "customers", "sales_mwh", "service_type"]
+        other = pd.DataFrame([("2025-01-01", 2, "LA", "commercial", 5, 1.0, "bundled")], columns=columns)
+        with self.assertRaises(ValueError):
+            reliability.sales_by_class(other, 1, "LA")
+        renamed = pd.DataFrame([("2025-01-01", 1, "LA", "commercial", 5, 1.0, "full_service")], columns=columns)
+        with self.assertRaises(ValueError):
+            reliability.sales_by_class(renamed, 1, "LA")
+
+
+if __name__ == "__main__":
+    unittest.main()
