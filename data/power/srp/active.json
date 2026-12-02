@@ -4,14 +4,14 @@
   "261224297": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 115.4,
-   "customer_hours_observed": 159.92749999999998,
+   "customer_hours_observed": 319.85499999999996,
    "customers": 639,
    "etr": null,
    "first_seen": "2026-12-02T00:04:24Z",
    "id": "261224297",
    "in_progress_first_seen": "2026-12-02T00:04:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-02T00:19:25Z",
+   "last_seen": "2026-12-02T00:34:26Z",
    "lat": 33.46012301171915,
    "lon": -111.979507575413,
    "max_gap_minutes": 15,
@@ -26,10 +26,35 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
+  },
+  "261224312": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 8.4,
+   "customer_hours_observed": 0.0,
+   "customers": 53,
+   "etr": null,
+   "first_seen": "2026-12-02T00:34:26Z",
+   "id": "261224312",
+   "in_progress_first_seen": "2026-12-02T00:34:26Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-02T00:34:26Z",
+   "lat": 33.43868784960095,
+   "lon": -112.19651765564049,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 53,
+   "pending": false,
+   "places": [
+    "S 71ST  AVE TO S SOUTH MOUNTAIN  FWY AND W VAN BUREN  ST TO W DURANGO  ST"
+   ],
+   "planned": false,
+   "start": "2026-12-02T00:24:55Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
   }
  },
  "logged_recent": {
-  "261123511": "2026-11-25T00:19:25Z",
   "261123540": "2026-11-25T03:34:30Z",
   "261123577": "2026-11-25T08:04:23Z",
   "261123582": "2026-11-25T03:34:30Z",
