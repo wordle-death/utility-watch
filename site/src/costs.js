@@ -54,6 +54,33 @@ const ICE_BUSINESS_PER_KW = [
   [1440, 902],
 ];
 export const ICE_MAX_MINUTES = 1440;
+
+// Past a day, ICE stops. Longer outages follow the shape Berkeley Lab measured in Puerto Rico for outages of 1 to 30
+// days: each class's median cost at 14 and 30 days as a multiple of its cost at 1 day, applied to ICE's 24-hour
+// figure. Residential: $15, $200, $600. Small and medium businesses: $3,700, $13,000, $33,000. Large businesses and
+// public agencies: $15,000, $180,000, $520,000. Straight line between those points; held at 30 days beyond.
+export const LONG_SOURCE = {
+  cite: "Baik et al., Beyond linear outage costs: Estimating duration-dependent economic impacts in Puerto Rico (The Electricity Journal, 2026)",
+  url: "https://escholarship.org/uc/item/38m844zw",
+};
+const LONG = {
+  residential: [[1, 1], [14, 200 / 15], [30, 600 / 15]],
+  smallBusiness: [[1, 1], [14, 13000 / 3700], [30, 33000 / 3700]],
+  largeBusiness: [[1, 1], [14, 180000 / 15000], [30, 520000 / 15000]],
+};
+export const LONG_MAX_DAYS = 30;
+
+/** Multiple of the 24-hour cost for an outage of the given length; 1 up to a day. */
+export function longFactor(shape, minutes) {
+  const points = LONG[shape];
+  const days = Math.min(minutes / 1440, LONG_MAX_DAYS);
+  if (days <= 1) return 1;
+  for (let i = 1; i < points.length; i++) {
+    const [a, fa] = points[i - 1], [b, fb] = points[i];
+    if (days <= b) return fa + ((days - a) / (b - a)) * (fb - fa);
+  }
+  return points[points.length - 1][1];
+}
 export const ICE_SOURCE = {
   cite: "Berkeley Lab, ICE Calculator 2.0 Phase I final report (2025)",
   url: "https://eta-publications.lbl.gov/sites/default/files/2025-06/ice_2.0_phase_i_final_report_29may2025.pdf",
@@ -68,9 +95,14 @@ function interpolate(points, minutes) {
   }
   return null;
 }
-export const iceResidential = (minutes) => interpolate(ICE_RESIDENTIAL, minutes);
-export const iceBusiness = (minutes) => interpolate(ICE_BUSINESS, minutes);
-export const iceBusinessPerKw = (minutes) => interpolate(ICE_BUSINESS_PER_KW, minutes);
+/** ICE up to a day; past a day, ICE's 24-hour cost times the Puerto Rico multiple for that length. */
+const priced = (points, shape) => (minutes) => interpolate(points, minutes) * longFactor(shape, minutes);
+export const iceResidential = priced(ICE_RESIDENTIAL, "residential");
+// Businesses past a day: low uses the small-business shape, high the large-business shape.
+export const iceBusiness = priced(ICE_BUSINESS, "smallBusiness");
+export const iceBusinessHigh = priced(ICE_BUSINESS, "largeBusiness");
+export const iceBusinessPerKw = priced(ICE_BUSINESS_PER_KW, "smallBusiness");
+export const iceBusinessPerKwHigh = priced(ICE_BUSINESS_PER_KW, "largeBusiness");
 
 /**
  * Yearly cost per customer: outages per customer (SAIFI) × cost of an average-length outage (CAIDI = SAIDI ÷ SAIFI).
@@ -82,6 +114,29 @@ export function powerPerCustomer(saidi, saifi, cost = iceResidential) {
   if (saifi === 0 && saidi === 0) return 0; // no outages reported
   if (saifi === 0 || saidi === 0) return null; // the two figures disagree: treat as unknown, not as zero
   return saifi * cost(saidi / saifi);
+}
+
+/**
+ * Yearly cost per customer with major storms priced apart from everyday outages. The filing gives both figures with
+ * and without major storms; the difference is the storms' own outages and minutes. Pricing the two groups at their
+ * own average length keeps one hurricane from turning every short outage that year into a multi-day one.
+ * Falls back to the single average when the figures without storms are missing or do not fit inside the totals.
+ */
+export function powerYear(y, cost = iceResidential) {
+  const all = powerPerCustomer(y.saidi_with, y.saifi_with, cost);
+  if (all == null || y.saidi_without == null || y.saifi_without == null) return all;
+  const everyday = powerPerCustomer(y.saidi_without, y.saifi_without, cost);
+  const stormSaidi = y.saidi_with - y.saidi_without, stormSaifi = y.saifi_with - y.saifi_without;
+  if (everyday == null || stormSaidi < 0 || stormSaifi < 0) return all;
+  const storm = powerPerCustomer(stormSaidi, stormSaifi, cost);
+  return storm == null ? all : everyday + storm;
+}
+
+/** Average length of the year's major-storm outages in minutes, or null when there were none. */
+export function stormMinutes(y) {
+  if ([y.saidi_with, y.saifi_with, y.saidi_without, y.saifi_without].some((v) => v == null)) return null;
+  const saifi = y.saifi_with - y.saifi_without;
+  return saifi > 0 && y.saidi_with > y.saidi_without ? (y.saidi_with - y.saidi_without) / saifi : null;
 }
 
 export const SALES_SOURCE = "https://www.eia.gov/electricity/data/eia861/";
@@ -107,19 +162,17 @@ export function businessAverageKw(customersByClass, mwhByClass) {
  * Yearly power cost to businesses, as a range between two ways of applying ICE: its cost per event (ICE's own
  * average business) and its cost per kW times the local businesses' average demand. Null if anything is missing.
  */
-export function businessPower(saidi, saifi, customersByClass, mwhByClass) {
-  const customers = businessCustomers(customersByClass);
-  const kw = businessAverageKw(customersByClass, mwhByClass);
-  const perEvent = powerPerCustomer(saidi, saifi, iceBusiness);
-  const perKw = powerPerCustomer(saidi, saifi, iceBusinessPerKw);
-  if (customers == null || kw == null || perEvent == null || perKw == null) return null;
-  const a = perEvent, b = perKw * kw;
-  return {
-    customers, kw, perCustomer: { low: Math.min(a, b), high: Math.max(a, b) },
-    city: { low: Math.min(a, b) * customers, high: Math.max(a, b) * customers },
-    // ICE stops at a day: a longer average outage is priced as a day long, so the cost is too low.
-    capped: saifi > 0 && saidi / saifi > ICE_MAX_MINUTES,
-  };
+export function businessPower(y, withStorms = true) {
+  const customers = businessCustomers(y.customers_by_class);
+  const kw = businessAverageKw(y.customers_by_class, y.mwh_by_class);
+  const figures = withStorms ? y : { saidi_with: y.saidi_without, saifi_with: y.saifi_without };
+  const options = [
+    powerYear(figures, iceBusiness), powerYear(figures, iceBusinessHigh),
+    kw && powerYear(figures, iceBusinessPerKw) * kw, kw && powerYear(figures, iceBusinessPerKwHigh) * kw,
+  ];
+  if (customers == null || kw == null || options.some((v) => v == null || Number.isNaN(v))) return null;
+  const low = Math.min(...options), high = Math.max(...options);
+  return { customers, kw, perCustomer: { low, high }, city: { low: low * customers, high: high * customers } };
 }
 
 /** Water cost for a year's advisories: households in each advisory × the per-household range. */
@@ -157,12 +210,13 @@ export function outageCost(e) {
   return { customers, cost: customers * iceResidential(e.duration_hours * 60) };
 }
 
-/** "$6", "$1,200", "$950K", "$1.0M", "$27M": rounded first, then given a unit. */
+/** "$6", "$1,200", "$950K", "$1.0M", "$27M", "$1.7B": rounded first, then given a unit. */
 export function money(n) {
   if (n == null || Number.isNaN(n)) return "–";
   const r = (x, d) => Number(x.toFixed(d));
   if (n < 1e5) return `$${Math.round(n).toLocaleString("en-US")}`;
   if (r(n / 1e3, 0) < 1000) return `$${r(n / 1e3, 0)}K`;
   const m = n / 1e6;
+  if (r(m, 0) >= 1000) return `$${r(n / 1e9, 1).toFixed(1)}B`;
   return m < 9.95 ? `$${r(m, 1).toFixed(1)}M` : `$${Math.round(m)}M`;
 }
