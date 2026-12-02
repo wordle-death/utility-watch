@@ -1,5 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import National from "./National.jsx";
+import Utility from "./Utility.jsx";
+import Compare from "./Compare.jsx";
 import city from "./data/new-orleans.json";
 import nationalData from "./data/national.json";
 
@@ -605,7 +607,7 @@ function NewOrleans() {
             </Tile>
             <Tile service="cost" label="Cost to households citywide, preliminary" figure={range(cost.city)}>
               {cost.reason ? cost.reason : <>estimated: water {range(cost.water.city)} plus power {range(cost.power.city)},
-              in 2026 dollars.{waterNote(cost)}{" "}
+              in {CURRENT_DOLLARS}.{waterNote(cost)}{" "}
               {cost.business ? <>Separately, power outages cost businesses an estimated{" "}
                 <b>{range(cost.business.city)}</b>, a rough figure from one federal study.</>
                 : <>Costs to businesses not yet included.</>}{" "}
@@ -686,8 +688,8 @@ function Home() {
   );
 }
 
-const ROUTES = { "": Home, "new-orleans": NewOrleans, national: National };
-const PAGE_NAMES = { "": "Home", "new-orleans": "New Orleans", national: "National" };
+const ROUTES = { "": Home, "new-orleans": NewOrleans, national: National, utility: Utility, compare: Compare };
+const PAGE_NAMES = { "": "Home", "new-orleans": "New Orleans", national: "National", utility: "Utility", compare: "Compare" };
 // Collection runs every 15 minutes (power) and hourly (water), but the saved "last success" time is only
 // refreshed about hourly and the page is rebuilt hourly, so a healthy page can show times two hours old.
 const STALE_HOURS = 6;
@@ -741,23 +743,26 @@ function Footer({ route }) {
 }
 
 export default function App() {
-  const read = () => window.location.hash.replace(/^#/, "");
+  // Keys are plain ("utility/13478-LA"), so nothing is decoded; a trailing slash is ignored.
+  const read = () => window.location.hash.replace(/^#/, "").replace(/\/+$/, "");
   const [route, setRoute] = useState(read);
   useEffect(() => {
     const onChange = () => { setRoute(read()); window.scrollTo(0, 0); };
     window.addEventListener("hashchange", onChange);
     return () => window.removeEventListener("hashchange", onChange);
   }, []);
-  const Page = ROUTES[route] || Home;
+  // "utility/13478-LA" → page "utility", argument "13478-LA".
+  const [base, ...rest] = route.split("/");
+  const Page = ROUTES[base] || Home;
   const link = (name, label) => (
-    <a href={`#${name}`} aria-current={route === name ? "page" : undefined}>{label}</a>
+    <a href={`#${name}`} aria-current={base === name ? "page" : undefined}>{label}</a>
   );
   return (
     <>
       <nav className="topnav">
         <div className="topnav-inner">
           <a href="#" className="brand">Utility Watch</a>
-          <div className="flex gap-4">{link("new-orleans", "New Orleans")}{link("national", "National")}</div>
+          <div className="flex gap-4">{link("new-orleans", "New Orleans")}{link("national", "National")}{link("compare", "Compare")}</div>
         </div>
       </nav>
       {import.meta.env.VITE_PREVIEW === "1" && (
@@ -766,8 +771,8 @@ export default function App() {
         </div>
       )}
       {route === "new-orleans" && <Stale />}
-      <Page route={route} />
-      <Footer route={route} />
+      <Page route={base} arg={rest.join("/")} />
+      <Footer route={base} />
     </>
   );
 }
