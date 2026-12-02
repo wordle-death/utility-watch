@@ -29,6 +29,8 @@ jobs:
   # is reachable from GitHub and parses. Only runs on branches, not main.
   live-feeds:
     if: github.event_name == 'push'
+    permissions:
+      contents: write
     # A feed that is down should show as a failed job without failing the
     # whole run, so it does not send a failure email.
     continue-on-error: true
@@ -46,12 +48,17 @@ jobs:
       - run: python -m collectors.swbno_releases --dry-run
       - run: pip install -q -r national/requirements.txt
       - run: python -m national.reliability --inspect --history-to /tmp/national/utilities.json
-      # The full history, so a branch can be checked against real data before the monthly job writes it.
-      - uses: actions/upload-artifact@v4
-        with:
-          name: national-history
-          path: /tmp/national/utilities.json
-          retention-days: 7
+      # TEMPORARY (national-tools branch): publish the full history to a scratch branch so the site can be checked
+      # against real data before the monthly job writes it. Remove before merging.
+      - name: Publish history to scratch branch
+        if: github.ref == 'refs/heads/national-tools'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/national && git init -q && git checkout -q -b scratch-national-history
+          git config user.name "utility-watch-bot" && git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add utilities.json && git commit -q -m "scratch: national history"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" scratch-national-history
       # Confirm the hosting credentials work, without deploying anything.
       - name: Check Cloudflare credentials
         env:
