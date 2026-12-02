@@ -2,16 +2,16 @@
  "empty_streak": 0,
  "events": {
   "2600003015": {
-   "cause": "Under Investigation",
+   "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 8.7,
-   "customer_hours_observed": 29.239166666666662,
+   "customer_hours_observed": 38.99999999999999,
    "customers": 39,
-   "etr": "2026-12-02T03:00:00Z",
+   "etr": "2026-12-02T06:30:00Z",
    "first_seen": "2026-12-02T01:19:24Z",
    "id": "2600003015",
    "in_progress_first_seen": "2026-12-02T01:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-02T02:04:23Z",
+   "last_seen": "2026-12-02T02:19:24Z",
    "lat": 43.64899784,
    "lon": -116.49013259,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-02T01:06:02Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83646"
    ]
