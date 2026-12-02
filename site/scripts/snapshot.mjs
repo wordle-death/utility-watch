@@ -123,7 +123,9 @@ const costFor = (u) => {
     .find((r) => r.year === national.latest_year);
   if (!row) return {};
   const c = utilityCost(row);
-  return { cost_home: c.perHome, cost_homes: c.homes, cost_business: c.business };
+  const r = (v) => (v == null ? null : Math.round(v * 100) / 100);
+  return { cost_home: r(c.perHome), cost_homes: r(c.homes),
+    cost_business: c.business && { low: r(c.business.low), high: r(c.business.high) } };
 };
 const nationalOut = {
   built_at: out.built_at,
@@ -138,6 +140,16 @@ const nationalOut = {
     ...costFor(u),
   })),
   has_history: Boolean(history),
+  // Customer-weighted average minutes per state, over the same ranked pool as the national average.
+  states: Object.fromEntries(["saidi_with", "saidi_without"].map((m) => {
+    const by = {};
+    for (const u of national.utilities_latest_year) if (comparable(u, m)) (by[u.state] ??= []).push(u);
+    return [m === "saidi_with" ? "with" : "without", Object.fromEntries(Object.entries(by).map(([state, us]) => {
+      const customers = us.reduce((a, u) => a + u.customers, 0);
+      return [state, { avg: Math.round((us.reduce((a, u) => a + u[m] * u.customers, 0) / customers) * 10) / 10,
+        utilities: us.length, customers }];
+    }))];
+  })),
 };
 
 mkdirSync(join(root, "site", "src", "data"), { recursive: true });

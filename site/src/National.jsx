@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import React, { Suspense, lazy, useMemo, useState } from "react";
 import data from "./data/national.json";
 import { MinutesLines } from "./charts.jsx";
 import { Section, Tile } from "./App.jsx";
@@ -19,6 +19,7 @@ const SORTS = {
   cost: { label: "Highest cost per home", fn: () => (a, b) => (b.cost_home ?? -1) - (a.cost_home ?? -1) },
 };
 const PAGE = 40;
+const StateMap = lazy(() => import("./StateMap.jsx"));
 
 function ordinal(n) {
   const tail = n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th";
@@ -85,6 +86,25 @@ export default function National() {
           <MinutesLines rows={data.by_year} series={SERIES} />
           <p className="small muted">Measured: reported by utilities on federal Form EIA-861 and averaged by number of
             customers. The gap between the lines is the time lost to major storms.</p>
+        </div>
+      </Section>
+
+      <Section eyebrow="Map" title="Outage time by state">
+        <div className="panel flex flex-col gap-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h3>Minutes without power per customer, {data.latest_year}, average of each state's ranked utilities</h3>
+            <div className="seg" role="group" aria-label="Major storms on the map">
+              <button type="button" aria-pressed={measure === "with"} onClick={() => setMeasure("with")}>With major storms</button>
+              <button type="button" aria-pressed={measure === "without"} onClick={() => setMeasure("without")}>Without</button>
+            </div>
+          </div>
+          <Suspense fallback={<p className="small muted">Loading the map…</p>}>
+            <StateMap values={data.states[measure]} measure={measure} selected={state}
+              onPick={(s) => { setState(s); setShown(PAGE); document.getElementById("utility-search")?.scrollIntoView({ behavior: "smooth", block: "center" }); }} />
+          </Suspense>
+          <p className="small muted">Measured: utilities' own reports, averaged by number of customers, over utilities that
+            report the standard way and have at least 1,000 customers. A state average hides big differences between
+            utilities; click a state to see them. Maps of each utility's service area are not available yet.</p>
         </div>
       </Section>
 

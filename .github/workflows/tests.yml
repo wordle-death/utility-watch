@@ -29,8 +29,6 @@ jobs:
   # is reachable from GitHub and parses. Only runs on branches, not main.
   live-feeds:
     if: github.event_name == 'push'
-    permissions:
-      contents: write
     # A feed that is down should show as a failed job without failing the
     # whole run, so it does not send a failure email.
     continue-on-error: true
@@ -47,41 +45,7 @@ jobs:
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
       - run: python -m collectors.swbno_releases --dry-run
       - run: pip install -q -r national/requirements.txt
-      - run: python -m national.reliability --inspect --history-to /tmp/national/utilities.json
-      # TEMPORARY (national-tools branch): what the federal service-territory layer offers, for the utility map.
-      - name: Inspect service-territory layer
-        if: github.ref == 'refs/heads/national-tools'
-        continue-on-error: true
-        run: |
-          python - <<'PY'
-          import json, urllib.request
-          base = "https://maps.nccs.nasa.gov/mapping/rest/services/hifld_open/energy/FeatureServer"
-          get = lambda url: json.load(urllib.request.urlopen(url, timeout=60))
-          lid = 26
-          layer = get(f"{base}/{lid}?f=json")
-          print("name", layer.get("name"), "maxRecordCount", layer.get("maxRecordCount"), "formats", layer.get("supportedQueryFormats"),
-                "pagination", layer.get("advancedQueryCapabilities", {}).get("supportsPagination"), "edited", layer.get("editingInfo"))
-          print("fields", [f["name"] for f in layer["fields"]])
-          import time; t = time.time()
-          geo = urllib.request.urlopen(f"{base}/{lid}/query?where=1%3D1&outFields=id,state&returnGeometry=true&maxAllowableOffset=0.02&geometryPrecision=3&outSR=4326&resultRecordCount=500&f=geojson", timeout=120).read()
-          print("500 features simplified bytes", len(geo), "seconds", round(time.time() - t, 1))
-          print("count", get(f"{base}/{lid}/query?where=1%3D1&returnCountOnly=true&f=json"))
-          sample = get(f"{base}/{lid}/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=3&f=json")
-          print(json.dumps([f["attributes"] for f in sample["features"]], indent=1)[:3000])
-          n = get(f"{base}/{lid}/query?where=upper(name)+LIKE+%27%25ENTERGY+NEW+ORLEANS%25%27&outFields=*&returnGeometry=false&f=json")
-          print(json.dumps([f["attributes"] for f in n.get("features", [])], indent=1)[:2000])
-          PY
-      # TEMPORARY (national-tools branch): publish the full history to a scratch branch so the site can be checked
-      # against real data before the monthly job writes it. Remove before merging.
-      - name: Publish history to scratch branch
-        if: github.ref == 'refs/heads/national-tools'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          cd /tmp/national && git init -q && git checkout -q -b scratch-national-history
-          git config user.name "utility-watch-bot" && git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add utilities.json && git commit -q -m "scratch: national history"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" scratch-national-history
+      - run: python -m national.reliability --inspect
       # Confirm the hosting credentials work, without deploying anything.
       - name: Check Cloudflare credentials
         env:
