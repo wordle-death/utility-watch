@@ -4,14 +4,14 @@
   "261224884": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.5,
-   "customer_hours_observed": 13.001111111111111,
+   "customer_hours_observed": 14.01,
    "customers": 4,
    "etr": null,
    "first_seen": "2026-12-03T15:49:24Z",
    "id": "261224884",
    "in_progress_first_seen": "2026-12-03T15:49:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-03T19:04:25Z",
+   "last_seen": "2026-12-03T19:19:33Z",
    "lat": 33.4653572438656,
    "lon": -111.5853307682315,
    "max_gap_minutes": 15,
@@ -23,58 +23,6 @@
    ],
    "planned": true,
    "start": "2026-12-03T15:41:59Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261224895": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.9,
-   "customer_hours_observed": 57.0,
-   "customers": 19,
-   "etr": null,
-   "first_seen": "2026-12-03T16:04:25Z",
-   "id": "261224895",
-   "in_progress_first_seen": "2026-12-03T16:04:25Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-03T19:04:25Z",
-   "lat": 33.424904971062745,
-   "lon": -111.5920370657505,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 19,
-   "pending": false,
-   "places": [
-    "N SIGNAL BUTTE  RD TO N MERIDIAN  RD AND E ADOBE  RD TO E APACHE  TRL"
-   ],
-   "planned": true,
-   "start": "2026-12-03T16:01:35Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261224951": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 57.5,
-   "customer_hours_observed": 886.5,
-   "customers": 1182,
-   "etr": null,
-   "first_seen": "2026-12-03T18:19:25Z",
-   "id": "261224951",
-   "in_progress_first_seen": "2026-12-03T18:19:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-03T19:04:25Z",
-   "lat": 33.378900665660794,
-   "lon": -112.061072251157,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1182,
-   "pending": false,
-   "places": [
-    "S 7TH  AVE TO S 20TH  ST AND E SOUTHERN  AVE TO E DOBBINS  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-03T18:16:30Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -207,8 +155,10 @@
   "261224866": "2026-12-03T15:34:24Z",
   "261224876": "2026-12-03T16:04:25Z",
   "261224885": "2026-12-03T17:19:24Z",
+  "261224895": "2026-12-03T19:19:33Z",
   "261224920": "2026-12-03T17:34:24Z",
   "261224923": "2026-12-03T17:34:24Z",
-  "261224931": "2026-12-03T17:49:24Z"
+  "261224931": "2026-12-03T17:49:24Z",
+  "261224951": "2026-12-03T19:19:33Z"
  }
 }
