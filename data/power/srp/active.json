@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261224757": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 4.25,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-02T23:34:23Z",
-   "id": "261224757",
-   "in_progress_first_seen": "2026-12-02T23:34:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-03T03:49:23Z",
-   "lat": 33.3327262812851,
-   "lon": -112.066927690564,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "S 27TH  AVE TO S 36TH  ST AND E MINERAL  RD TO E CHANDLER  BLVD"
-   ],
-   "planned": false,
-   "start": "2026-12-02T23:24:46Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261224804": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 2.0,
-   "customer_hours_observed": 1255.2477777777779,
+   "customer_hours_observed": 1506.0538888888889,
    "customers": 1001,
    "etr": null,
    "first_seen": "2026-12-03T02:04:24Z",
    "id": "261224804",
    "in_progress_first_seen": "2026-12-03T02:04:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-03T03:49:23Z",
+   "last_seen": "2026-12-03T04:04:25Z",
    "lat": 33.616869999741795,
    "lon": -112.22513492812851,
    "max_gap_minutes": 15,
@@ -56,14 +30,14 @@
   "261224821": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 1.5,
-   "customer_hours_observed": 3.9955555555555557,
+   "customer_hours_observed": 8.004444444444445,
    "customers": 16,
    "etr": null,
    "first_seen": "2026-12-03T03:34:24Z",
    "id": "261224821",
    "in_progress_first_seen": "2026-12-03T03:34:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-03T03:49:23Z",
+   "last_seen": "2026-12-03T04:04:25Z",
    "lat": 33.45649418235775,
    "lon": -112.182513866637,
    "max_gap_minutes": 15,
@@ -201,6 +175,7 @@
   "261224725": "2026-12-02T20:49:24Z",
   "261224726": "2026-12-02T20:49:24Z",
   "261224727": "2026-12-02T19:19:34Z",
-  "261224755": "2026-12-02T23:49:25Z"
+  "261224755": "2026-12-02T23:49:25Z",
+  "261224757": "2026-12-03T04:04:25Z"
  }
 }
