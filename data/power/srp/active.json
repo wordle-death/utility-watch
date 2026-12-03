@@ -4,14 +4,14 @@
   "261224837": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 3.4,
-   "customer_hours_observed": 96.01333333333335,
+   "customer_hours_observed": 96.76250000000002,
    "customers": 3,
    "etr": null,
    "first_seen": "2026-12-03T08:49:24Z",
    "id": "261224837",
    "in_progress_first_seen": "2026-12-03T08:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-03T10:49:25Z",
+   "last_seen": "2026-12-03T11:04:24Z",
    "lat": 33.338313726905554,
    "lon": -111.9305512665315,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": false,
    "start": "2026-12-03T08:45:11Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261224839": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 4.495,
-   "customers": 3,
-   "etr": null,
-   "first_seen": "2026-12-03T09:19:31Z",
-   "id": "261224839",
-   "in_progress_first_seen": "2026-12-03T09:19:31Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-03T10:49:25Z",
-   "lat": 33.36852644820945,
-   "lon": -111.688216280704,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 3,
-   "pending": false,
-   "places": [
-    "N ROADRUNNER  DR TO S SOSSAMAN  RD AND E MADERO  AVE TO E GUADALUPE  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-03T09:17:08Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -177,6 +151,7 @@
   "261224755": "2026-12-02T23:49:25Z",
   "261224757": "2026-12-03T04:04:25Z",
   "261224804": "2026-12-03T10:19:30Z",
-  "261224821": "2026-12-03T04:34:24Z"
+  "261224821": "2026-12-03T04:34:24Z",
+  "261224839": "2026-12-03T11:04:24Z"
  }
 }
