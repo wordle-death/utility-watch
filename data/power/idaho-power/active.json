@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600002705": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 12.2,
-   "customer_hours_observed": 42.48111111111111,
-   "customers": 34,
-   "etr": "2026-12-03T20:00:00Z",
-   "first_seen": "2026-12-03T17:04:27Z",
-   "id": "2600002705",
-   "in_progress_first_seen": "2026-12-03T17:04:27Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-03T18:19:25Z",
-   "lat": 43.63188144,
-   "lon": -116.22960556,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 34,
-   "pending": false,
-   "places": [
-    "BOISE"
-   ],
-   "planned": true,
-   "start": "2026-12-03T16:43:00Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83702"
-   ]
-  },
   "2600002862": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 2.1,
-   "customer_hours_observed": 12.003333333333334,
+   "customer_hours_observed": 15.003333333333334,
    "customers": 12,
    "etr": "2026-12-03T21:00:00Z",
    "first_seen": "2026-12-03T17:19:24Z",
    "id": "2600002862",
    "in_progress_first_seen": "2026-12-03T17:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-03T18:19:25Z",
+   "last_seen": "2026-12-03T18:34:25Z",
    "lat": 43.67169461,
    "lon": -114.32789581,
    "max_gap_minutes": 15,
@@ -60,14 +32,14 @@
   "2600003113": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 5.6,
-   "customer_hours_observed": 10.503888888888888,
+   "customer_hours_observed": 14.003888888888888,
    "customers": 14,
-   "etr": "2026-12-03T19:00:00Z",
+   "etr": "2026-12-03T21:30:00Z",
    "first_seen": "2026-12-03T17:34:24Z",
    "id": "2600003113",
    "in_progress_first_seen": "2026-12-03T17:34:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-03T18:19:25Z",
+   "last_seen": "2026-12-03T18:34:25Z",
    "lat": 43.04120939,
    "lon": -116.18959974,
    "max_gap_minutes": 15,
@@ -80,7 +52,7 @@
    "planned": false,
    "start": "2026-12-03T17:10:18Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "Assigned",
    "zips": [
     "83624"
    ]
@@ -107,6 +79,7 @@
   "2600002694": "2026-11-27T17:19:23Z",
   "2600002698": "2026-12-02T23:19:24Z",
   "2600002701": "2026-11-27T19:34:23Z",
+  "2600002705": "2026-12-03T18:34:25Z",
   "2600002712": "2026-11-28T00:49:23Z",
   "2600002726": "2026-11-28T02:34:21Z",
   "2600002727": "2026-11-28T02:04:24Z",
