@@ -4,17 +4,17 @@
   "2600002705": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 12.2,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 8.471666666666668,
    "customers": 34,
    "etr": "2026-12-03T20:00:00Z",
    "first_seen": "2026-12-03T17:04:27Z",
    "id": "2600002705",
    "in_progress_first_seen": "2026-12-03T17:04:27Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-03T17:04:27Z",
+   "last_seen": "2026-12-03T17:19:24Z",
    "lat": 43.63188144,
    "lon": -116.22960556,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 34,
    "pending": false,
@@ -27,6 +27,34 @@
    "status": "Pending",
    "zips": [
     "83702"
+   ]
+  },
+  "2600002862": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 2.1,
+   "customer_hours_observed": 0.0,
+   "customers": 12,
+   "etr": "2026-12-03T21:00:00Z",
+   "first_seen": "2026-12-03T17:19:24Z",
+   "id": "2600002862",
+   "in_progress_first_seen": "2026-12-03T17:19:24Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-03T17:19:24Z",
+   "lat": 43.67169461,
+   "lon": -114.32789581,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 12,
+   "pending": false,
+   "places": [
+    "SUN VALLEY"
+   ],
+   "planned": true,
+   "start": "2026-12-03T17:08:40Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83353"
    ]
   }
  },
