@@ -4,14 +4,14 @@
   "261224804": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 2.0,
-   "customer_hours_observed": 5994.552777777778,
+   "customer_hours_observed": 6243.525833333333,
    "customers": 997,
    "etr": null,
    "first_seen": "2026-12-03T02:04:24Z",
    "id": "261224804",
    "in_progress_first_seen": "2026-12-03T02:04:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-03T08:34:25Z",
+   "last_seen": "2026-12-03T08:49:24Z",
    "lat": 33.616869999741795,
    "lon": -112.22513492812851,
    "max_gap_minutes": 15,
@@ -26,10 +26,35 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
+  },
+  "261224837": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 3.4,
+   "customer_hours_observed": 0.0,
+   "customers": 48,
+   "etr": null,
+   "first_seen": "2026-12-03T08:49:24Z",
+   "id": "261224837",
+   "in_progress_first_seen": "2026-12-03T08:49:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-03T08:49:24Z",
+   "lat": 33.338313726905554,
+   "lon": -111.9305512665315,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 48,
+   "pending": false,
+   "places": [
+    "S MILL  AVE TO S LAKESHORE  DR AND E ELLIOT  RD TO E KNOX  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-03T08:45:11Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
   }
  },
  "logged_recent": {
-  "261123678": "2026-11-26T08:49:23Z",
   "261123687": "2026-11-26T12:19:29Z",
   "261123695": "2026-11-26T15:49:29Z",
   "261123707": "2026-11-26T16:34:22Z",
