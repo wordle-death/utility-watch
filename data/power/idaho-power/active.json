@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003092": {
+   "cause": "Not Found",
+   "customer_hours_before_first_seen": 4.5,
+   "customer_hours_observed": 0.0,
+   "customers": 14,
+   "etr": "2026-12-03T05:30:00Z",
+   "first_seen": "2026-12-03T03:04:24Z",
+   "id": "2600003092",
+   "in_progress_first_seen": "2026-12-03T03:04:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-03T03:04:24Z",
+   "lat": 43.13563555,
+   "lon": -112.62141256,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 14,
+   "pending": false,
+   "places": [
+    "PINGREE"
+   ],
+   "planned": false,
+   "start": "2026-12-03T02:45:03Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83262"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002333": "2026-11-30T22:04:23Z",
   "2600002337": "2026-12-01T19:34:26Z",
