@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003093": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 14.0,
+   "customer_hours_observed": 0.0,
+   "customers": 56,
+   "etr": "2026-12-03T11:00:00Z",
+   "first_seen": "2026-12-03T07:19:24Z",
+   "id": "2600003093",
+   "in_progress_first_seen": "2026-12-03T07:19:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-03T07:19:24Z",
+   "lat": 42.52729363,
+   "lon": -114.3614276,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 56,
+   "pending": false,
+   "places": [
+    "KIMBERLY"
+   ],
+   "planned": false,
+   "start": "2026-12-03T07:04:23Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83341"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002333": "2026-11-30T22:04:23Z",
   "2600002337": "2026-12-01T19:34:26Z",
