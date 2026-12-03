@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600002862": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 2.1,
-   "customer_hours_observed": 30.0,
-   "customers": 12,
-   "etr": "2026-12-03T21:00:00Z",
-   "first_seen": "2026-12-03T17:19:24Z",
-   "id": "2600002862",
-   "in_progress_first_seen": "2026-12-03T17:19:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-03T19:49:24Z",
-   "lat": 43.67169461,
-   "lon": -114.32789581,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 12,
-   "pending": false,
-   "places": [
-    "SUN VALLEY"
-   ],
-   "planned": true,
-   "start": "2026-12-03T17:08:40Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83353"
-   ]
-  },
   "2600003113": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 5.6,
-   "customer_hours_observed": 31.5,
+   "customer_hours_observed": 35.00388888888889,
    "customers": 14,
    "etr": "2026-12-03T21:30:00Z",
    "first_seen": "2026-12-03T17:34:24Z",
    "id": "2600003113",
    "in_progress_first_seen": "2026-12-03T17:34:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-03T19:49:24Z",
+   "last_seen": "2026-12-03T20:04:25Z",
    "lat": 43.04120939,
    "lon": -116.18959974,
    "max_gap_minutes": 15,
@@ -103,6 +75,7 @@
   "2600002845": "2026-11-30T01:04:23Z",
   "2600002847": "2026-11-30T02:49:23Z",
   "2600002853": "2026-11-30T11:34:24Z",
+  "2600002862": "2026-12-03T20:04:25Z",
   "2600002878": "2026-11-30T17:49:25Z",
   "2600002879": "2026-11-30T17:49:25Z",
   "2600002885": "2026-11-30T22:49:25Z",
