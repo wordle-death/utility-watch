@@ -4,14 +4,14 @@
   "261225064": {
    "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 17.249444444444446,
+   "customer_hours_observed": 17.75,
    "customers": 2,
    "etr": null,
    "first_seen": "2026-12-04T10:34:24Z",
    "id": "261225064",
    "in_progress_first_seen": "2026-12-04T10:34:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T19:19:24Z",
+   "last_seen": "2026-12-04T19:34:25Z",
    "lat": 33.3361515818076,
    "lon": -111.96802127212399,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": false,
    "start": "2026-12-04T10:25:27Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225102": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 109.9,
-   "customer_hours_observed": 1374.0552777777777,
-   "customers": 1099,
-   "etr": null,
-   "first_seen": "2026-12-04T18:04:23Z",
-   "id": "261225102",
-   "in_progress_first_seen": "2026-12-04T18:04:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T19:19:24Z",
-   "lat": 33.24202719752025,
-   "lon": -111.863394061203,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1099,
-   "pending": false,
-   "places": [
-    "S DOBSON  RD TO S ARIZONA  AVE AND W QUEEN CREEK  RD TO E RIGGS  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-04T17:58:23Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -192,6 +166,7 @@
   "261225082": "2026-12-04T16:04:26Z",
   "261225083": "2026-12-04T16:04:26Z",
   "261225087": "2026-12-04T16:49:25Z",
-  "261225090": "2026-12-04T19:04:24Z"
+  "261225090": "2026-12-04T19:04:24Z",
+  "261225102": "2026-12-04T19:34:25Z"
  }
 }
