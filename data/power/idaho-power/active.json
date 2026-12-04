@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003170": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 4.5,
-   "customer_hours_observed": 65.99333333333334,
-   "customers": 24,
-   "etr": "2026-12-04T19:30:00Z",
-   "first_seen": "2026-12-04T16:19:25Z",
-   "id": "2600003170",
-   "in_progress_first_seen": "2026-12-04T16:19:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T19:04:24Z",
-   "lat": 42.53221983,
-   "lon": -114.35936219,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 24,
-   "pending": false,
-   "places": [
-    "KIMBERLY"
-   ],
-   "planned": false,
-   "start": "2026-12-04T16:08:04Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83341"
-   ]
-  },
   "2600003190": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 86.1,
-   "customer_hours_observed": 345.85555555555555,
+   "customer_hours_observed": 364.85555555555555,
    "customers": 76,
    "etr": "2026-12-04T21:00:00Z",
    "first_seen": "2026-12-04T17:49:34Z",
    "id": "2600003190",
    "in_progress_first_seen": "2026-12-04T17:49:34Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T19:04:24Z",
+   "last_seen": "2026-12-04T19:19:24Z",
    "lat": 42.73539649,
    "lon": -114.48267604,
    "max_gap_minutes": 15,
@@ -137,6 +109,7 @@
   "2600003151": "2026-12-04T13:19:25Z",
   "2600003154": "2026-12-04T15:47:03Z",
   "2600003166": "2026-12-04T16:34:25Z",
+  "2600003170": "2026-12-04T19:19:24Z",
   "2600003177": "2026-12-04T18:04:23Z"
  }
 }
