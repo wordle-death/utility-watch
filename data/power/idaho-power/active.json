@@ -4,14 +4,14 @@
   "2600002801": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 11.8,
-   "customer_hours_observed": 8.268333333333333,
+   "customer_hours_observed": 16.490833333333335,
    "customers": 33,
    "etr": "2026-12-04T14:00:00Z",
    "first_seen": "2026-12-04T10:34:24Z",
    "id": "2600002801",
    "in_progress_first_seen": "2026-12-04T10:34:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-04T10:49:26Z",
+   "last_seen": "2026-12-04T11:04:23Z",
    "lat": 43.61447912,
    "lon": -116.24198487,
    "max_gap_minutes": 15,
@@ -22,7 +22,7 @@
    "planned": true,
    "start": "2026-12-04T10:12:58Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On-site",
    "zips": []
   }
  },
