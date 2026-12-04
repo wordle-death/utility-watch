@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600002863": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 3.3,
-   "customer_hours_observed": 3.0,
-   "customers": 29,
-   "etr": "2026-12-04T18:00:00Z",
-   "first_seen": "2026-12-04T16:19:25Z",
-   "id": "2600002863",
-   "in_progress_first_seen": "2026-12-04T16:19:25Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-04T16:34:25Z",
-   "lat": 42.91425149,
-   "lon": -112.48029055,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 29,
-   "pending": false,
-   "places": [
-    "POCATELLO"
-   ],
-   "planned": true,
-   "start": "2026-12-04T16:03:04Z",
-   "start_basis": "reported",
-   "status": "Assigned",
-   "zips": [
-    "83202"
-   ]
-  },
   "2600003170": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.5,
-   "customer_hours_observed": 6.0,
+   "customer_hours_observed": 12.0,
    "customers": 24,
    "etr": "2026-12-04T20:00:00Z",
    "first_seen": "2026-12-04T16:19:25Z",
    "id": "2600003170",
    "in_progress_first_seen": "2026-12-04T16:19:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T16:34:25Z",
+   "last_seen": "2026-12-04T16:49:25Z",
    "lat": 42.53221983,
    "lon": -114.35936219,
    "max_gap_minutes": 15,
@@ -103,6 +75,7 @@
   "2600002847": "2026-11-30T02:49:23Z",
   "2600002853": "2026-11-30T11:34:24Z",
   "2600002862": "2026-12-03T20:04:25Z",
+  "2600002863": "2026-12-04T16:49:25Z",
   "2600002878": "2026-11-30T17:49:25Z",
   "2600002879": "2026-11-30T17:49:25Z",
   "2600002885": "2026-11-30T22:49:25Z",
