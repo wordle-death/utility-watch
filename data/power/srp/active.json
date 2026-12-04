@@ -4,14 +4,14 @@
   "261225064": {
    "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 16.249444444444446,
+   "customer_hours_observed": 16.749444444444446,
    "customers": 2,
    "etr": null,
    "first_seen": "2026-12-04T10:34:24Z",
    "id": "261225064",
    "in_progress_first_seen": "2026-12-04T10:34:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T18:49:24Z",
+   "last_seen": "2026-12-04T19:04:24Z",
    "lat": 33.3361515818076,
    "lon": -111.96802127212399,
    "max_gap_minutes": 15,
@@ -27,43 +27,17 @@
    "status": null,
    "zips": []
   },
-  "261225090": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 4.5,
-   "customer_hours_observed": 54.98888888888888,
-   "customers": 20,
-   "etr": null,
-   "first_seen": "2026-12-04T16:04:26Z",
-   "id": "261225090",
-   "in_progress_first_seen": "2026-12-04T16:04:26Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-04T18:49:24Z",
-   "lat": 33.206104088542205,
-   "lon": -111.856906353561,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 20,
-   "pending": false,
-   "places": [
-    "S DOBSON  RD TO S ARIZONA  AVE AND E SAN TAN  BLVD TO E HUNT  HWY"
-   ],
-   "planned": true,
-   "start": "2026-12-04T15:50:54Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261225102": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 109.9,
-   "customer_hours_observed": 824.5552777777777,
+   "customer_hours_observed": 1099.3052777777777,
    "customers": 1099,
    "etr": null,
    "first_seen": "2026-12-04T18:04:23Z",
    "id": "261225102",
    "in_progress_first_seen": "2026-12-04T18:04:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T18:49:24Z",
+   "last_seen": "2026-12-04T19:04:24Z",
    "lat": 33.24202719752025,
    "lon": -111.863394061203,
    "max_gap_minutes": 15,
@@ -217,6 +191,7 @@
   "261225081": "2026-12-04T17:19:23Z",
   "261225082": "2026-12-04T16:04:26Z",
   "261225083": "2026-12-04T16:04:26Z",
-  "261225087": "2026-12-04T16:49:25Z"
+  "261225087": "2026-12-04T16:49:25Z",
+  "261225090": "2026-12-04T19:04:24Z"
  }
 }
