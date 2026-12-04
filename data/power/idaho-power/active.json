@@ -4,14 +4,14 @@
   "2600003203": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 349.2,
-   "customer_hours_observed": 229.73833333333334,
+   "customer_hours_observed": 460.5,
    "customers": 921,
    "etr": "2026-12-04T22:00:00Z",
    "first_seen": "2026-12-04T20:19:25Z",
    "id": "2600003203",
    "in_progress_first_seen": "2026-12-04T20:19:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T20:34:23Z",
+   "last_seen": "2026-12-04T20:49:25Z",
    "lat": 43.53182333,
    "lon": -116.87395724,
    "max_gap_minutes": 15,
@@ -25,7 +25,7 @@
    "planned": false,
    "start": "2026-12-04T19:56:40Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83628",
     "83639"
