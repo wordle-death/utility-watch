@@ -4,14 +4,14 @@
   "2600003170": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 4.5,
-   "customer_hours_observed": 29.999999999999996,
+   "customer_hours_observed": 36.059999999999995,
    "customers": 24,
    "etr": "2026-12-04T19:30:00Z",
    "first_seen": "2026-12-04T16:19:25Z",
    "id": "2600003170",
    "in_progress_first_seen": "2026-12-04T16:19:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T17:34:25Z",
+   "last_seen": "2026-12-04T17:49:34Z",
    "lat": 42.53221983,
    "lon": -114.35936219,
    "max_gap_minutes": 15,
@@ -32,17 +32,17 @@
   "2600003177": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 122.3,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 51.51,
    "customers": 204,
    "etr": "2026-12-04T20:30:00Z",
    "first_seen": "2026-12-04T17:34:25Z",
    "id": "2600003177",
    "in_progress_first_seen": "2026-12-04T17:34:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T17:34:25Z",
+   "last_seen": "2026-12-04T17:49:34Z",
    "lat": 42.78359081,
    "lon": -114.55356022,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 204,
    "pending": false,
@@ -53,6 +53,34 @@
    "start": "2026-12-04T16:58:26Z",
    "start_basis": "reported",
    "status": "On-site",
+   "zips": [
+    "83338"
+   ]
+  },
+  "2600003190": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 86.1,
+   "customer_hours_observed": 0.0,
+   "customers": 412,
+   "etr": "2026-12-04T21:00:00Z",
+   "first_seen": "2026-12-04T17:49:34Z",
+   "id": "2600003190",
+   "in_progress_first_seen": "2026-12-04T17:49:34Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-04T17:49:34Z",
+   "lat": 42.73539649,
+   "lon": -114.48267604,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 412,
+   "pending": false,
+   "places": [
+    "JEROME"
+   ],
+   "planned": false,
+   "start": "2026-12-04T17:37:02Z",
+   "start_basis": "reported",
+   "status": "Pending",
    "zips": [
     "83338"
    ]
