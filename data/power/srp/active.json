@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261225035": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.7,
-   "customer_hours_observed": 193.68194444444438,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-04T00:49:35Z",
-   "id": "261225035",
-   "in_progress_first_seen": "2026-12-04T00:49:35Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-04T10:04:25Z",
-   "lat": 33.3240148149719,
-   "lon": -111.841760750774,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 186,
-   "pending": false,
-   "places": [
-    "N HARTFORD  ST TO N HAMILTON  ST AND E WARNER  RD TO W GALVESTON  ST"
-   ],
-   "planned": true,
-   "start": "2026-12-04T00:49:22Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261225044": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 6.9994444444444435,
+   "customer_hours_observed": 7.25111111111111,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-04T03:04:27Z",
    "id": "261225044",
    "in_progress_first_seen": "2026-12-04T03:04:27Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-04T10:04:25Z",
+   "last_seen": "2026-12-04T10:19:31Z",
    "lat": 33.3940943190102,
    "lon": -111.925325977041,
    "max_gap_minutes": 15,
@@ -187,6 +161,7 @@
   "261224974": "2026-12-04T04:19:23Z",
   "261225027": "2026-12-03T23:19:31Z",
   "261225032": "2026-12-04T00:34:26Z",
+  "261225035": "2026-12-04T10:19:31Z",
   "261225060": "2026-12-04T09:04:23Z",
   "261225061": "2026-12-04T08:49:25Z"
  }
