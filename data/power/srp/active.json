@@ -4,14 +4,14 @@
   "261224974": {
    "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 12.749166666666666,
+   "customer_hours_observed": 13.500833333333333,
    "customers": 3,
    "etr": null,
    "first_seen": "2026-12-03T20:04:25Z",
    "id": "261224974",
    "in_progress_first_seen": "2026-12-03T20:04:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T00:19:24Z",
+   "last_seen": "2026-12-04T00:34:26Z",
    "lat": 33.4670811406221,
    "lon": -111.63516713002099,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": false,
    "start": "2026-12-03T20:04:10Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225032": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 0.7508333333333332,
-   "customers": 3,
-   "etr": null,
-   "first_seen": "2026-12-04T00:04:23Z",
-   "id": "261225032",
-   "in_progress_first_seen": "2026-12-04T00:04:23Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-04T00:19:24Z",
-   "lat": 33.40981639484085,
-   "lon": -111.8845850817095,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 3,
-   "pending": false,
-   "places": [
-    "S PIMA  LOOP TO S DOBSON  RD AND W MAIN  ST TO W BROADWAY  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-04T00:01:45Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -187,6 +161,7 @@
   "261224923": "2026-12-03T17:34:24Z",
   "261224931": "2026-12-03T17:49:24Z",
   "261224951": "2026-12-03T19:19:33Z",
-  "261225027": "2026-12-03T23:19:31Z"
+  "261225027": "2026-12-03T23:19:31Z",
+  "261225032": "2026-12-04T00:34:26Z"
  }
 }
