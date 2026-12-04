@@ -4,14 +4,14 @@
   "2600002801": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 11.8,
-   "customer_hours_observed": 82.5,
+   "customer_hours_observed": 90.75916666666666,
    "customers": 33,
    "etr": "2026-12-04T14:00:00Z",
    "first_seen": "2026-12-04T10:34:24Z",
    "id": "2600002801",
    "in_progress_first_seen": "2026-12-04T10:34:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-04T13:04:24Z",
+   "last_seen": "2026-12-04T13:19:25Z",
    "lat": 43.61447912,
    "lon": -116.24198487,
    "max_gap_minutes": 15,
@@ -24,34 +24,6 @@
    "start_basis": "reported",
    "status": "On-site",
    "zips": []
-  },
-  "2600003151": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 16.5,
-   "customer_hours_observed": 4.254722222222222,
-   "customers": 17,
-   "etr": "2026-12-04T16:00:00Z",
-   "first_seen": "2026-12-04T12:49:23Z",
-   "id": "2600003151",
-   "in_progress_first_seen": "2026-12-04T12:49:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T13:04:24Z",
-   "lat": 42.70968416,
-   "lon": -114.75104752,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 17,
-   "pending": false,
-   "places": [
-    "WENDELL"
-   ],
-   "planned": false,
-   "start": "2026-12-04T11:51:14Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83355"
-   ]
   }
  },
  "logged_recent": {
@@ -128,6 +100,7 @@
   "2600003101": "2026-12-03T15:34:24Z",
   "2600003113": "2026-12-03T21:34:24Z",
   "2600003134": "2026-12-03T21:34:24Z",
-  "2600003150": "2026-12-04T12:49:23Z"
+  "2600003150": "2026-12-04T12:49:23Z",
+  "2600003151": "2026-12-04T13:19:25Z"
  }
 }
