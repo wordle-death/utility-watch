@@ -4,14 +4,14 @@
   "2600003166": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 14.244722222222222,
+   "customer_hours_observed": 19.005277777777778,
    "customers": 19,
    "etr": "2026-12-04T16:30:00Z",
    "first_seen": "2026-12-04T15:04:25Z",
    "id": "2600003166",
    "in_progress_first_seen": "2026-12-04T15:04:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T15:49:24Z",
+   "last_seen": "2026-12-04T16:04:26Z",
    "lat": 43.61324594,
    "lon": -116.26576001,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-04T14:54:16Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83704"
    ]
