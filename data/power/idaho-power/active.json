@@ -4,14 +4,14 @@
   "2600002801": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 11.8,
-   "customer_hours_observed": 65.99083333333334,
+   "customer_hours_observed": 74.24083333333334,
    "customers": 33,
    "etr": "2026-12-04T14:00:00Z",
    "first_seen": "2026-12-04T10:34:24Z",
    "id": "2600002801",
    "in_progress_first_seen": "2026-12-04T10:34:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-04T12:34:23Z",
+   "last_seen": "2026-12-04T12:49:23Z",
    "lat": 43.61447912,
    "lon": -116.24198487,
    "max_gap_minutes": 15,
@@ -25,30 +25,30 @@
    "status": "On-site",
    "zips": []
   },
-  "2600003150": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 6.3,
-   "customer_hours_observed": 9.994444444444445,
-   "customers": 20,
-   "etr": "2026-12-04T14:00:00Z",
-   "first_seen": "2026-12-04T12:04:24Z",
-   "id": "2600003150",
-   "in_progress_first_seen": "2026-12-04T12:04:24Z",
+  "2600003151": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 16.5,
+   "customer_hours_observed": 0.0,
+   "customers": 17,
+   "etr": "2026-12-04T16:00:00Z",
+   "first_seen": "2026-12-04T12:49:23Z",
+   "id": "2600003151",
+   "in_progress_first_seen": "2026-12-04T12:49:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T12:34:23Z",
+   "last_seen": "2026-12-04T12:49:23Z",
    "lat": 42.70968416,
    "lon": -114.75104752,
-   "max_gap_minutes": 15,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 20,
+   "peak_customers": 17,
    "pending": false,
    "places": [
     "WENDELL"
    ],
    "planned": false,
-   "start": "2026-12-04T11:45:21Z",
+   "start": "2026-12-04T11:51:14Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "Pending",
    "zips": [
     "83355"
    ]
@@ -128,6 +128,7 @@
   "2600003093": "2026-12-03T09:34:24Z",
   "2600003101": "2026-12-03T15:34:24Z",
   "2600003113": "2026-12-03T21:34:24Z",
-  "2600003134": "2026-12-03T21:34:24Z"
+  "2600003134": "2026-12-03T21:34:24Z",
+  "2600003150": "2026-12-04T12:49:23Z"
  }
 }
