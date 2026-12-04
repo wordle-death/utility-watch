@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003190": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 86.1,
-   "customer_hours_observed": 383.87666666666667,
-   "customers": 76,
-   "etr": "2026-12-04T21:00:00Z",
-   "first_seen": "2026-12-04T17:49:34Z",
-   "id": "2600003190",
-   "in_progress_first_seen": "2026-12-04T17:49:34Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-04T19:34:25Z",
-   "lat": 42.73539649,
-   "lon": -114.48267604,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 412,
-   "pending": false,
-   "places": [
-    "JEROME"
-   ],
-   "planned": false,
-   "start": "2026-12-04T17:37:02Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83338"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002333": "2026-11-30T22:04:23Z",
   "2600002337": "2026-12-01T19:34:26Z",
@@ -109,6 +80,7 @@
   "2600003154": "2026-12-04T15:47:03Z",
   "2600003166": "2026-12-04T16:34:25Z",
   "2600003170": "2026-12-04T19:19:24Z",
-  "2600003177": "2026-12-04T18:04:23Z"
+  "2600003177": "2026-12-04T18:04:23Z",
+  "2600003190": "2026-12-04T19:49:23Z"
  }
 }
