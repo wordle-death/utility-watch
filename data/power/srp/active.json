@@ -4,14 +4,14 @@
   "261225272": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 5.251388888888889,
+   "customer_hours_observed": 5.499444444444444,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-05T15:04:24Z",
    "id": "261225272",
    "in_progress_first_seen": "2026-12-05T15:04:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-05T20:19:29Z",
+   "last_seen": "2026-12-05T20:34:22Z",
    "lat": 33.4299820893563,
    "lon": -112.143101324351,
    "max_gap_minutes": 15,
@@ -30,14 +30,14 @@
   "261225334": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 4.0,
-   "customer_hours_observed": 37.55,
+   "customer_hours_observed": 44.99166666666666,
    "customers": 30,
    "etr": null,
    "first_seen": "2026-12-05T19:04:23Z",
    "id": "261225334",
    "in_progress_first_seen": "2026-12-05T19:04:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T20:19:29Z",
+   "last_seen": "2026-12-05T20:34:22Z",
    "lat": 33.21578047074544,
    "lon": -111.881498135467,
    "max_gap_minutes": 15,
@@ -49,32 +49,6 @@
    ],
    "planned": false,
    "start": "2026-12-05T18:56:20Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225339": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 152.1,
-   "customer_hours_observed": 1159.993611111111,
-   "customers": 2311,
-   "etr": null,
-   "first_seen": "2026-12-05T19:49:22Z",
-   "id": "261225339",
-   "in_progress_first_seen": "2026-12-05T19:49:22Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T20:19:29Z",
-   "lat": 33.44258827066345,
-   "lon": -111.850884688452,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 2311,
-   "pending": false,
-   "places": [
-    "N DOBSON  RD TO N CENTER  ST AND E MCDOWELL  RD TO W UNIVERSITY  DR"
-   ],
-   "planned": false,
-   "start": "2026-12-05T19:45:25Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -229,6 +203,7 @@
   "261225277": "2026-12-05T15:49:23Z",
   "261225284": "2026-12-05T16:19:23Z",
   "261225298": "2026-12-05T19:34:24Z",
-  "261225311": "2026-12-05T17:49:22Z"
+  "261225311": "2026-12-05T17:49:22Z",
+  "261225339": "2026-12-05T20:34:22Z"
  }
 }
