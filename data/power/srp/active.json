@@ -1,8 +1,86 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261225240": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 307.4,
+   "customer_hours_observed": 0.0,
+   "customers": 1464,
+   "etr": null,
+   "first_seen": "2026-12-05T10:34:24Z",
+   "id": "261225240",
+   "in_progress_first_seen": "2026-12-05T10:34:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-05T10:34:24Z",
+   "lat": 33.29233497222465,
+   "lon": -111.7805133716485,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1464,
+   "pending": false,
+   "places": [
+    "S COOPER  RD TO S VAL VISTA  DR AND E GALVESTON  ST TO E RYAN  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-05T10:21:48Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
+  "261225241": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 115.1,
+   "customer_hours_observed": 0.0,
+   "customers": 569,
+   "etr": null,
+   "first_seen": "2026-12-05T10:34:24Z",
+   "id": "261225241",
+   "in_progress_first_seen": "2026-12-05T10:34:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-05T10:34:24Z",
+   "lat": 33.29911745988515,
+   "lon": -111.766802411595,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 569,
+   "pending": false,
+   "places": [
+    "S LINDSAY  RD TO S VAL VISTA  DR AND E LOS ALAMOS  ST TO E WILLIS  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-05T10:22:16Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
+  "261225259": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 1.4,
+   "customer_hours_observed": 0.0,
+   "customers": 12,
+   "etr": null,
+   "first_seen": "2026-12-05T10:34:24Z",
+   "id": "261225259",
+   "in_progress_first_seen": "2026-12-05T10:34:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-05T10:34:24Z",
+   "lat": 33.29696241961275,
+   "lon": -111.782937391766,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 12,
+   "pending": false,
+   "places": [
+    "S GILBERT  RD TO S LINDSAY  RD AND E FRYE  RD TO E PECOS  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-05T10:27:22Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
-  "261123831": "2026-11-28T10:34:23Z",
   "261123861": "2026-11-28T20:04:23Z",
   "261123881": "2026-11-29T03:19:24Z",
   "261123883": "2026-11-29T13:34:23Z",
