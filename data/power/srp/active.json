@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261225241": {
+  "261225266": {
    "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 115.1,
-   "customer_hours_observed": 995.5919444444445,
-   "customers": 569,
+   "customer_hours_before_first_seen": 155.3,
+   "customer_hours_observed": 0.0,
+   "customers": 1218,
    "etr": null,
-   "first_seen": "2026-12-05T10:34:24Z",
-   "id": "261225241",
-   "in_progress_first_seen": "2026-12-05T10:34:24Z",
+   "first_seen": "2026-12-05T12:34:24Z",
+   "id": "261225266",
+   "in_progress_first_seen": "2026-12-05T12:34:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T12:19:23Z",
-   "lat": 33.29911745988515,
-   "lon": -111.766802411595,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-05T12:34:24Z",
+   "lat": 33.305979182532,
+   "lon": -111.688408333791,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 569,
+   "peak_customers": 1218,
    "pending": false,
    "places": [
-    "S LINDSAY  RD TO S VAL VISTA  DR AND E LOS ALAMOS  ST TO E WILLIS  RD"
+    "S 172ND  ST TO S SOSSAMAN  RD AND E RAY  RD TO E PECOS  RD"
    ],
    "planned": false,
-   "start": "2026-12-05T10:22:16Z",
+   "start": "2026-12-05T12:26:45Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -170,6 +170,7 @@
   "261225102": "2026-12-04T19:34:25Z",
   "261225136": "2026-12-04T21:49:24Z",
   "261225240": "2026-12-05T12:04:23Z",
+  "261225241": "2026-12-05T12:34:24Z",
   "261225259": "2026-12-05T12:19:23Z"
  }
 }
