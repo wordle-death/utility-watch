@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003263": {
+   "cause": "Equipment Issue",
+   "customer_hours_before_first_seen": 3.7,
+   "customer_hours_observed": 0.0,
+   "customers": 13,
+   "etr": "2026-12-05T10:30:00Z",
+   "first_seen": "2026-12-05T08:04:24Z",
+   "id": "2600003263",
+   "in_progress_first_seen": "2026-12-05T08:04:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-05T08:04:24Z",
+   "lat": 42.8252043,
+   "lon": -112.4271425,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 13,
+   "pending": false,
+   "places": [
+    "POCATELLO"
+   ],
+   "planned": false,
+   "start": "2026-12-05T07:47:09Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83204"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002333": "2026-11-30T22:04:23Z",
   "2600002337": "2026-12-01T19:34:26Z",
