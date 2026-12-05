@@ -4,14 +4,14 @@
   "2600003265": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 14.5,
-   "customer_hours_observed": 168.01555555555555,
+   "customer_hours_observed": 172.4177777777778,
    "customers": 56,
    "etr": "2026-12-05T11:30:00Z",
    "first_seen": "2026-12-05T10:04:23Z",
    "id": "2600003265",
    "in_progress_first_seen": "2026-12-05T10:04:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T13:04:24Z",
+   "last_seen": "2026-12-05T13:09:07Z",
    "lat": 42.98171268,
    "lon": -116.09587477,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600003266": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 43.3,
-   "customer_hours_observed": 232.0,
+   "customer_hours_observed": 236.71666666666667,
    "customers": 60,
    "etr": "2026-12-05T14:00:00Z",
    "first_seen": "2026-12-05T11:04:24Z",
    "id": "2600003266",
    "in_progress_first_seen": "2026-12-05T11:04:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T13:04:24Z",
+   "last_seen": "2026-12-05T13:09:07Z",
    "lat": 42.48476637,
    "lon": -114.20640503,
    "max_gap_minutes": 15,
@@ -59,45 +59,17 @@
     "83344"
    ]
   },
-  "2600003269": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 11.7,
-   "customer_hours_observed": 54.25861111111111,
-   "customers": 31,
-   "etr": "2026-12-05T13:30:00Z",
-   "first_seen": "2026-12-05T11:19:23Z",
-   "id": "2600003269",
-   "in_progress_first_seen": "2026-12-05T11:19:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T13:04:24Z",
-   "lat": 42.70946678,
-   "lon": -114.20508765,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 31,
-   "pending": false,
-   "places": [
-    "JEROME"
-   ],
-   "planned": false,
-   "start": "2026-12-05T10:56:43Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83338"
-   ]
-  },
   "2600003272": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 3.4,
-   "customer_hours_observed": 2.5,
+   "customer_hours_observed": 3.2861111111111114,
    "customers": 10,
    "etr": "2026-12-05T16:00:00Z",
    "first_seen": "2026-12-05T12:49:24Z",
    "id": "2600003272",
    "in_progress_first_seen": "2026-12-05T12:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T13:04:24Z",
+   "last_seen": "2026-12-05T13:09:07Z",
    "lat": 42.4963211,
    "lon": -114.21326947,
    "max_gap_minutes": 15,
@@ -195,6 +167,7 @@
   "2600003203": "2026-12-04T21:04:28Z",
   "2600003249": "2026-12-05T00:34:24Z",
   "2600003255": "2026-12-05T04:49:24Z",
-  "2600003263": "2026-12-05T13:04:24Z"
+  "2600003263": "2026-12-05T13:04:24Z",
+  "2600003269": "2026-12-05T13:09:07Z"
  }
 }
