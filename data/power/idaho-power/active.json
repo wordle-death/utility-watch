@@ -4,14 +4,14 @@
   "2600003265": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 14.5,
-   "customer_hours_observed": 182.01555555555558,
+   "customer_hours_observed": 196.00000000000003,
    "customers": 56,
    "etr": "2026-12-05T11:30:00Z",
    "first_seen": "2026-12-05T10:04:23Z",
    "id": "2600003265",
    "in_progress_first_seen": "2026-12-05T10:04:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T13:19:24Z",
+   "last_seen": "2026-12-05T13:34:23Z",
    "lat": 42.98171268,
    "lon": -116.09587477,
    "max_gap_minutes": 15,
@@ -27,66 +27,6 @@
    "status": "On-site",
    "zips": [
     "83624"
-   ]
-  },
-  "2600003266": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 43.3,
-   "customer_hours_observed": 247.0,
-   "customers": 60,
-   "etr": "2026-12-05T14:00:00Z",
-   "first_seen": "2026-12-05T11:04:24Z",
-   "id": "2600003266",
-   "in_progress_first_seen": "2026-12-05T11:04:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T13:19:24Z",
-   "lat": 42.48476637,
-   "lon": -114.20640503,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 124,
-   "pending": false,
-   "places": [
-    "HANSEN",
-    "MURTAUGH"
-   ],
-   "planned": false,
-   "start": "2026-12-05T10:43:27Z",
-   "start_basis": "reported",
-   "status": "On the Way",
-   "zips": [
-    "83334",
-    "83344"
-   ]
-  },
-  "2600003272": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 3.4,
-   "customer_hours_observed": 5.0,
-   "customers": 10,
-   "etr": "2026-12-05T16:00:00Z",
-   "first_seen": "2026-12-05T12:49:24Z",
-   "id": "2600003272",
-   "in_progress_first_seen": "2026-12-05T12:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T13:19:24Z",
-   "lat": 42.4963211,
-   "lon": -114.21326947,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 10,
-   "pending": false,
-   "places": [
-    "HANSEN",
-    "MURTAUGH"
-   ],
-   "planned": false,
-   "start": "2026-12-05T12:29:18Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83334",
-    "83344"
    ]
   }
  },
@@ -168,6 +108,8 @@
   "2600003249": "2026-12-05T00:34:24Z",
   "2600003255": "2026-12-05T04:49:24Z",
   "2600003263": "2026-12-05T13:04:24Z",
-  "2600003269": "2026-12-05T13:09:07Z"
+  "2600003266": "2026-12-05T13:34:23Z",
+  "2600003269": "2026-12-05T13:09:07Z",
+  "2600003272": "2026-12-05T13:34:23Z"
  }
 }
