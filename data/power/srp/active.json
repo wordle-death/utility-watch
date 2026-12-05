@@ -4,14 +4,14 @@
   "261225272": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 2.5,
+   "customer_hours_observed": 2.7494444444444444,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-05T15:04:24Z",
    "id": "261225272",
    "in_progress_first_seen": "2026-12-05T15:04:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-05T17:34:24Z",
+   "last_seen": "2026-12-05T17:49:22Z",
    "lat": 33.4299820893563,
    "lon": -112.143101324351,
    "max_gap_minutes": 15,
@@ -30,14 +30,14 @@
   "261225298": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 43.8,
-   "customer_hours_observed": 744.4133333333334,
+   "customer_hours_observed": 930.0000000000001,
    "customers": 744,
    "etr": null,
    "first_seen": "2026-12-05T16:34:22Z",
    "id": "261225298",
    "in_progress_first_seen": "2026-12-05T16:34:22Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T17:34:24Z",
+   "last_seen": "2026-12-05T17:49:22Z",
    "lat": 33.1965579476587,
    "lon": -111.52880788744795,
    "max_gap_minutes": 15,
@@ -49,32 +49,6 @@
    ],
    "planned": false,
    "start": "2026-12-05T16:30:50Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225311": {
-   "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.25,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-05T17:19:24Z",
-   "id": "261225311",
-   "in_progress_first_seen": "2026-12-05T17:19:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T17:34:24Z",
-   "lat": 33.313376724075596,
-   "lon": -111.71237330463,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "S HIGLEY  RD TO S RECKER  RD AND E RAY  RD TO E WILLIAMS FIELD  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-05T17:07:09Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -228,6 +202,7 @@
   "261225274": "2026-12-05T16:04:26Z",
   "261225276": "2026-12-05T16:19:23Z",
   "261225277": "2026-12-05T15:49:23Z",
-  "261225284": "2026-12-05T16:19:23Z"
+  "261225284": "2026-12-05T16:19:23Z",
+  "261225311": "2026-12-05T17:49:22Z"
  }
 }
