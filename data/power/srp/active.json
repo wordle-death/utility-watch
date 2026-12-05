@@ -4,14 +4,14 @@
   "261225241": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 115.1,
-   "customer_hours_observed": 853.3419444444445,
+   "customer_hours_observed": 995.5919444444445,
    "customers": 569,
    "etr": null,
    "first_seen": "2026-12-05T10:34:24Z",
    "id": "261225241",
    "in_progress_first_seen": "2026-12-05T10:34:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T12:04:23Z",
+   "last_seen": "2026-12-05T12:19:23Z",
    "lat": 33.29911745988515,
    "lon": -111.766802411595,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": false,
    "start": "2026-12-05T10:22:16Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225259": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 1.4,
-   "customer_hours_observed": 17.996666666666666,
-   "customers": 12,
-   "etr": null,
-   "first_seen": "2026-12-05T10:34:24Z",
-   "id": "261225259",
-   "in_progress_first_seen": "2026-12-05T10:34:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-05T12:04:23Z",
-   "lat": 33.29696241961275,
-   "lon": -111.782937391766,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 12,
-   "pending": false,
-   "places": [
-    "S GILBERT  RD TO S LINDSAY  RD AND E FRYE  RD TO E PECOS  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-05T10:27:22Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -195,6 +169,7 @@
   "261225091": "2026-12-05T01:04:23Z",
   "261225102": "2026-12-04T19:34:25Z",
   "261225136": "2026-12-04T21:49:24Z",
-  "261225240": "2026-12-05T12:04:23Z"
+  "261225240": "2026-12-05T12:04:23Z",
+  "261225259": "2026-12-05T12:19:23Z"
  }
 }
