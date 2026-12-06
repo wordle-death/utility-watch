@@ -1,37 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003319": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 18.4,
-   "customer_hours_observed": 25.9625,
-   "customers": 45,
-   "etr": "2026-12-06T20:30:00Z",
-   "first_seen": "2026-12-06T18:19:23Z",
-   "id": "2600003319",
-   "in_progress_first_seen": "2026-12-06T18:19:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-06T18:54:00Z",
-   "lat": 43.06455586,
-   "lon": -112.68801706,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 45,
-   "pending": false,
-   "places": [
-    "ABERDEEN",
-    "SPRINGFIELD"
-   ],
-   "planned": false,
-   "start": "2026-12-06T17:54:48Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83210",
-    "83277"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002333": "2026-11-30T22:04:23Z",
   "2600002337": "2026-12-01T19:34:26Z",
@@ -109,6 +78,7 @@
   "2600003282": "2026-12-05T19:04:23Z",
   "2600003299": "2026-12-06T03:34:29Z",
   "2600003305": "2026-12-06T06:04:23Z",
-  "2600003307": "2026-12-06T17:04:23Z"
+  "2600003307": "2026-12-06T17:04:23Z",
+  "2600003319": "2026-12-06T19:04:23Z"
  }
 }
