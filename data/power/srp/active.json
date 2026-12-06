@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261225420": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 3.003888888888889,
-   "customers": 2,
-   "etr": null,
-   "first_seen": "2026-12-06T11:34:23Z",
-   "id": "261225420",
-   "in_progress_first_seen": "2026-12-06T11:34:23Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-06T13:04:30Z",
-   "lat": 33.450532060301995,
-   "lon": -111.842421918713,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 2,
-   "pending": false,
-   "places": [
-    "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND W RED MOUNTAIN  FWY TO W MCLELLAN  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-06T11:28:33Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261123883": "2026-11-29T13:34:23Z",
   "261123907": "2026-11-29T18:49:23Z",
@@ -187,6 +160,7 @@
   "261225379": "2026-12-06T05:19:23Z",
   "261225384": "2026-12-06T11:34:23Z",
   "261225400": "2026-12-06T08:49:23Z",
-  "261225414": "2026-12-06T10:34:24Z"
+  "261225414": "2026-12-06T10:34:24Z",
+  "261225420": "2026-12-06T13:19:23Z"
  }
 }
