@@ -4,14 +4,14 @@
   "261225427": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 6.2,
-   "customer_hours_observed": 141.7425,
+   "customer_hours_observed": 148.54500000000002,
    "customers": 27,
    "etr": null,
    "first_seen": "2026-12-06T14:49:24Z",
    "id": "261225427",
    "in_progress_first_seen": "2026-12-06T14:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-06T20:04:23Z",
+   "last_seen": "2026-12-06T20:19:30Z",
    "lat": 33.4287090178917,
    "lon": -111.873570756033,
    "max_gap_minutes": 30,
@@ -27,43 +27,17 @@
    "status": null,
    "zips": []
   },
-  "261225445": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 83.4,
-   "customer_hours_observed": 970.3202777777778,
-   "customers": 647,
-   "etr": null,
-   "first_seen": "2026-12-06T18:34:24Z",
-   "id": "261225445",
-   "in_progress_first_seen": "2026-12-06T18:34:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-06T20:04:23Z",
-   "lat": 33.3998433034617,
-   "lon": -111.98272043984599,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 647,
-   "pending": false,
-   "places": [
-    "S 40TH  ST TO S MARICOPA  FWY AND E MARICOPA  FWY TO E VINEYARD  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-06T18:26:40Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261225448": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 0.7497222222222222,
+   "customer_hours_observed": 1.0016666666666667,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-06T19:19:24Z",
    "id": "261225448",
    "in_progress_first_seen": "2026-12-06T19:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-06T20:04:23Z",
+   "last_seen": "2026-12-06T20:19:30Z",
    "lat": 33.3632856139839,
    "lon": -111.919385610036,
    "max_gap_minutes": 15,
@@ -239,6 +213,7 @@
   "261225420": "2026-12-06T13:19:23Z",
   "261225425": "2026-12-06T15:34:22Z",
   "261225428": "2026-12-06T15:04:23Z",
-  "261225430": "2026-12-06T18:49:23Z"
+  "261225430": "2026-12-06T18:49:23Z",
+  "261225445": "2026-12-06T20:19:30Z"
  }
 }
