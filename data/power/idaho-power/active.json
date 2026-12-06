@@ -1,6 +1,65 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003318": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 154.3,
+   "customer_hours_observed": 0.0,
+   "customers": 107,
+   "etr": "2026-12-06T19:30:00Z",
+   "first_seen": "2026-12-06T19:19:24Z",
+   "id": "2600003318",
+   "in_progress_first_seen": "2026-12-06T19:19:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-06T19:19:24Z",
+   "lat": 43.66067042,
+   "lon": -116.3394426,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 107,
+   "pending": false,
+   "places": [
+    "BOISE"
+   ],
+   "planned": false,
+   "start": "2026-12-06T17:52:54Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83713"
+   ]
+  },
+  "2600003319": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 63.4,
+   "customer_hours_observed": 0.0,
+   "customers": 45,
+   "etr": "2026-12-06T20:30:00Z",
+   "first_seen": "2026-12-06T19:19:24Z",
+   "id": "2600003319",
+   "in_progress_first_seen": "2026-12-06T19:19:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-06T19:19:24Z",
+   "lat": 43.06455586,
+   "lon": -112.68801706,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 45,
+   "pending": false,
+   "places": [
+    "ABERDEEN",
+    "SPRINGFIELD"
+   ],
+   "planned": false,
+   "start": "2026-12-06T17:54:48Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83210",
+    "83277"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002333": "2026-11-30T22:04:23Z",
   "2600002337": "2026-12-01T19:34:26Z",
