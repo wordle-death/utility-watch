@@ -1,69 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261225334": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 4.0,
-   "customer_hours_observed": 300.0,
-   "customers": 30,
-   "etr": null,
-   "first_seen": "2026-12-05T19:04:23Z",
-   "id": "261225334",
-   "in_progress_first_seen": "2026-12-05T19:04:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-06T05:04:23Z",
-   "lat": 33.21578047074544,
-   "lon": -111.881498135467,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 30,
-   "pending": false,
-   "places": [
-    "S PRICE  RD TO S DOBSON  RD AND W CHANDLER HEIGHTS  RD TO E HUNT  HWY"
-   ],
-   "planned": false,
-   "start": "2026-12-05T18:56:20Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225379": {
-   "cause": "Power lines are down in the area. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 4.499722222222222,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-06T00:34:24Z",
-   "id": "261225379",
-   "in_progress_first_seen": "2026-12-06T00:34:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-06T05:04:23Z",
-   "lat": 33.421895840767,
-   "lon": -111.477451802945,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N GERONIMO  RD TO UNKNOWN AND E TEPEE  ST TO E JUNCTION  DR"
-   ],
-   "planned": false,
-   "start": "2026-12-06T00:25:51Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261225384": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 7.0,
+   "customer_hours_observed": 8.0,
    "customers": 4,
    "etr": null,
    "first_seen": "2026-12-06T03:19:23Z",
    "id": "261225384",
    "in_progress_first_seen": "2026-12-06T03:19:23Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-06T05:04:23Z",
+   "last_seen": "2026-12-06T05:19:23Z",
    "lat": 33.3924742487282,
    "lon": -111.923527336041,
    "max_gap_minutes": 15,
@@ -231,11 +179,13 @@
   "261225284": "2026-12-05T16:19:23Z",
   "261225298": "2026-12-05T19:34:24Z",
   "261225311": "2026-12-05T17:49:22Z",
+  "261225334": "2026-12-06T05:19:23Z",
   "261225339": "2026-12-05T20:34:22Z",
   "261225351": "2026-12-06T02:19:23Z",
   "261225351#2": "2026-12-06T00:49:23Z",
   "261225355": "2026-12-05T23:34:23Z",
   "261225362": "2026-12-05T23:34:23Z",
-  "261225366": "2026-12-05T23:19:24Z"
+  "261225366": "2026-12-05T23:19:24Z",
+  "261225379": "2026-12-06T05:19:23Z"
  }
 }
