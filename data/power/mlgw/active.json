@@ -4,14 +4,14 @@
   "1547518": {
    "cause": null,
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 1.7497222222222222,
+   "customer_hours_observed": 2.0,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-05T23:49:23Z",
    "id": "1547518",
    "in_progress_first_seen": "2026-12-05T23:49:23Z",
    "kind": null,
-   "last_seen": "2026-12-06T01:34:22Z",
+   "last_seen": "2026-12-06T01:49:23Z",
    "lat": 35.18889,
    "lon": -89.84181,
    "max_gap_minutes": 15,
@@ -28,14 +28,14 @@
   "1547521": {
    "cause": null,
    "customer_hours_before_first_seen": 19.0,
-   "customer_hours_observed": 119.95555555555555,
+   "customer_hours_observed": 139.97777777777776,
    "customers": 80,
    "etr": null,
    "first_seen": "2026-12-06T00:04:24Z",
    "id": "1547521",
    "in_progress_first_seen": "2026-12-06T00:04:24Z",
    "kind": null,
-   "last_seen": "2026-12-06T01:34:22Z",
+   "last_seen": "2026-12-06T01:49:23Z",
    "lat": 35.22349,
    "lon": -89.8128,
    "max_gap_minutes": 15,
@@ -47,30 +47,6 @@
    "start": "2026-12-05T23:50:10Z",
    "start_basis": "reported",
    "status": "Trouble Shooter is determining repairs required",
-   "zips": []
-  },
-  "1547522": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.7,
-   "customer_hours_observed": 5.997777777777777,
-   "customers": 4,
-   "etr": null,
-   "first_seen": "2026-12-06T00:04:24Z",
-   "id": "1547522",
-   "in_progress_first_seen": "2026-12-06T00:04:24Z",
-   "kind": null,
-   "last_seen": "2026-12-06T01:34:22Z",
-   "lat": 35.24571,
-   "lon": -89.98463,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 4,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-05T23:54:38Z",
-   "start_basis": "reported",
-   "status": "A crew is currently working on the problem",
    "zips": []
   }
  },
@@ -1472,6 +1448,7 @@
   "1547514": "2026-12-06T01:04:24Z",
   "1547515": "2026-12-05T23:49:23Z",
   "1547516": "2026-12-06T00:19:23Z",
-  "1547517": "2026-12-06T01:19:23Z"
+  "1547517": "2026-12-06T01:19:23Z",
+  "1547522": "2026-12-06T01:49:23Z"
  }
 }
