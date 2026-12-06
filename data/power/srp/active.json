@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261225425": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 7.0,
-   "customers": 7,
-   "etr": null,
-   "first_seen": "2026-12-06T14:19:24Z",
-   "id": "261225425",
-   "in_progress_first_seen": "2026-12-06T14:19:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-06T15:19:24Z",
-   "lat": 33.479743159055104,
-   "lon": -111.956917229879,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 7,
-   "pending": false,
-   "places": [
-    "N 56TH  ST TO N 60TH  ST AND E OSBORN  RD TO E OAK  ST"
-   ],
-   "planned": true,
-   "start": "2026-12-06T14:18:51Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261225427": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 6.2,
-   "customer_hours_observed": 13.5,
+   "customer_hours_observed": 20.235,
    "customers": 27,
    "etr": null,
    "first_seen": "2026-12-06T14:49:24Z",
    "id": "261225427",
    "in_progress_first_seen": "2026-12-06T14:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-06T15:19:24Z",
+   "last_seen": "2026-12-06T15:34:22Z",
    "lat": 33.4287090178917,
    "lon": -111.873570756033,
    "max_gap_minutes": 15,
@@ -214,6 +188,7 @@
   "261225400": "2026-12-06T08:49:23Z",
   "261225414": "2026-12-06T10:34:24Z",
   "261225420": "2026-12-06T13:19:23Z",
+  "261225425": "2026-12-06T15:34:22Z",
   "261225428": "2026-12-06T15:04:23Z"
  }
 }
