@@ -4,14 +4,14 @@
   "1547521": {
    "cause": null,
    "customer_hours_before_first_seen": 19.0,
-   "customer_hours_observed": 197.47916666666663,
+   "customer_hours_observed": 198.72777777777773,
    "customers": 5,
    "etr": null,
    "first_seen": "2026-12-06T00:04:24Z",
    "id": "1547521",
    "in_progress_first_seen": "2026-12-06T00:04:24Z",
    "kind": null,
-   "last_seen": "2026-12-06T05:49:24Z",
+   "last_seen": "2026-12-06T06:04:23Z",
    "lat": 35.22349,
    "lon": -89.8128,
    "max_gap_minutes": 15,
@@ -21,30 +21,6 @@
    "places": [],
    "planned": null,
    "start": "2026-12-05T23:50:10Z",
-   "start_basis": "reported",
-   "status": "A crew is currently working on the problem",
-   "zips": []
-  },
-  "1547529": {
-   "cause": null,
-   "customer_hours_before_first_seen": 1.0,
-   "customer_hours_observed": 2.0011111111111113,
-   "customers": 4,
-   "etr": null,
-   "first_seen": "2026-12-06T05:19:23Z",
-   "id": "1547529",
-   "in_progress_first_seen": "2026-12-06T05:19:23Z",
-   "kind": null,
-   "last_seen": "2026-12-06T05:49:24Z",
-   "lat": 35.22747,
-   "lon": -89.88161,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 4,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-06T05:04:40Z",
    "start_basis": "reported",
    "status": "A crew is currently working on the problem",
    "zips": []
@@ -1444,6 +1420,7 @@
   "1547525": "2026-12-06T04:04:24Z",
   "1547526": "2026-12-06T04:19:23Z",
   "1547527": "2026-12-06T04:19:23Z",
-  "1547528": "2026-12-06T05:34:22Z"
+  "1547528": "2026-12-06T05:34:22Z",
+  "1547529": "2026-12-06T06:04:23Z"
  }
 }
