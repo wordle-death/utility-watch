@@ -1,57 +1,7 @@
 {
  "empty_streak": 0,
- "events": {
-  "1547521": {
-   "cause": null,
-   "customer_hours_before_first_seen": 19.0,
-   "customer_hours_observed": 204.9791666666666,
-   "customers": 5,
-   "etr": null,
-   "first_seen": "2026-12-06T00:04:24Z",
-   "id": "1547521",
-   "in_progress_first_seen": "2026-12-06T00:04:24Z",
-   "kind": null,
-   "last_seen": "2026-12-06T07:19:24Z",
-   "lat": 35.22349,
-   "lon": -89.8128,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 80,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-05T23:50:10Z",
-   "start_basis": "reported",
-   "status": "A crew is currently working on the problem",
-   "zips": []
-  },
-  "1547530": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.75,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-06T06:34:24Z",
-   "id": "1547530",
-   "in_progress_first_seen": "2026-12-06T06:34:24Z",
-   "kind": null,
-   "last_seen": "2026-12-06T07:19:24Z",
-   "lat": 35.20357,
-   "lon": -89.92973,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-06T06:24:56Z",
-   "start_basis": "reported",
-   "status": "Customer Svc is working this single customer outage",
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
-  "1545057": "2026-11-29T07:19:29Z",
   "1545078": "2026-11-29T12:04:31Z",
   "1545080": "2026-11-29T14:04:24Z",
   "1545082": "2026-11-29T11:19:25Z",
@@ -1437,11 +1387,13 @@
   "1547516": "2026-12-06T00:19:23Z",
   "1547517": "2026-12-06T01:19:23Z",
   "1547518": "2026-12-06T02:49:22Z",
+  "1547521": "2026-12-06T07:34:23Z",
   "1547522": "2026-12-06T01:49:23Z",
   "1547525": "2026-12-06T04:04:24Z",
   "1547526": "2026-12-06T04:19:23Z",
   "1547527": "2026-12-06T04:19:23Z",
   "1547528": "2026-12-06T05:34:22Z",
-  "1547529": "2026-12-06T06:04:23Z"
+  "1547529": "2026-12-06T06:04:23Z",
+  "1547530": "2026-12-06T07:34:23Z"
  }
 }
