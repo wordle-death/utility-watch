@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261225384": {
+  "261225420": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 31.999999999999996,
-   "customers": 4,
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
+   "customers": 2,
    "etr": null,
-   "first_seen": "2026-12-06T03:19:23Z",
-   "id": "261225384",
-   "in_progress_first_seen": "2026-12-06T03:19:23Z",
+   "first_seen": "2026-12-06T11:34:23Z",
+   "id": "261225420",
+   "in_progress_first_seen": "2026-12-06T11:34:23Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-06T11:19:23Z",
-   "lat": 33.3924742487282,
-   "lon": -111.923527336041,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-06T11:34:23Z",
+   "lat": 33.450532060301995,
+   "lon": -111.842421918713,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 4,
+   "peak_customers": 2,
    "pending": false,
    "places": [
-    "S RURAL  RD TO S DORSEY  LN AND E ALAMEDA  DR TO E SUPERSTITION  FWY"
+    "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND W RED MOUNTAIN  FWY TO W MCLELLAN  RD"
    ],
    "planned": true,
-   "start": "2026-12-06T03:14:41Z",
+   "start": "2026-12-06T11:28:33Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -185,6 +185,7 @@
   "261225362": "2026-12-05T23:34:23Z",
   "261225366": "2026-12-05T23:19:24Z",
   "261225379": "2026-12-06T05:19:23Z",
+  "261225384": "2026-12-06T11:34:23Z",
   "261225400": "2026-12-06T08:49:23Z",
   "261225414": "2026-12-06T10:34:24Z"
  }
