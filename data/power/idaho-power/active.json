@@ -4,14 +4,14 @@
   "2600003338": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 1081.8,
-   "customer_hours_observed": 14392.475555555555,
+   "customer_hours_observed": 15684.404722222222,
    "customers": 5185,
    "etr": "2026-12-07T07:00:00Z",
    "first_seen": "2026-12-07T04:34:25Z",
    "id": "2600003338",
    "in_progress_first_seen": "2026-12-07T04:34:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T07:19:29Z",
+   "last_seen": "2026-12-07T07:34:26Z",
    "lat": 43.64450984,
    "lon": -116.30001523,
    "max_gap_minutes": 15,
@@ -35,14 +35,14 @@
   "2600003343": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 5.4,
-   "customer_hours_observed": 25.067777777777778,
+   "customer_hours_observed": 35.78194444444445,
    "customers": 43,
    "etr": "2026-12-07T09:30:00Z",
    "first_seen": "2026-12-07T06:34:24Z",
    "id": "2600003343",
    "in_progress_first_seen": "2026-12-07T06:34:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T07:19:29Z",
+   "last_seen": "2026-12-07T07:34:26Z",
    "lat": 42.60607273,
    "lon": -114.2071451,
    "max_gap_minutes": 15,
@@ -55,7 +55,7 @@
    "planned": false,
    "start": "2026-12-07T06:11:17Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83325"
    ]
