@@ -4,14 +4,14 @@
   "261225427": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 6.2,
-   "customer_hours_observed": 317.25,
+   "customer_hours_observed": 324.0,
    "customers": 27,
    "etr": null,
    "first_seen": "2026-12-06T14:49:24Z",
    "id": "261225427",
    "in_progress_first_seen": "2026-12-06T14:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T02:34:24Z",
+   "last_seen": "2026-12-07T02:49:24Z",
    "lat": 33.4287090178917,
    "lon": -111.873570756033,
    "max_gap_minutes": 30,
@@ -23,32 +23,6 @@
    ],
    "planned": false,
    "start": "2026-12-06T14:35:40Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225489": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 1.8,
-   "customer_hours_observed": 6.7524999999999995,
-   "customers": 9,
-   "etr": null,
-   "first_seen": "2026-12-07T01:49:23Z",
-   "id": "261225489",
-   "in_progress_first_seen": "2026-12-07T01:49:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T02:34:24Z",
-   "lat": 33.402862933581304,
-   "lon": -111.7832610019405,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 9,
-   "pending": false,
-   "places": [
-    "S GILBERT  RD TO S 24TH  ST AND E BROADWAY  RD TO E SOUTHERN  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-07T01:37:24Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -215,6 +189,7 @@
   "261225445": "2026-12-06T20:19:30Z",
   "261225448": "2026-12-07T02:04:23Z",
   "261225448#2": "2026-12-07T02:04:23Z",
-  "261225482": "2026-12-07T02:34:24Z"
+  "261225482": "2026-12-07T02:34:24Z",
+  "261225489": "2026-12-07T02:49:24Z"
  }
 }
