@@ -1,6 +1,59 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261225550": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.0,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-07T14:49:24Z",
+   "id": "261225550",
+   "in_progress_first_seen": "2026-12-07T14:49:24Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-07T14:49:24Z",
+   "lat": 33.277556933039904,
+   "lon": -111.807600131273,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [
+    "S AIRPORT  BLVD TO S EMMETT  DR AND E WILLIS  RD TO E RYAN  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-07T14:46:48Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
+  "261225551": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.0,
+   "customer_hours_observed": 0.0,
+   "customers": 2,
+   "etr": null,
+   "first_seen": "2026-12-07T14:49:24Z",
+   "id": "261225551",
+   "in_progress_first_seen": "2026-12-07T14:49:24Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-07T14:49:24Z",
+   "lat": 33.2943539466131,
+   "lon": -112.09988121486049,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 2,
+   "pending": false,
+   "places": [
+    "S CHANDLER  BLVD TO S 24TH  ST AND W CHANDLER  BLVD TO E SOUTH MOUNTAIN  FWY"
+   ],
+   "planned": true,
+   "start": "2026-12-07T14:48:25Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261123979": "2026-11-30T15:19:25Z",
   "261123985": "2026-11-30T17:04:25Z",
