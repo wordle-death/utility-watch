@@ -2,16 +2,16 @@
  "empty_streak": 0,
  "events": {
   "2600003353": {
-   "cause": "Under Investigation",
+   "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 4.2,
-   "customer_hours_observed": 4.986111111111111,
+   "customer_hours_observed": 7.491666666666666,
    "customers": 10,
    "etr": "2026-12-07T15:00:00Z",
    "first_seen": "2026-12-07T13:49:28Z",
    "id": "2600003353",
    "in_progress_first_seen": "2026-12-07T13:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T14:19:23Z",
+   "last_seen": "2026-12-07T14:34:25Z",
    "lat": 43.73115238,
    "lon": -116.71162679,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-07T13:24:07Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83607"
    ]
