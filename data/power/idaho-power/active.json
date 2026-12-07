@@ -4,17 +4,17 @@
   "2600002903": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 6.7,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 6.742500000000001,
    "customers": 27,
    "etr": "2026-12-07T19:00:00Z",
    "first_seen": "2026-12-07T17:19:24Z",
    "id": "2600002903",
    "in_progress_first_seen": "2026-12-07T17:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-07T17:19:24Z",
+   "last_seen": "2026-12-07T17:34:23Z",
    "lat": 42.82557387,
    "lon": -113.01864419,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 27,
    "pending": false,
@@ -32,14 +32,14 @@
   "2600002913": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 5.3,
-   "customer_hours_observed": 5.0,
+   "customer_hours_observed": 9.994444444444444,
    "customers": 20,
    "etr": "2026-12-07T20:00:00Z",
    "first_seen": "2026-12-07T17:04:24Z",
    "id": "2600002913",
    "in_progress_first_seen": "2026-12-07T17:04:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-07T17:19:24Z",
+   "last_seen": "2026-12-07T17:34:23Z",
    "lat": 42.73413026,
    "lon": -114.44349988,
    "max_gap_minutes": 15,
@@ -55,34 +55,6 @@
    "status": "Pending",
    "zips": [
     "83338"
-   ]
-  },
-  "2600003367": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 5.1,
-   "customer_hours_observed": 3.5,
-   "customers": 14,
-   "etr": "2026-12-07T18:00:00Z",
-   "first_seen": "2026-12-07T17:04:24Z",
-   "id": "2600003367",
-   "in_progress_first_seen": "2026-12-07T17:04:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T17:19:24Z",
-   "lat": 43.64580564,
-   "lon": -116.22941498,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 14,
-   "pending": false,
-   "places": [
-    "BOISE"
-   ],
-   "planned": false,
-   "start": "2026-12-07T16:42:42Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83703"
    ]
   }
  },
@@ -165,6 +137,7 @@
   "2600003344": "2026-12-07T06:49:23Z",
   "2600003352": "2026-12-07T12:49:24Z",
   "2600003353": "2026-12-07T16:04:31Z",
-  "2600003356": "2026-12-07T17:04:24Z"
+  "2600003356": "2026-12-07T17:04:24Z",
+  "2600003367": "2026-12-07T17:34:23Z"
  }
 }
