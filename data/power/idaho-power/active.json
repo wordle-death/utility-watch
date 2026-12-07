@@ -1,38 +1,60 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003356": {
-   "cause": "Not Found",
-   "customer_hours_before_first_seen": 112.4,
-   "customer_hours_observed": 255.60722222222222,
-   "customers": 78,
-   "etr": "2026-12-07T18:00:00Z",
-   "first_seen": "2026-12-07T15:04:24Z",
-   "id": "2600003356",
-   "in_progress_first_seen": "2026-12-07T15:04:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T16:49:32Z",
-   "lat": 42.52184967,
-   "lon": -114.26791352,
-   "max_gap_minutes": 15,
+  "2600002913": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 5.3,
+   "customer_hours_observed": 0.0,
+   "customers": 20,
+   "etr": "2026-12-07T20:00:00Z",
+   "first_seen": "2026-12-07T17:04:24Z",
+   "id": "2600002913",
+   "in_progress_first_seen": "2026-12-07T17:04:24Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-07T17:04:24Z",
+   "lat": 42.73413026,
+   "lon": -114.44349988,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 316,
+   "peak_customers": 20,
    "pending": false,
    "places": [
-    "EDEN",
-    "HANSEN",
-    "KIMBERLY",
-    "MURTAUGH"
+    "JEROME"
+   ],
+   "planned": true,
+   "start": "2026-12-07T16:48:36Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83338"
+   ]
+  },
+  "2600003367": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 5.1,
+   "customer_hours_observed": 0.0,
+   "customers": 14,
+   "etr": "2026-12-07T18:00:00Z",
+   "first_seen": "2026-12-07T17:04:24Z",
+   "id": "2600003367",
+   "in_progress_first_seen": "2026-12-07T17:04:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-07T17:04:24Z",
+   "lat": 43.64580564,
+   "lon": -116.22941498,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 14,
+   "pending": false,
+   "places": [
+    "BOISE"
    ],
    "planned": false,
-   "start": "2026-12-07T14:43:04Z",
+   "start": "2026-12-07T16:42:42Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "Pending",
    "zips": [
-    "83325",
-    "83334",
-    "83341",
-    "83344"
+    "83703"
    ]
   }
  },
@@ -114,6 +136,7 @@
   "2600003343": "2026-12-07T08:04:25Z",
   "2600003344": "2026-12-07T06:49:23Z",
   "2600003352": "2026-12-07T12:49:24Z",
-  "2600003353": "2026-12-07T16:04:31Z"
+  "2600003353": "2026-12-07T16:04:31Z",
+  "2600003356": "2026-12-07T17:04:24Z"
  }
 }
