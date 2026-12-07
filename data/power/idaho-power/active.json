@@ -1,38 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003338": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 1081.8,
-   "customer_hours_observed": 17693.21722222222,
-   "customers": 1271,
-   "etr": "2026-12-08T08:30:00Z",
-   "first_seen": "2026-12-07T04:34:25Z",
-   "id": "2600003338",
-   "in_progress_first_seen": "2026-12-07T04:34:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T08:04:25Z",
-   "lat": 43.64450984,
-   "lon": -116.30001523,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 5313,
-   "pending": false,
-   "places": [
-    "BOISE",
-    "GARDEN CITY"
-   ],
-   "planned": false,
-   "start": "2026-12-07T04:22:12Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83704",
-    "83713",
-    "83714"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002333": "2026-11-30T22:04:23Z",
   "2600002337": "2026-12-01T19:34:26Z",
@@ -108,6 +76,7 @@
   "2600003318": "2026-12-07T02:34:24Z",
   "2600003319": "2026-12-06T20:04:23Z",
   "2600003337": "2026-12-07T05:34:24Z",
+  "2600003338": "2026-12-07T08:19:23Z",
   "2600003343": "2026-12-07T08:04:25Z",
   "2600003344": "2026-12-07T06:49:23Z"
  }
