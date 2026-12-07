@@ -4,19 +4,19 @@
   "2600002545": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 82.4,
-   "customer_hours_observed": 0.0,
-   "customers": 299,
+   "customer_hours_observed": 75.41444444444444,
+   "customers": 301,
    "etr": "2026-12-07T22:30:00Z",
    "first_seen": "2026-12-07T21:19:24Z",
    "id": "2600002545",
    "in_progress_first_seen": "2026-12-07T21:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-07T21:19:24Z",
+   "last_seen": "2026-12-07T21:34:32Z",
    "lat": 44.58385709,
    "lon": -116.13412276,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 299,
+   "peak_customers": 301,
    "pending": false,
    "places": [
     "CASCADE"
@@ -24,9 +24,37 @@
    "planned": true,
    "start": "2026-12-07T21:02:52Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "Assigned",
    "zips": [
     "83611"
+   ]
+  },
+  "2600003405": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 38.1,
+   "customer_hours_observed": 0.0,
+   "customers": 90,
+   "etr": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-07T21:34:32Z",
+   "id": "2600003405",
+   "in_progress_first_seen": "2026-12-07T21:34:32Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-07T21:34:32Z",
+   "lat": 42.75584591,
+   "lon": -113.04103112,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 90,
+   "pending": false,
+   "places": [
+    "AMERICAN FALLS"
+   ],
+   "planned": false,
+   "start": "2026-12-07T21:09:09Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83211"
    ]
   }
  },
