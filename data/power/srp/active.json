@@ -1,38 +1,10 @@
 {
  "empty_streak": 0,
- "events": {
-  "261225605": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 3.0083333333333337,
-   "customers": 2,
-   "etr": null,
-   "first_seen": "2026-12-07T18:04:24Z",
-   "id": "261225605",
-   "in_progress_first_seen": "2026-12-07T18:04:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-07T19:34:39Z",
-   "lat": 33.385383071896854,
-   "lon": -111.4366650854985,
-   "max_gap_minutes": 30,
-   "opened_pending": false,
-   "peak_customers": 2,
-   "pending": false,
-   "places": [
-    "S EDGEMORE  RD TO S WHITETAIL  RD AND NON-DEDICATED   TO E BASELINE  AVE"
-   ],
-   "planned": true,
-   "start": "2026-12-07T17:59:00Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261123988": "2026-11-30T20:19:24Z",
   "261123988#2": "2026-11-30T20:19:24Z",
   "261123996": "2026-11-30T20:32:01Z",
-  "261124041": "2026-11-30T19:49:24Z",
   "261124052": "2026-11-30T22:04:23Z",
   "261124066": "2026-11-30T22:34:24Z",
   "261124098": "2026-11-30T23:19:25Z",
@@ -199,6 +171,7 @@
   "261225573": "2026-12-07T17:19:24Z",
   "261225581": "2026-12-07T18:49:23Z",
   "261225584": "2026-12-07T18:04:24Z",
-  "261225593": "2026-12-07T18:04:24Z"
+  "261225593": "2026-12-07T18:04:24Z",
+  "261225605": "2026-12-07T19:49:25Z"
  }
 }
