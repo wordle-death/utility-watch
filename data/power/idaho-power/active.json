@@ -4,17 +4,17 @@
   "2600003352": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 4.0,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 3.5038888888888886,
    "customers": 14,
    "etr": "2026-12-07T13:00:00Z",
    "first_seen": "2026-12-07T11:49:23Z",
    "id": "2600003352",
    "in_progress_first_seen": "2026-12-07T11:49:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-07T11:49:23Z",
+   "last_seen": "2026-12-07T12:04:24Z",
    "lat": 43.58118139,
    "lon": -116.57316229,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 14,
    "pending": false,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-07T11:32:26Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83651"
    ]
