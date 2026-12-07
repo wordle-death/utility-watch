@@ -4,14 +4,14 @@
   "2600002903": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 6.7,
-   "customer_hours_observed": 20.25,
+   "customer_hours_observed": 27.0,
    "customers": 27,
    "etr": "2026-12-07T19:00:00Z",
    "first_seen": "2026-12-07T17:19:24Z",
    "id": "2600002903",
    "in_progress_first_seen": "2026-12-07T17:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-07T18:04:24Z",
+   "last_seen": "2026-12-07T18:19:24Z",
    "lat": 42.82557387,
    "lon": -113.01864419,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600002913": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 5.3,
-   "customer_hours_observed": 20.0,
+   "customer_hours_observed": 25.0,
    "customers": 20,
    "etr": "2026-12-07T20:00:00Z",
    "first_seen": "2026-12-07T17:04:24Z",
    "id": "2600002913",
    "in_progress_first_seen": "2026-12-07T17:04:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-07T18:04:24Z",
+   "last_seen": "2026-12-07T18:19:24Z",
    "lat": 42.73413026,
    "lon": -114.44349988,
    "max_gap_minutes": 15,
@@ -55,6 +55,36 @@
    "status": "Pending",
    "zips": [
     "83338"
+   ]
+  },
+  "2600003372": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 18.4,
+   "customer_hours_observed": 0.0,
+   "customers": 17,
+   "etr": "2026-12-07T20:30:00Z",
+   "first_seen": "2026-12-07T18:19:24Z",
+   "id": "2600003372",
+   "in_progress_first_seen": "2026-12-07T18:19:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-07T18:19:24Z",
+   "lat": 42.10690437,
+   "lon": -115.07451182,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 17,
+   "pending": false,
+   "places": [
+    "BRUNEAU",
+    "ROGERSON"
+   ],
+   "planned": false,
+   "start": "2026-12-07T17:14:36Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83302",
+    "83604"
    ]
   }
  },
