@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261225688": {
-   "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 3.228333333333333,
-   "customers": 13,
-   "etr": null,
-   "first_seen": "2026-12-08T01:04:29Z",
-   "id": "261225688",
-   "in_progress_first_seen": "2026-12-08T01:04:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T01:19:23Z",
-   "lat": 33.30523094227805,
-   "lon": -111.793199050829,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 13,
-   "pending": false,
-   "places": [
-    "N 132ND  ST TO S GILBERT  RD AND E GALVESTON  ST TO E FRYE  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-08T01:02:45Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261224151": "2026-12-01T14:19:24Z",
   "261224159": "2026-12-01T18:34:25Z",
@@ -195,6 +168,7 @@
   "261225593": "2026-12-07T18:04:24Z",
   "261225605": "2026-12-07T19:49:25Z",
   "261225642": "2026-12-07T20:49:23Z",
-  "261225661": "2026-12-08T00:49:22Z"
+  "261225661": "2026-12-08T00:49:22Z",
+  "261225688": "2026-12-08T01:34:23Z"
  }
 }
