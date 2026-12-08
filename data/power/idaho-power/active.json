@@ -4,14 +4,14 @@
   "2600002949": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 23.7,
-   "customer_hours_observed": 303.7725,
+   "customer_hours_observed": 324.09,
    "customers": 81,
    "etr": "2026-12-09T00:00:00Z",
    "first_seen": "2026-12-08T18:19:23Z",
    "id": "2600002949",
    "in_progress_first_seen": "2026-12-08T18:19:23Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-08T22:04:24Z",
+   "last_seen": "2026-12-08T22:19:27Z",
    "lat": 44.11283285,
    "lon": -115.95684336,
    "max_gap_minutes": 15,
@@ -32,17 +32,17 @@
   "2600003487": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 14.5,
-   "customer_hours_observed": 0.0,
-   "customers": 20,
+   "customer_hours_observed": 5.0166666666666675,
+   "customers": 11,
    "etr": "2026-12-08T23:30:00Z",
    "first_seen": "2026-12-08T22:04:24Z",
    "id": "2600003487",
    "in_progress_first_seen": "2026-12-08T22:04:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T22:04:24Z",
+   "last_seen": "2026-12-08T22:19:27Z",
    "lat": 43.4595142,
    "lon": -116.44989653,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 20,
    "pending": false,
@@ -56,6 +56,34 @@
    "zips": [
     "83634"
    ]
+  },
+  "2600003492": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 3.5,
+   "customer_hours_observed": 0.0,
+   "customers": 11,
+   "etr": "2026-12-09T01:00:00Z",
+   "first_seen": "2026-12-08T22:19:27Z",
+   "id": "2600003492",
+   "in_progress_first_seen": "2026-12-08T22:19:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-08T22:19:27Z",
+   "lat": 42.57482214,
+   "lon": -114.48627547,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 11,
+   "pending": false,
+   "places": [
+    "TWIN FALLS"
+   ],
+   "planned": false,
+   "start": "2026-12-08T22:00:10Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83301"
+   ]
   }
  },
  "logged_recent": {
@@ -66,7 +94,6 @@
   "2600002578": "2026-12-02T21:34:25Z",
   "2600002591": "2026-12-02T21:19:25Z",
   "2600002593": "2026-12-02T22:34:24Z",
-  "2600002659": "2026-12-01T22:04:25Z",
   "2600002664": "2026-12-02T17:04:24Z",
   "2600002667": "2026-12-02T18:49:33Z",
   "2600002698": "2026-12-02T23:19:24Z",
