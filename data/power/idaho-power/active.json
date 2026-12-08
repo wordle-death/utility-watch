@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003420": {
-   "cause": "Not Found",
-   "customer_hours_before_first_seen": 15.7,
-   "customer_hours_observed": 30.000000000000004,
-   "customers": 12,
-   "etr": "2026-12-08T02:30:00Z",
-   "first_seen": "2026-12-08T00:04:24Z",
-   "id": "2600003420",
-   "in_progress_first_seen": "2026-12-08T00:04:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T02:34:24Z",
-   "lat": 43.62357201,
-   "lon": -116.31217818,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 12,
-   "pending": false,
-   "places": [
-    "BOISE"
-   ],
-   "planned": false,
-   "start": "2026-12-07T22:46:07Z",
-   "start_basis": "reported",
-   "status": "Assigned",
-   "zips": [
-    "83704"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002337": "2026-12-01T19:34:26Z",
   "2600002498": "2026-12-01T21:49:24Z",
@@ -110,6 +81,7 @@
   "2600003372": "2026-12-07T20:49:23Z",
   "2600003385": "2026-12-07T21:04:26Z",
   "2600003405": "2026-12-07T22:04:25Z",
+  "2600003420": "2026-12-08T02:49:24Z",
   "2600003423": "2026-12-07T23:49:23Z",
   "2600003426": "2026-12-08T00:49:22Z"
  }
