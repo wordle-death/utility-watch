@@ -4,14 +4,14 @@
   "2600002949": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 23.7,
-   "customer_hours_observed": 121.54500000000002,
+   "customer_hours_observed": 141.7725,
    "customers": 81,
    "etr": "2026-12-09T00:00:00Z",
    "first_seen": "2026-12-08T18:19:23Z",
    "id": "2600002949",
    "in_progress_first_seen": "2026-12-08T18:19:23Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-08T19:49:25Z",
+   "last_seen": "2026-12-08T20:04:24Z",
    "lat": 44.11283285,
    "lon": -115.95684336,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600003050": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 68.9,
-   "customer_hours_observed": 620.1377777777778,
+   "customer_hours_observed": 682.068888888889,
    "customers": 248,
    "etr": "2026-12-08T21:00:00Z",
    "first_seen": "2026-12-08T17:19:23Z",
    "id": "2600003050",
    "in_progress_first_seen": "2026-12-08T17:19:23Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-08T19:49:25Z",
+   "last_seen": "2026-12-08T20:04:24Z",
    "lat": 43.64439474,
    "lon": -116.47878338,
    "max_gap_minutes": 15,
@@ -55,38 +55,6 @@
    "status": "On-site",
    "zips": [
     "83646"
-   ]
-  },
-  "2600003461": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 15.4,
-   "customer_hours_observed": 95.01055555555556,
-   "customers": 38,
-   "etr": "2026-12-08T19:30:00Z",
-   "first_seen": "2026-12-08T17:04:24Z",
-   "id": "2600003461",
-   "in_progress_first_seen": "2026-12-08T17:04:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T19:49:25Z",
-   "lat": 43.10343303,
-   "lon": -115.45275085,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 38,
-   "pending": false,
-   "places": [
-    "GLENNS FERRY",
-    "HAMMETT",
-    "MOUNTAIN HOME"
-   ],
-   "planned": false,
-   "start": "2026-12-08T16:15:48Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83623",
-    "83627",
-    "83647"
    ]
   }
  },
@@ -168,6 +136,7 @@
   "2600003448": "2026-12-08T16:04:24Z",
   "2600003456": "2026-12-08T17:19:23Z",
   "2600003460": "2026-12-08T17:19:23Z",
+  "2600003461": "2026-12-08T20:04:24Z",
   "2600003472": "2026-12-08T19:19:24Z"
  }
 }
