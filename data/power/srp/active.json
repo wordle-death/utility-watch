@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261225722": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 3.5,
-   "customer_hours_observed": 56.0,
-   "customers": 14,
+  "261225776": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 15.3,
+   "customer_hours_observed": 0.0,
+   "customers": 86,
    "etr": null,
-   "first_seen": "2026-12-08T15:19:24Z",
-   "id": "261225722",
-   "in_progress_first_seen": "2026-12-08T15:19:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-08T19:19:24Z",
-   "lat": 33.47555011533005,
-   "lon": -111.9925489834325,
-   "max_gap_minutes": 15,
+   "first_seen": "2026-12-08T19:34:26Z",
+   "id": "261225776",
+   "in_progress_first_seen": "2026-12-08T19:34:26Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-08T19:34:26Z",
+   "lat": 33.37232796398855,
+   "lon": -112.06876210774851,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 14,
+   "peak_customers": 86,
    "pending": false,
    "places": [
-    "N 36TH  ST TO N 44TH  ST AND E THOMAS  RD TO E OAK  ST"
+    "S CENTRAL  AVE TO S 12TH  ST AND E BASELINE  RD TO E DOBBINS  RD"
    ],
-   "planned": true,
-   "start": "2026-12-08T15:04:27Z",
+   "planned": false,
+   "start": "2026-12-08T19:23:47Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -192,6 +192,7 @@
   "261225719": "2026-12-08T18:34:25Z",
   "261225720": "2026-12-08T17:04:24Z",
   "261225721": "2026-12-08T15:34:24Z",
+  "261225722": "2026-12-08T19:34:26Z",
   "261225724": "2026-12-08T17:49:24Z",
   "261225728": "2026-12-08T18:19:23Z",
   "261225731": "2026-12-08T19:04:24Z",
