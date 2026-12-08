@@ -2,16 +2,16 @@
  "empty_streak": 0,
  "events": {
   "2600003448": {
-   "cause": "Under Investigation",
+   "cause": "Object In Line",
    "customer_hours_before_first_seen": 19.2,
-   "customer_hours_observed": 15.41388888888889,
+   "customer_hours_observed": 30.91388888888889,
    "customers": 62,
    "etr": "2026-12-08T16:30:00Z",
    "first_seen": "2026-12-08T15:04:29Z",
    "id": "2600003448",
    "in_progress_first_seen": "2026-12-08T15:04:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T15:19:24Z",
+   "last_seen": "2026-12-08T15:34:24Z",
    "lat": 43.68824098,
    "lon": -116.292902,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-08T14:45:57Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83714"
    ]
