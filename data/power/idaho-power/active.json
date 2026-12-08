@@ -4,14 +4,14 @@
   "2600003456": {
    "cause": "Not Found",
    "customer_hours_before_first_seen": 37.1,
-   "customer_hours_observed": 74.5,
+   "customer_hours_observed": 111.75,
    "customers": 149,
    "etr": "2026-12-08T19:30:00Z",
    "first_seen": "2026-12-08T16:19:24Z",
    "id": "2600003456",
    "in_progress_first_seen": "2026-12-08T16:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T16:49:24Z",
+   "last_seen": "2026-12-08T17:04:24Z",
    "lat": 42.57124466,
    "lon": -114.62916776,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600003460": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.4,
-   "customer_hours_observed": 3.253611111111111,
+   "customer_hours_observed": 6.503611111111111,
    "customers": 13,
    "etr": "2026-12-08T18:30:00Z",
    "first_seen": "2026-12-08T16:34:23Z",
    "id": "2600003460",
    "in_progress_first_seen": "2026-12-08T16:34:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T16:49:24Z",
+   "last_seen": "2026-12-08T17:04:24Z",
    "lat": 43.72739245,
    "lon": -116.6001296,
    "max_gap_minutes": 15,
@@ -55,6 +55,38 @@
    "status": "Pending",
    "zips": [
     "83644"
+   ]
+  },
+  "2600003461": {
+   "cause": "Equipment Issue",
+   "customer_hours_before_first_seen": 15.4,
+   "customer_hours_observed": 0.0,
+   "customers": 19,
+   "etr": "2026-12-08T18:00:00Z",
+   "first_seen": "2026-12-08T17:04:24Z",
+   "id": "2600003461",
+   "in_progress_first_seen": "2026-12-08T17:04:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-08T17:04:24Z",
+   "lat": 43.10343303,
+   "lon": -115.45275085,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 19,
+   "pending": false,
+   "places": [
+    "GLENNS FERRY",
+    "HAMMETT",
+    "MOUNTAIN HOME"
+   ],
+   "planned": false,
+   "start": "2026-12-08T16:15:48Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83623",
+    "83627",
+    "83647"
    ]
   }
  },
