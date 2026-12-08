@@ -4,14 +4,14 @@
   "261225695": {
    "cause": "A transformer has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 5.0,
+   "customer_hours_observed": 5.25,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-08T04:34:23Z",
    "id": "261225695",
    "in_progress_first_seen": "2026-12-08T04:34:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T09:34:23Z",
+   "last_seen": "2026-12-08T09:49:23Z",
    "lat": 33.409466960883,
    "lon": -111.529391367243,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": false,
    "start": "2026-12-08T04:30:02Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225696": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 3.5,
-   "customer_hours_observed": 162.00749999999996,
-   "customers": 27,
-   "etr": null,
-   "first_seen": "2026-12-08T03:34:22Z",
-   "id": "261225696",
-   "in_progress_first_seen": "2026-12-08T03:34:22Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-08T09:34:23Z",
-   "lat": 33.44128957627095,
-   "lon": -111.84619092162299,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 27,
-   "pending": false,
-   "places": [
-    "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND W MCKELLIPS  RD TO W BROWN  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-08T03:26:35Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -223,6 +197,7 @@
   "261225642": "2026-12-07T20:49:23Z",
   "261225661": "2026-12-08T00:49:22Z",
   "261225688": "2026-12-08T01:34:23Z",
+  "261225696": "2026-12-08T09:49:23Z",
   "261225700": "2026-12-08T05:19:23Z"
  }
 }
