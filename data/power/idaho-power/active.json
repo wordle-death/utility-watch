@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003448": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 19.2,
-   "customer_hours_observed": 46.44833333333334,
-   "customers": 62,
-   "etr": "2026-12-08T16:30:00Z",
-   "first_seen": "2026-12-08T15:04:29Z",
-   "id": "2600003448",
-   "in_progress_first_seen": "2026-12-08T15:04:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T15:49:26Z",
-   "lat": 43.68824098,
-   "lon": -116.292902,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 62,
-   "pending": false,
-   "places": [
-    "GARDEN CITY"
-   ],
-   "planned": false,
-   "start": "2026-12-08T14:45:57Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83714"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002337": "2026-12-01T19:34:26Z",
   "2600002498": "2026-12-01T21:49:24Z",
@@ -111,6 +82,7 @@
   "2600003405": "2026-12-07T22:04:25Z",
   "2600003420": "2026-12-08T02:49:24Z",
   "2600003423": "2026-12-07T23:49:23Z",
-  "2600003426": "2026-12-08T00:49:22Z"
+  "2600003426": "2026-12-08T00:49:22Z",
+  "2600003448": "2026-12-08T16:04:24Z"
  }
 }
