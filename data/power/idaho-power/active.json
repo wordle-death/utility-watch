@@ -4,17 +4,17 @@
   "2600003456": {
    "cause": "Not Found",
    "customer_hours_before_first_seen": 37.1,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 37.20861111111111,
    "customers": 149,
    "etr": "2026-12-08T19:30:00Z",
    "first_seen": "2026-12-08T16:19:24Z",
    "id": "2600003456",
    "in_progress_first_seen": "2026-12-08T16:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T16:19:24Z",
+   "last_seen": "2026-12-08T16:34:23Z",
    "lat": 42.57124466,
    "lon": -114.62916776,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 149,
    "pending": false,
@@ -27,6 +27,34 @@
    "status": "On the Way",
    "zips": [
     "83328"
+   ]
+  },
+  "2600003460": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 4.4,
+   "customer_hours_observed": 0.0,
+   "customers": 13,
+   "etr": "2026-12-08T18:30:00Z",
+   "first_seen": "2026-12-08T16:34:23Z",
+   "id": "2600003460",
+   "in_progress_first_seen": "2026-12-08T16:34:23Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-08T16:34:23Z",
+   "lat": 43.72739245,
+   "lon": -116.6001296,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 13,
+   "pending": false,
+   "places": [
+    "MIDDLETON"
+   ],
+   "planned": false,
+   "start": "2026-12-08T16:13:59Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83644"
    ]
   }
  },
