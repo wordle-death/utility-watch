@@ -4,14 +4,14 @@
   "261225722": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 3.5,
-   "customer_hours_observed": 52.5,
+   "customer_hours_observed": 56.0,
    "customers": 14,
    "etr": null,
    "first_seen": "2026-12-08T15:19:24Z",
    "id": "261225722",
    "in_progress_first_seen": "2026-12-08T15:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-08T19:04:24Z",
+   "last_seen": "2026-12-08T19:19:24Z",
    "lat": 33.47555011533005,
    "lon": -111.9925489834325,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": true,
    "start": "2026-12-08T15:04:27Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261225746": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 2.2,
-   "customer_hours_observed": 24.75,
-   "customers": 11,
-   "etr": null,
-   "first_seen": "2026-12-08T16:49:24Z",
-   "id": "261225746",
-   "in_progress_first_seen": "2026-12-08T16:49:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-08T19:04:24Z",
-   "lat": 33.5149002282315,
-   "lon": -112.03349111539299,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 11,
-   "pending": false,
-   "places": [
-    "N 20TH  ST TO N 24TH  ST AND E BETHANY HOME  RD TO E CAMELBACK  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-08T16:37:16Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -221,6 +195,7 @@
   "261225724": "2026-12-08T17:49:24Z",
   "261225728": "2026-12-08T18:19:23Z",
   "261225731": "2026-12-08T19:04:24Z",
-  "261225740": "2026-12-08T16:49:24Z"
+  "261225740": "2026-12-08T16:49:24Z",
+  "261225746": "2026-12-08T19:19:24Z"
  }
 }
