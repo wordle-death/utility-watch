@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261225661": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 2.1,
-   "customer_hours_observed": 27.494444444444447,
-   "customers": 10,
-   "etr": null,
-   "first_seen": "2026-12-07T21:49:25Z",
-   "id": "261225661",
-   "in_progress_first_seen": "2026-12-07T21:49:25Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-08T00:34:23Z",
-   "lat": 33.40222768004055,
-   "lon": -111.8809839942925,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 10,
-   "pending": false,
-   "places": [
-    "S EVERGREEN  RD TO S DOBSON  RD AND W BROADWAY  RD TO W 8TH  AVE"
-   ],
-   "planned": true,
-   "start": "2026-12-07T21:36:59Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261224151": "2026-12-01T14:19:24Z",
   "261224159": "2026-12-01T18:34:25Z",
@@ -194,6 +167,7 @@
   "261225584": "2026-12-07T18:04:24Z",
   "261225593": "2026-12-07T18:04:24Z",
   "261225605": "2026-12-07T19:49:25Z",
-  "261225642": "2026-12-07T20:49:23Z"
+  "261225642": "2026-12-07T20:49:23Z",
+  "261225661": "2026-12-08T00:49:22Z"
  }
 }
