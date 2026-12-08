@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261225776": {
-   "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 15.3,
-   "customer_hours_observed": 322.6194444444444,
-   "customers": 86,
-   "etr": null,
-   "first_seen": "2026-12-08T19:34:26Z",
-   "id": "261225776",
-   "in_progress_first_seen": "2026-12-08T19:34:26Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T23:19:31Z",
-   "lat": 33.37232796398855,
-   "lon": -112.06876210774851,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 86,
-   "pending": false,
-   "places": [
-    "S CENTRAL  AVE TO S 12TH  ST AND E BASELINE  RD TO E DOBBINS  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-08T19:23:47Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261225809": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 1.0,
-   "customer_hours_observed": 1.261111111111111,
+   "customer_hours_observed": 2.5125,
    "customers": 5,
    "etr": null,
    "first_seen": "2026-12-08T23:04:23Z",
    "id": "261225809",
    "in_progress_first_seen": "2026-12-08T23:04:23Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-08T23:19:31Z",
+   "last_seen": "2026-12-08T23:34:32Z",
    "lat": 33.40250461007485,
    "lon": -111.550890754029,
    "max_gap_minutes": 15,
@@ -220,6 +194,7 @@
   "261225728": "2026-12-08T18:19:23Z",
   "261225731": "2026-12-08T19:04:24Z",
   "261225740": "2026-12-08T16:49:24Z",
-  "261225746": "2026-12-08T19:19:24Z"
+  "261225746": "2026-12-08T19:19:24Z",
+  "261225776": "2026-12-08T23:34:32Z"
  }
 }
