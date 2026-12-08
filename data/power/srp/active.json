@@ -2,16 +2,16 @@
  "empty_streak": 0,
  "events": {
   "261225776": {
-   "cause": "We are investigating the cause of the outage.",
+   "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 15.3,
-   "customer_hours_observed": 64.42833333333334,
+   "customer_hours_observed": 85.95222222222223,
    "customers": 86,
    "etr": null,
    "first_seen": "2026-12-08T19:34:26Z",
    "id": "261225776",
    "in_progress_first_seen": "2026-12-08T19:34:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-08T20:19:23Z",
+   "last_seen": "2026-12-08T20:34:24Z",
    "lat": 33.37232796398855,
    "lon": -112.06876210774851,
    "max_gap_minutes": 15,
@@ -29,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261224171": "2026-12-01T20:19:26Z",
   "261224179": "2026-12-01T23:19:24Z",
   "261224236": "2026-12-01T20:34:25Z",
   "261224252": "2026-12-01T23:49:24Z",
