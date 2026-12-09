@@ -1,32 +1,32 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003540": {
+  "2600003070": {
    "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 17.4,
+   "customer_hours_before_first_seen": 3.4,
    "customer_hours_observed": 0.0,
-   "customers": 43,
-   "etr": "2026-12-09T18:30:00Z",
-   "first_seen": "2026-12-09T16:49:25Z",
-   "id": "2600003540",
-   "in_progress_first_seen": "2026-12-09T16:49:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-09T16:49:25Z",
-   "lat": 43.63689791,
-   "lon": -116.31661715,
+   "customers": 15,
+   "etr": "2026-12-09T21:00:00Z",
+   "first_seen": "2026-12-09T17:19:25Z",
+   "id": "2600003070",
+   "in_progress_first_seen": "2026-12-09T17:19:25Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-09T17:19:25Z",
+   "lat": 44.09303999,
+   "lon": -116.92669944,
    "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 43,
+   "peak_customers": 15,
    "pending": false,
    "places": [
-    "BOISE"
+    "PAYETTE"
    ],
-   "planned": false,
-   "start": "2026-12-09T16:25:10Z",
+   "planned": true,
+   "start": "2026-12-09T17:05:40Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "Pending",
    "zips": [
-    "83713"
+    "83661"
    ]
   }
  },
@@ -37,7 +37,6 @@
   "2600002578": "2026-12-02T21:34:25Z",
   "2600002591": "2026-12-02T21:19:25Z",
   "2600002593": "2026-12-02T22:34:24Z",
-  "2600002664": "2026-12-02T17:04:24Z",
   "2600002667": "2026-12-02T18:49:33Z",
   "2600002698": "2026-12-02T23:19:24Z",
   "2600002705": "2026-12-03T18:34:25Z",
@@ -102,6 +101,7 @@
   "2600003489": "2026-12-09T03:49:23Z",
   "2600003492": "2026-12-08T23:04:23Z",
   "2600003520": "2026-12-09T08:19:25Z",
-  "2600003523": "2026-12-09T09:04:23Z"
+  "2600003523": "2026-12-09T09:04:23Z",
+  "2600003540": "2026-12-09T17:19:25Z"
  }
 }
