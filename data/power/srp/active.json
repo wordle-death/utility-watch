@@ -1,6 +1,59 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261225848": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.4,
+   "customer_hours_observed": 0.0,
+   "customers": 4,
+   "etr": null,
+   "first_seen": "2026-12-09T14:34:25Z",
+   "id": "261225848",
+   "in_progress_first_seen": "2026-12-09T14:34:25Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-09T14:34:25Z",
+   "lat": 33.499007232887,
+   "lon": -112.02914900095351,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 4,
+   "pending": false,
+   "places": [
+    "N 20TH  ST TO N 28TH  ST AND E CAMPBELL  AVE TO E INDIAN SCHOOL  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-09T14:28:02Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
+  "261225850": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-09T14:34:25Z",
+   "id": "261225850",
+   "in_progress_first_seen": "2026-12-09T14:34:25Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-09T14:34:25Z",
+   "lat": 33.2917782076099,
+   "lon": -111.600143634806,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [
+    "S MERRILL  RD TO S MOUNTAIN  RD AND E GATEWAY  FWY TO E GERMANN  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-09T14:28:29Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261224374": "2026-12-02T15:34:34Z",
   "261224499": "2026-12-02T18:49:33Z",
