@@ -4,14 +4,14 @@
   "261225852": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 2.5,
-   "customer_hours_observed": 89.99333333333331,
+   "customer_hours_observed": 92.99666666666664,
    "customers": 12,
    "etr": null,
    "first_seen": "2026-12-09T14:49:25Z",
    "id": "261225852",
    "in_progress_first_seen": "2026-12-09T14:49:25Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-09T22:19:23Z",
+   "last_seen": "2026-12-09T22:34:24Z",
    "lat": 33.4263772799547,
    "lon": -111.5753466104285,
    "max_gap_minutes": 30,
@@ -30,14 +30,14 @@
   "261225896": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 3.2472222222222222,
+   "customer_hours_observed": 3.4975,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-09T19:04:33Z",
    "id": "261225896",
    "in_progress_first_seen": "2026-12-09T19:04:33Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-09T22:19:23Z",
+   "last_seen": "2026-12-09T22:34:24Z",
    "lat": 33.5672713969088,
    "lon": -112.131538124057,
    "max_gap_minutes": 15,
@@ -49,32 +49,6 @@
    ],
    "planned": false,
    "start": "2026-12-09T18:49:35Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261226048": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.0,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-09T22:19:23Z",
-   "id": "261226048",
-   "in_progress_first_seen": "2026-12-09T22:19:23Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-09T22:19:23Z",
-   "lat": 33.268237753426604,
-   "lon": -111.560957609868,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N IRONWOOD  DR TO N SUBURBAN  AVE AND E RANCH  RD TO E PIMA  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-09T22:06:13Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -213,6 +187,7 @@
   "261225926": "2026-12-09T19:34:24Z",
   "261225928": "2026-12-09T21:34:24Z",
   "261225931": "2026-12-09T20:34:24Z",
-  "261225946": "2026-12-09T21:49:32Z"
+  "261225946": "2026-12-09T21:49:32Z",
+  "261226048": "2026-12-09T22:34:24Z"
  }
 }
