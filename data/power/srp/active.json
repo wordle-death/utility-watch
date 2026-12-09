@@ -4,17 +4,17 @@
   "261225848": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 1.0,
    "customers": 4,
    "etr": null,
    "first_seen": "2026-12-09T14:34:25Z",
    "id": "261225848",
    "in_progress_first_seen": "2026-12-09T14:34:25Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-09T14:34:25Z",
+   "last_seen": "2026-12-09T14:49:25Z",
    "lat": 33.499007232887,
    "lon": -112.02914900095351,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 4,
    "pending": false,
@@ -27,28 +27,28 @@
    "status": null,
    "zips": []
   },
-  "261225850": {
+  "261225852": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_before_first_seen": 2.5,
    "customer_hours_observed": 0.0,
-   "customers": 1,
+   "customers": 12,
    "etr": null,
-   "first_seen": "2026-12-09T14:34:25Z",
-   "id": "261225850",
-   "in_progress_first_seen": "2026-12-09T14:34:25Z",
+   "first_seen": "2026-12-09T14:49:25Z",
+   "id": "261225852",
+   "in_progress_first_seen": "2026-12-09T14:49:25Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-09T14:34:25Z",
-   "lat": 33.2917782076099,
-   "lon": -111.600143634806,
+   "last_seen": "2026-12-09T14:49:25Z",
+   "lat": 33.4263772799547,
+   "lon": -111.5753466104285,
    "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 1,
+   "peak_customers": 12,
    "pending": false,
    "places": [
-    "S MERRILL  RD TO S MOUNTAIN  RD AND E GATEWAY  FWY TO E GERMANN  RD"
+    "N MERIDIAN  RD TO N DELAWARE  DR AND W TEPEE  ST TO W SUPERSTITION  BLVD"
    ],
    "planned": true,
-   "start": "2026-12-09T14:28:29Z",
+   "start": "2026-12-09T14:37:05Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -183,6 +183,7 @@
   "261225776": "2026-12-08T23:34:32Z",
   "261225809": "2026-12-09T00:19:24Z",
   "261225817": "2026-12-09T02:49:25Z",
-  "261225832": "2026-12-09T11:04:24Z"
+  "261225832": "2026-12-09T11:04:24Z",
+  "261225850": "2026-12-09T14:49:25Z"
  }
 }
