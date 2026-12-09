@@ -4,17 +4,17 @@
   "2600003041": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.3,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 3.253611111111111,
    "customers": 13,
    "etr": "2026-12-09T23:00:00Z",
    "first_seen": "2026-12-09T18:19:25Z",
    "id": "2600003041",
    "in_progress_first_seen": "2026-12-09T18:19:25Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-09T18:19:25Z",
+   "last_seen": "2026-12-09T18:34:26Z",
    "lat": 44.02942834,
    "lon": -117.4671536,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 13,
    "pending": false,
@@ -32,14 +32,14 @@
   "2600003070": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 3.4,
-   "customer_hours_observed": 15.0,
+   "customer_hours_observed": 18.754166666666666,
    "customers": 15,
    "etr": "2026-12-09T21:00:00Z",
    "first_seen": "2026-12-09T17:19:25Z",
    "id": "2600003070",
    "in_progress_first_seen": "2026-12-09T17:19:25Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-09T18:19:25Z",
+   "last_seen": "2026-12-09T18:34:26Z",
    "lat": 44.09303999,
    "lon": -116.92669944,
    "max_gap_minutes": 30,
@@ -55,6 +55,34 @@
    "status": "Pending",
    "zips": [
     "83661"
+   ]
+  },
+  "2600003532": {
+   "cause": "Equipment Issue",
+   "customer_hours_before_first_seen": 75.9,
+   "customer_hours_observed": 0.0,
+   "customers": 28,
+   "etr": "2026-12-09T18:30:00Z",
+   "first_seen": "2026-12-09T18:34:26Z",
+   "id": "2600003532",
+   "in_progress_first_seen": "2026-12-09T18:34:26Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-09T18:34:26Z",
+   "lat": 43.67602768,
+   "lon": -114.36443163,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 28,
+   "pending": false,
+   "places": [
+    "KETCHUM"
+   ],
+   "planned": false,
+   "start": "2026-12-09T15:51:49Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83340"
    ]
   }
  },
