@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003487": {
-   "cause": "Third-Party Damage",
-   "customer_hours_before_first_seen": 14.5,
-   "customer_hours_observed": 150.76666666666662,
-   "customers": 11,
-   "etr": "2026-12-09T12:00:00Z",
-   "first_seen": "2026-12-08T22:04:24Z",
-   "id": "2600003487",
-   "in_progress_first_seen": "2026-12-08T22:04:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-09T11:34:27Z",
-   "lat": 43.4595142,
-   "lon": -116.44989653,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 20,
-   "pending": false,
-   "places": [
-    "KUNA"
-   ],
-   "planned": false,
-   "start": "2026-12-08T21:20:57Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83634"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002528": "2026-12-02T12:49:26Z",
   "2600002530": "2026-12-02T20:19:25Z",
@@ -105,6 +76,7 @@
   "2600003460": "2026-12-08T17:19:23Z",
   "2600003461": "2026-12-08T20:04:24Z",
   "2600003472": "2026-12-08T19:19:24Z",
+  "2600003487": "2026-12-09T11:49:24Z",
   "2600003489": "2026-12-09T03:49:23Z",
   "2600003492": "2026-12-08T23:04:23Z",
   "2600003520": "2026-12-09T08:19:25Z",
