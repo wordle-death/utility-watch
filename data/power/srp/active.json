@@ -1,46 +1,20 @@
 {
  "empty_streak": 0,
  "events": {
-  "261225809": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 1.0,
-   "customer_hours_observed": 5.001388888888889,
-   "customers": 5,
-   "etr": null,
-   "first_seen": "2026-12-08T23:04:23Z",
-   "id": "261225809",
-   "in_progress_first_seen": "2026-12-08T23:04:23Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-09T00:04:24Z",
-   "lat": 33.40250461007485,
-   "lon": -111.550890754029,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 5,
-   "pending": false,
-   "places": [
-    "S SAN MARCOS  DR TO S IDAHO  RD AND W BROADWAY  AVE TO W SOUTHERN  AVE"
-   ],
-   "planned": true,
-   "start": "2026-12-08T22:52:24Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261225817": {
    "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 0.25,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-09T00:04:24Z",
    "id": "261225817",
    "in_progress_first_seen": "2026-12-09T00:04:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-09T00:04:24Z",
+   "last_seen": "2026-12-09T00:19:24Z",
    "lat": 33.4938429172133,
    "lon": -111.69387593990899,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 1,
    "pending": false,
@@ -56,7 +30,6 @@
  },
  "logged_recent": {
   "261224291": "2026-12-02T00:19:25Z",
-  "261224294": "2026-12-02T00:04:24Z",
   "261224297": "2026-12-02T03:49:24Z",
   "261224312": "2026-12-02T05:34:25Z",
   "261224327": "2026-12-02T02:34:25Z",
@@ -219,6 +192,7 @@
   "261225731": "2026-12-08T19:04:24Z",
   "261225740": "2026-12-08T16:49:24Z",
   "261225746": "2026-12-08T19:19:24Z",
-  "261225776": "2026-12-08T23:34:32Z"
+  "261225776": "2026-12-08T23:34:32Z",
+  "261225809": "2026-12-09T00:19:24Z"
  }
 }
