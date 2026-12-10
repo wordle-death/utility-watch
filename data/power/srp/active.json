@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261226080": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 8.500555555555556,
-   "customers": 2,
-   "etr": null,
-   "first_seen": "2026-12-10T05:19:23Z",
-   "id": "261226080",
-   "in_progress_first_seen": "2026-12-10T05:19:23Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-10T09:34:24Z",
-   "lat": 33.56421159270675,
-   "lon": -112.115532105369,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 2,
-   "pending": false,
-   "places": [
-    "N 31ST  AVE TO N 23RD  AVE AND W DUNLAP  AVE TO W BUTLER  DR"
-   ],
-   "planned": true,
-   "start": "2026-12-10T05:06:58Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261226084": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 4.988888888888889,
+   "customer_hours_observed": 6.238888888888889,
    "customers": 5,
    "etr": null,
    "first_seen": "2026-12-10T08:34:32Z",
    "id": "261226084",
    "in_progress_first_seen": "2026-12-10T08:34:32Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-10T09:34:24Z",
+   "last_seen": "2026-12-10T09:49:24Z",
    "lat": 33.394230278914,
    "lon": -111.769187609856,
    "max_gap_minutes": 15,
@@ -187,6 +161,7 @@
   "261225931": "2026-12-09T20:34:24Z",
   "261225946": "2026-12-09T21:49:32Z",
   "261226048": "2026-12-09T22:34:24Z",
-  "261226077": "2026-12-10T05:49:24Z"
+  "261226077": "2026-12-10T05:49:24Z",
+  "261226080": "2026-12-10T09:49:24Z"
  }
 }
