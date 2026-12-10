@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003599": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 7.3,
+   "customer_hours_observed": 0.0,
+   "customers": 27,
+   "etr": "2026-12-10T20:00:00Z",
+   "first_seen": "2026-12-10T16:34:26Z",
+   "id": "2600003599",
+   "in_progress_first_seen": "2026-12-10T16:34:26Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-10T16:34:26Z",
+   "lat": 43.88618666,
+   "lon": -117.00498727,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 27,
+   "pending": false,
+   "places": [
+    "NYSSA"
+   ],
+   "planned": false,
+   "start": "2026-12-10T16:18:11Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "97913"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002545": "2026-12-07T22:49:23Z",
   "2600002705": "2026-12-03T18:34:25Z",
