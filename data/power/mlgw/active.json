@@ -1,31 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "1548052": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.0,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-10T11:34:31Z",
-   "id": "1548052",
-   "in_progress_first_seen": "2026-12-10T11:34:31Z",
-   "kind": null,
-   "last_seen": "2026-12-10T11:34:31Z",
-   "lat": 35.1452,
-   "lon": -90.04214,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-10T11:24:21Z",
-   "start_basis": "reported",
-   "status": "The extent of the outage has been determined",
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "1547108": "2026-12-03T19:04:25Z",
   "1547112": "2026-12-03T12:34:27Z",
@@ -722,6 +697,7 @@
   "1548048": "2026-12-10T02:49:24Z",
   "1548049": "2026-12-10T02:49:24Z",
   "1548050": "2026-12-10T10:34:24Z",
-  "1548051": "2026-12-10T09:34:24Z"
+  "1548051": "2026-12-10T09:34:24Z",
+  "1548052": "2026-12-10T11:49:26Z"
  }
 }
