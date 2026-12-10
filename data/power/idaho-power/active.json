@@ -4,14 +4,14 @@
   "2600003058": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 12.8,
-   "customer_hours_observed": 68.03777777777778,
+   "customer_hours_observed": 85.1511111111111,
    "customers": 68,
    "etr": "2026-12-10T23:00:00Z",
    "first_seen": "2026-12-10T19:19:24Z",
    "id": "2600003058",
    "in_progress_first_seen": "2026-12-10T19:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-10T20:19:26Z",
+   "last_seen": "2026-12-10T20:34:32Z",
    "lat": 43.57622847,
    "lon": -116.20990193,
    "max_gap_minutes": 15,
@@ -32,17 +32,17 @@
   "2600003126": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 6.5,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 7.046666666666666,
    "customers": 28,
    "etr": "2026-12-10T23:00:00Z",
    "first_seen": "2026-12-10T20:19:26Z",
    "id": "2600003126",
    "in_progress_first_seen": "2026-12-10T20:19:26Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-10T20:19:26Z",
+   "last_seen": "2026-12-10T20:34:32Z",
    "lat": 43.91569733,
    "lon": -118.1635381,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 28,
    "pending": false,
@@ -57,6 +57,34 @@
    "zips": [
     "97904",
     "97911"
+   ]
+  },
+  "2600003626": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 4.7,
+   "customer_hours_observed": 0.0,
+   "customers": 14,
+   "etr": "2026-12-10T23:00:00Z",
+   "first_seen": "2026-12-10T20:34:32Z",
+   "id": "2600003626",
+   "in_progress_first_seen": "2026-12-10T20:34:32Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-10T20:34:32Z",
+   "lat": 42.82374782,
+   "lon": -112.41709972,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 14,
+   "pending": false,
+   "places": [
+    "POCATELLO"
+   ],
+   "planned": false,
+   "start": "2026-12-10T20:14:11Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83204"
    ]
   }
  },
