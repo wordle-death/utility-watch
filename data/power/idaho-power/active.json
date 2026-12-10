@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003599": {
-   "cause": "Not Found",
-   "customer_hours_before_first_seen": 7.3,
-   "customer_hours_observed": 45.00333333333333,
-   "customers": 15,
-   "etr": "2026-12-10T20:00:00Z",
-   "first_seen": "2026-12-10T16:34:26Z",
-   "id": "2600003599",
-   "in_progress_first_seen": "2026-12-10T16:34:26Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-10T18:34:26Z",
-   "lat": 43.88618666,
-   "lon": -117.00498727,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 27,
-   "pending": false,
-   "places": [
-    "NYSSA"
-   ],
-   "planned": false,
-   "start": "2026-12-10T16:18:11Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "97913"
-   ]
-  },
   "2600003608": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 4.2,
-   "customer_hours_observed": 8.996666666666666,
+   "customer_hours_observed": 11.993333333333332,
    "customers": 12,
    "etr": "2026-12-10T19:30:00Z",
    "first_seen": "2026-12-10T17:49:27Z",
    "id": "2600003608",
    "in_progress_first_seen": "2026-12-10T17:49:27Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-10T18:34:26Z",
+   "last_seen": "2026-12-10T18:49:25Z",
    "lat": 42.53093573,
    "lon": -114.35559565,
    "max_gap_minutes": 15,
@@ -122,6 +94,7 @@
   "2600003540": "2026-12-09T17:19:25Z",
   "2600003560": "2026-12-09T19:34:24Z",
   "2600003562": "2026-12-09T21:19:23Z",
-  "2600003572": "2026-12-09T21:19:23Z"
+  "2600003572": "2026-12-09T21:19:23Z",
+  "2600003599": "2026-12-10T18:49:25Z"
  }
 }
