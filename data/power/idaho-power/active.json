@@ -4,17 +4,17 @@
   "2600003058": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 12.8,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 17.113333333333333,
    "customers": 68,
    "etr": "2026-12-10T23:00:00Z",
    "first_seen": "2026-12-10T19:19:24Z",
    "id": "2600003058",
    "in_progress_first_seen": "2026-12-10T19:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-10T19:19:24Z",
+   "last_seen": "2026-12-10T19:34:30Z",
    "lat": 43.57622847,
    "lon": -116.20990193,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 68,
    "pending": false,
@@ -27,6 +27,34 @@
    "status": "Pending",
    "zips": [
     "83705"
+   ]
+  },
+  "2600003619": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 5.8,
+   "customer_hours_observed": 0.0,
+   "customers": 16,
+   "etr": "2026-12-10T21:00:00Z",
+   "first_seen": "2026-12-10T19:34:30Z",
+   "id": "2600003619",
+   "in_progress_first_seen": "2026-12-10T19:34:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-10T19:34:30Z",
+   "lat": 43.63515467,
+   "lon": -116.61138052,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 16,
+   "pending": false,
+   "places": [
+    "NAMPA"
+   ],
+   "planned": false,
+   "start": "2026-12-10T19:12:50Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83687"
    ]
   }
  },
