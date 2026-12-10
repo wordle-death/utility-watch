@@ -4,14 +4,14 @@
   "2600003058": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 12.8,
-   "customer_hours_observed": 51.151111111111106,
+   "customer_hours_observed": 68.03777777777778,
    "customers": 68,
    "etr": "2026-12-10T23:00:00Z",
    "first_seen": "2026-12-10T19:19:24Z",
    "id": "2600003058",
    "in_progress_first_seen": "2026-12-10T19:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-10T20:04:32Z",
+   "last_seen": "2026-12-10T20:19:26Z",
    "lat": 43.57622847,
    "lon": -116.20990193,
    "max_gap_minutes": 15,
@@ -27,6 +27,36 @@
    "status": "On-site",
    "zips": [
     "83705"
+   ]
+  },
+  "2600003126": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 6.5,
+   "customer_hours_observed": 0.0,
+   "customers": 28,
+   "etr": "2026-12-10T23:00:00Z",
+   "first_seen": "2026-12-10T20:19:26Z",
+   "id": "2600003126",
+   "in_progress_first_seen": "2026-12-10T20:19:26Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-10T20:19:26Z",
+   "lat": 43.91569733,
+   "lon": -118.1635381,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 28,
+   "pending": false,
+   "places": [
+    "DREWSEY",
+    "JUNTURA"
+   ],
+   "planned": true,
+   "start": "2026-12-10T20:05:32Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "97904",
+    "97911"
    ]
   }
  },
