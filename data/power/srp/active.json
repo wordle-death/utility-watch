@@ -1,36 +1,7 @@
 {
  "empty_streak": 0,
- "events": {
-  "261225896": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 7.248055555555555,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-09T19:04:33Z",
-   "id": "261225896",
-   "in_progress_first_seen": "2026-12-09T19:04:33Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-10T02:19:26Z",
-   "lat": 33.5672713969088,
-   "lon": -112.131538124057,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N 35TH  AVE TO N 31ST  AVE AND W PEORIA  AVE TO W BUTLER  DR"
-   ],
-   "planned": false,
-   "start": "2026-12-09T18:49:35Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
-  "261224715": "2026-12-03T03:04:24Z",
-  "261224757": "2026-12-03T04:04:25Z",
   "261224804": "2026-12-03T10:19:30Z",
   "261224821": "2026-12-03T04:34:24Z",
   "261224837": "2026-12-03T18:49:24Z",
@@ -157,6 +128,7 @@
   "261225885": "2026-12-09T17:19:25Z",
   "261225890": "2026-12-09T21:34:24Z",
   "261225891": "2026-12-09T22:19:23Z",
+  "261225896": "2026-12-10T04:19:24Z",
   "261225898": "2026-12-09T19:04:33Z",
   "261225926": "2026-12-09T19:34:24Z",
   "261225928": "2026-12-09T21:34:24Z",
