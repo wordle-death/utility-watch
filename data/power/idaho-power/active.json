@@ -1,63 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003058": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 12.8,
-   "customer_hours_observed": 170.0,
-   "customers": 68,
-   "etr": "2026-12-10T23:00:00Z",
-   "first_seen": "2026-12-10T19:19:24Z",
-   "id": "2600003058",
-   "in_progress_first_seen": "2026-12-10T19:19:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-10T21:49:24Z",
-   "lat": 43.57622847,
-   "lon": -116.20990193,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 68,
-   "pending": false,
-   "places": [
-    "BOISE"
-   ],
-   "planned": true,
-   "start": "2026-12-10T19:08:05Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83705"
-   ]
-  },
-  "2600003626": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 4.7,
-   "customer_hours_observed": 17.46888888888889,
-   "customers": 14,
-   "etr": "2026-12-10T23:00:00Z",
-   "first_seen": "2026-12-10T20:34:32Z",
-   "id": "2600003626",
-   "in_progress_first_seen": "2026-12-10T20:34:32Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-10T21:49:24Z",
-   "lat": 42.82374782,
-   "lon": -112.41709972,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 14,
-   "pending": false,
-   "places": [
-    "POCATELLO"
-   ],
-   "planned": false,
-   "start": "2026-12-10T20:14:11Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83204"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002545": "2026-12-07T22:49:23Z",
   "2600002801": "2026-12-04T13:34:25Z",
@@ -69,6 +12,7 @@
   "2600002949": "2026-12-09T01:19:23Z",
   "2600003041": "2026-12-09T23:19:33Z",
   "2600003050": "2026-12-08T20:19:23Z",
+  "2600003058": "2026-12-10T22:04:24Z",
   "2600003070": "2026-12-09T20:49:26Z",
   "2600003126": "2026-12-10T20:49:25Z",
   "2600003150": "2026-12-04T12:49:23Z",
@@ -123,6 +67,7 @@
   "2600003572": "2026-12-09T21:19:23Z",
   "2600003599": "2026-12-10T18:49:25Z",
   "2600003608": "2026-12-10T19:04:26Z",
-  "2600003619": "2026-12-10T20:04:32Z"
+  "2600003619": "2026-12-10T20:04:32Z",
+  "2600003626": "2026-12-10T22:04:24Z"
  }
 }
