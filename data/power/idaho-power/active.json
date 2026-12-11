@@ -4,14 +4,14 @@
   "2600003694": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 2.4,
-   "customer_hours_observed": 34.99722222222221,
+   "customer_hours_observed": 37.49722222222221,
    "customers": 10,
-   "etr": "2026-12-11T23:00:00Z",
+   "etr": "2026-12-12T01:30:00Z",
    "first_seen": "2026-12-11T20:04:25Z",
    "id": "2600003694",
    "in_progress_first_seen": "2026-12-11T20:04:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-11T23:34:24Z",
+   "last_seen": "2026-12-11T23:49:24Z",
    "lat": 43.6249267,
    "lon": -116.30487532,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-11T19:49:59Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83704"
    ]
