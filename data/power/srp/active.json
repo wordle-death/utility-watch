@@ -4,14 +4,14 @@
   "261226275": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 8.999444444444443,
+   "customer_hours_observed": 9.504999999999999,
    "customers": 2,
    "etr": null,
    "first_seen": "2026-12-11T14:19:25Z",
    "id": "261226275",
    "in_progress_first_seen": "2026-12-11T14:19:25Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-11T18:49:24Z",
+   "last_seen": "2026-12-11T19:04:34Z",
    "lat": 33.454707488256346,
    "lon": -112.16989591703151,
    "max_gap_minutes": 15,
@@ -30,14 +30,14 @@
   "261226311": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 1.9997222222222222,
+   "customer_hours_observed": 2.2525,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-11T16:49:25Z",
    "id": "261226311",
    "in_progress_first_seen": "2026-12-11T16:49:25Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-11T18:49:24Z",
+   "last_seen": "2026-12-11T19:04:34Z",
    "lat": 33.291988079837,
    "lon": -111.737961936975,
    "max_gap_minutes": 15,
@@ -52,37 +52,10 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
-  },
-  "261226323": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 1.0,
-   "customers": 2,
-   "etr": null,
-   "first_seen": "2026-12-11T18:19:24Z",
-   "id": "261226323",
-   "in_progress_first_seen": "2026-12-11T18:19:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-11T18:49:24Z",
-   "lat": 33.4976824730047,
-   "lon": -111.959743107527,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 2,
-   "pending": false,
-   "places": [
-    "N 52ND  ST TO N JOKAKE  DR AND E CAMELBACK  RD TO E INDIAN SCHOOL  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-11T18:14:12Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
   }
  },
  "logged_recent": {
   "261225064": "2026-12-04T19:49:23Z",
-  "261225090": "2026-12-04T19:04:24Z",
   "261225091": "2026-12-05T01:04:23Z",
   "261225102": "2026-12-04T19:34:25Z",
   "261225136": "2026-12-04T21:49:24Z",
@@ -231,6 +204,7 @@
   "261226295": "2026-12-11T16:49:25Z",
   "261226297": "2026-12-11T17:04:25Z",
   "261226298": "2026-12-11T17:34:29Z",
-  "261226313": "2026-12-11T18:34:25Z"
+  "261226313": "2026-12-11T18:34:25Z",
+  "261226323": "2026-12-11T19:04:34Z"
  }
 }
