@@ -4,14 +4,14 @@
   "2600003660": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 13.9,
-   "customer_hours_observed": 53.761944444444445,
+   "customer_hours_observed": 64.58361111111111,
    "customers": 43,
    "etr": "2026-12-11T09:30:00Z",
    "first_seen": "2026-12-11T06:49:23Z",
    "id": "2600003660",
    "in_progress_first_seen": "2026-12-11T06:49:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-11T08:04:24Z",
+   "last_seen": "2026-12-11T08:19:30Z",
    "lat": 43.98609027,
    "lon": -116.37404598,
    "max_gap_minutes": 15,
@@ -29,6 +29,34 @@
    "zips": [
     "83617",
     "83670"
+   ]
+  },
+  "2600003661": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 2.2,
+   "customer_hours_observed": 0.0,
+   "customers": 12,
+   "etr": "2026-12-11T10:30:00Z",
+   "first_seen": "2026-12-11T08:19:30Z",
+   "id": "2600003661",
+   "in_progress_first_seen": "2026-12-11T08:19:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-11T08:19:30Z",
+   "lat": 43.63064106,
+   "lon": -116.1980477,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 12,
+   "pending": false,
+   "places": [
+    "BOISE"
+   ],
+   "planned": false,
+   "start": "2026-12-11T08:08:25Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83702"
    ]
   }
  },
