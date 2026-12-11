@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003651": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 4.1,
+   "customer_hours_observed": 0.0,
+   "customers": 23,
+   "etr": "2026-12-11T07:30:00Z",
+   "first_seen": "2026-12-11T05:49:25Z",
+   "id": "2600003651",
+   "in_progress_first_seen": "2026-12-11T05:49:25Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-11T05:49:25Z",
+   "lat": 43.66559204,
+   "lon": -116.39050124,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 23,
+   "pending": false,
+   "places": [
+    "EAGLE"
+   ],
+   "planned": false,
+   "start": "2026-12-11T05:38:42Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83616"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002545": "2026-12-07T22:49:23Z",
   "2600002801": "2026-12-04T13:34:25Z",
