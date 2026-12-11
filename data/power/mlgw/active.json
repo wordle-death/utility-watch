@@ -1,9 +1,32 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "1548136": {
+   "cause": null,
+   "customer_hours_before_first_seen": 0.0,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-11T05:34:23Z",
+   "id": "1548136",
+   "in_progress_first_seen": "2026-12-11T05:34:23Z",
+   "kind": null,
+   "last_seen": "2026-12-11T05:34:23Z",
+   "lat": 35.21642,
+   "lon": -89.8904,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [],
+   "planned": null,
+   "start": "2026-12-11T05:32:27Z",
+   "start_basis": "reported",
+   "status": "Waiting to be analyzed",
+   "zips": []
+  }
+ },
  "logged_recent": {
-  "1547249": "2026-12-04T05:19:24Z",
-  "1547266": "2026-12-04T05:19:24Z",
   "1547270": "2026-12-04T18:19:24Z",
   "1547282": "2026-12-04T06:19:24Z",
   "1547288": "2026-12-04T06:19:24Z",
