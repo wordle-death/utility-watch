@@ -4,14 +4,14 @@
   "2600003654": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 12.6,
-   "customer_hours_observed": 9.260277777777777,
+   "customer_hours_observed": 18.48972222222222,
    "customers": 37,
    "etr": "2026-12-11T08:00:00Z",
    "first_seen": "2026-12-11T06:19:24Z",
    "id": "2600003654",
    "in_progress_first_seen": "2026-12-11T06:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-11T06:34:25Z",
+   "last_seen": "2026-12-11T06:49:23Z",
    "lat": 43.66823566,
    "lon": -116.38882678,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-11T05:59:00Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On-site",
    "zips": [
     "83616"
    ]
@@ -32,17 +32,17 @@
   "2600003658": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 10.2,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 2.743888888888889,
    "customers": 11,
    "etr": "2026-12-11T07:30:00Z",
    "first_seen": "2026-12-11T06:34:25Z",
    "id": "2600003658",
    "in_progress_first_seen": "2026-12-11T06:34:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-11T06:34:25Z",
+   "last_seen": "2026-12-11T06:49:23Z",
    "lat": 43.66557498,
    "lon": -116.38923407,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 11,
    "pending": false,
@@ -55,6 +55,36 @@
    "status": "On-site",
    "zips": [
     "83616"
+   ]
+  },
+  "2600003660": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 13.9,
+   "customer_hours_observed": 0.0,
+   "customers": 43,
+   "etr": "2026-12-11T09:30:00Z",
+   "first_seen": "2026-12-11T06:49:23Z",
+   "id": "2600003660",
+   "in_progress_first_seen": "2026-12-11T06:49:23Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-11T06:49:23Z",
+   "lat": 43.98609027,
+   "lon": -116.37404598,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 43,
+   "pending": false,
+   "places": [
+    "EMMETT",
+    "SWEET"
+   ],
+   "planned": false,
+   "start": "2026-12-11T06:30:02Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83617",
+    "83670"
    ]
   }
  },
