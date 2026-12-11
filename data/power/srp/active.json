@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261226219": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 12.499999999999998,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-10T21:49:24Z",
-   "id": "261226219",
-   "in_progress_first_seen": "2026-12-10T21:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-11T10:19:24Z",
-   "lat": 33.4343779044031,
-   "lon": -111.838574459189,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N EXTENSION  RD TO N CENTER  ST AND W MCLELLAN  RD TO W RIO SALADO  PKWY"
-   ],
-   "planned": false,
-   "start": "2026-12-10T21:41:36Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261226266": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 1.998333333333333,
+   "customer_hours_observed": 2.2491666666666665,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-11T08:19:30Z",
    "id": "261226266",
    "in_progress_first_seen": "2026-12-11T08:19:30Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-11T10:19:24Z",
+   "last_seen": "2026-12-11T10:34:27Z",
    "lat": 33.4084449481144,
    "lon": -111.736284850464,
    "max_gap_minutes": 15,
@@ -55,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261225035": "2026-12-04T10:19:31Z",
   "261225044": "2026-12-04T12:34:23Z",
   "261225064": "2026-12-04T19:49:23Z",
   "261225081": "2026-12-04T17:19:23Z",
@@ -195,6 +168,7 @@
   "261226176": "2026-12-10T20:04:32Z",
   "261226210": "2026-12-10T21:19:24Z",
   "261226212": "2026-12-11T00:19:24Z",
+  "261226219": "2026-12-11T10:34:27Z",
   "261226224": "2026-12-11T08:19:30Z",
   "261226226": "2026-12-10T23:34:26Z",
   "261226240": "2026-12-11T03:19:25Z",
