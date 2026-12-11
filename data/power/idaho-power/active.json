@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003661": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 2.2,
-   "customer_hours_observed": 62.98,
-   "customers": 12,
-   "etr": "2026-12-11T13:00:00Z",
-   "first_seen": "2026-12-11T08:19:30Z",
-   "id": "2600003661",
-   "in_progress_first_seen": "2026-12-11T08:19:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-11T13:34:24Z",
-   "lat": 43.63064106,
-   "lon": -116.1980477,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 12,
-   "pending": false,
-   "places": [
-    "BOISE"
-   ],
-   "planned": false,
-   "start": "2026-12-11T08:08:25Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83702"
-   ]
-  },
   "2600003662": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 110.6,
-   "customer_hours_observed": 163.5,
+   "customer_hours_observed": 166.7536111111111,
    "customers": 13,
    "etr": "2026-12-11T14:30:00Z",
    "first_seen": "2026-12-11T09:04:24Z",
    "id": "2600003662",
    "in_progress_first_seen": "2026-12-11T09:04:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-11T13:34:24Z",
+   "last_seen": "2026-12-11T13:49:25Z",
    "lat": 43.98609027,
    "lon": -116.37404598,
    "max_gap_minutes": 15,
@@ -62,7 +34,6 @@
  },
  "logged_recent": {
   "2600002545": "2026-12-07T22:49:23Z",
-  "2600002801": "2026-12-04T13:34:25Z",
   "2600002863": "2026-12-04T16:49:25Z",
   "2600002874": "2026-12-04T20:34:23Z",
   "2600002903": "2026-12-07T18:34:30Z",
@@ -130,6 +101,7 @@
   "2600003651": "2026-12-11T06:19:24Z",
   "2600003654": "2026-12-11T07:04:25Z",
   "2600003658": "2026-12-11T07:34:23Z",
-  "2600003660": "2026-12-11T08:49:24Z"
+  "2600003660": "2026-12-11T08:49:24Z",
+  "2600003661": "2026-12-11T13:49:25Z"
  }
 }
