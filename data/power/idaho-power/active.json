@@ -1,20 +1,50 @@
 {
  "empty_streak": 0,
  "events": {
+  "2600003028": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 16.6,
+   "customer_hours_observed": 0.0,
+   "customers": 83,
+   "etr": "2026-12-11T21:00:00Z",
+   "first_seen": "2026-12-11T17:34:29Z",
+   "id": "2600003028",
+   "in_progress_first_seen": "2026-12-11T17:34:29Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-11T17:34:29Z",
+   "lat": 42.83107802,
+   "lon": -115.01355115,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 83,
+   "pending": false,
+   "places": [
+    "HAGERMAN",
+    "KING HILL"
+   ],
+   "planned": true,
+   "start": "2026-12-11T17:22:31Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83332",
+    "83633"
+   ]
+  },
   "2600003381": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 26.2,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 28.68611111111111,
    "customers": 115,
    "etr": "2026-12-11T21:00:00Z",
    "first_seen": "2026-12-11T17:19:31Z",
    "id": "2600003381",
    "in_progress_first_seen": "2026-12-11T17:19:31Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-11T17:19:31Z",
+   "last_seen": "2026-12-11T17:34:29Z",
    "lat": 43.6494706,
    "lon": -116.47527499,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 115,
    "pending": false,
