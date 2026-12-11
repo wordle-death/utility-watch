@@ -1,30 +1,30 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003651": {
+  "2600003654": {
    "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 4.1,
-   "customer_hours_observed": 5.75,
-   "customers": 23,
-   "etr": "2026-12-11T07:30:00Z",
-   "first_seen": "2026-12-11T05:49:25Z",
-   "id": "2600003651",
-   "in_progress_first_seen": "2026-12-11T05:49:25Z",
+   "customer_hours_before_first_seen": 12.6,
+   "customer_hours_observed": 0.0,
+   "customers": 37,
+   "etr": "2026-12-11T08:00:00Z",
+   "first_seen": "2026-12-11T06:19:24Z",
+   "id": "2600003654",
+   "in_progress_first_seen": "2026-12-11T06:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-11T06:04:25Z",
-   "lat": 43.66559204,
-   "lon": -116.39050124,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-11T06:19:24Z",
+   "lat": 43.66823566,
+   "lon": -116.38882678,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 23,
+   "peak_customers": 37,
    "pending": false,
    "places": [
     "EAGLE"
    ],
    "planned": false,
-   "start": "2026-12-11T05:38:42Z",
+   "start": "2026-12-11T05:59:00Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "Pending",
    "zips": [
     "83616"
    ]
@@ -98,6 +98,7 @@
   "2600003608": "2026-12-10T19:04:26Z",
   "2600003619": "2026-12-10T20:04:32Z",
   "2600003626": "2026-12-10T22:04:24Z",
-  "2600003637": "2026-12-11T00:19:24Z"
+  "2600003637": "2026-12-11T00:19:24Z",
+  "2600003651": "2026-12-11T06:19:24Z"
  }
 }
