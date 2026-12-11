@@ -4,14 +4,14 @@
   "1548144": {
    "cause": null,
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 3.750555555555556,
+   "customer_hours_observed": 4.000555555555556,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-11T07:19:23Z",
    "id": "1548144",
    "in_progress_first_seen": "2026-12-11T07:19:23Z",
    "kind": null,
-   "last_seen": "2026-12-11T11:04:25Z",
+   "last_seen": "2026-12-11T11:19:25Z",
    "lat": 35.35999,
    "lon": -89.89584,
    "max_gap_minutes": 15,
@@ -28,14 +28,14 @@
   "1548148": {
    "cause": null,
    "customer_hours_before_first_seen": 0.6,
-   "customer_hours_observed": 6.252777777777778,
+   "customer_hours_observed": 7.502777777777778,
    "customers": 5,
    "etr": null,
    "first_seen": "2026-12-11T09:49:23Z",
    "id": "1548148",
    "in_progress_first_seen": "2026-12-11T09:49:23Z",
    "kind": null,
-   "last_seen": "2026-12-11T11:04:25Z",
+   "last_seen": "2026-12-11T11:19:25Z",
    "lat": 35.18493,
    "lon": -89.78178,
    "max_gap_minutes": 15,
@@ -47,30 +47,6 @@
    "start": "2026-12-11T09:42:00Z",
    "start_basis": "reported",
    "status": "A crew is currently working on the problem",
-   "zips": []
-  },
-  "1548149": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.0,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-11T11:04:25Z",
-   "id": "1548149",
-   "in_progress_first_seen": "2026-12-11T11:04:25Z",
-   "kind": null,
-   "last_seen": "2026-12-11T11:04:25Z",
-   "lat": 35.13733,
-   "lon": -90.00686,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-11T10:52:44Z",
-   "start_basis": "reported",
-   "status": "Customer Svc is working this single customer outage",
    "zips": []
   }
  },
@@ -681,6 +657,7 @@
   "1548143": "2026-12-11T07:49:24Z",
   "1548145": "2026-12-11T08:49:24Z",
   "1548146": "2026-12-11T08:19:30Z",
-  "1548147": "2026-12-11T08:34:23Z"
+  "1548147": "2026-12-11T08:34:23Z",
+  "1548149": "2026-12-11T11:19:25Z"
  }
 }
