@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261226278": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 2,
+   "etr": null,
+   "first_seen": "2026-12-11T14:04:28Z",
+   "id": "261226278",
+   "in_progress_first_seen": "2026-12-11T14:04:28Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-11T14:04:28Z",
+   "lat": 33.2504880986784,
+   "lon": -111.54483174791051,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 2,
+   "pending": false,
+   "places": [
+    "N SUBURBAN  AVE TO N COYOTE  RD AND E AIRPORT  DR TO E SOUTHWOOD  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-11T14:02:04Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261225064": "2026-12-04T19:49:23Z",
   "261225081": "2026-12-04T17:19:23Z",
