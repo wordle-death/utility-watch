@@ -4,14 +4,14 @@
   "2600003028": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 16.6,
-   "customer_hours_observed": 27.528333333333332,
+   "customer_hours_observed": 41.38472222222222,
    "customers": 83,
    "etr": "2026-12-11T21:00:00Z",
    "first_seen": "2026-12-11T17:34:29Z",
    "id": "2600003028",
    "in_progress_first_seen": "2026-12-11T17:34:29Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-11T17:54:23Z",
+   "last_seen": "2026-12-11T18:04:24Z",
    "lat": 42.83107802,
    "lon": -115.01355115,
    "max_gap_minutes": 15,
@@ -34,14 +34,14 @@
   "2600003381": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 26.2,
-   "customer_hours_observed": 66.82777777777778,
+   "customer_hours_observed": 86.0263888888889,
    "customers": 115,
    "etr": "2026-12-11T21:00:00Z",
    "first_seen": "2026-12-11T17:19:31Z",
    "id": "2600003381",
    "in_progress_first_seen": "2026-12-11T17:19:31Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-11T17:54:23Z",
+   "last_seen": "2026-12-11T18:04:24Z",
    "lat": 43.6494706,
    "lon": -116.47527499,
    "max_gap_minutes": 15,
@@ -58,6 +58,36 @@
    "zips": [
     "83646"
    ]
+  },
+  "2600003684": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 23.2,
+   "customer_hours_observed": 0.0,
+   "customers": 135,
+   "etr": "2026-12-11T21:00:00Z",
+   "first_seen": "2026-12-11T18:04:24Z",
+   "id": "2600003684",
+   "in_progress_first_seen": "2026-12-11T18:04:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-11T18:04:24Z",
+   "lat": 42.92202709,
+   "lon": -115.1400631,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 135,
+   "pending": false,
+   "places": [
+    "HAGERMAN",
+    "KING HILL"
+   ],
+   "planned": false,
+   "start": "2026-12-11T17:54:05Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83332",
+    "83633"
+   ]
   }
  },
  "logged_recent": {
@@ -73,7 +103,6 @@
   "2600003070": "2026-12-09T20:49:26Z",
   "2600003126": "2026-12-10T20:49:25Z",
   "2600003170": "2026-12-04T19:19:24Z",
-  "2600003177": "2026-12-04T18:04:23Z",
   "2600003190": "2026-12-04T19:49:23Z",
   "2600003203": "2026-12-04T21:04:28Z",
   "2600003249": "2026-12-05T00:34:24Z",
