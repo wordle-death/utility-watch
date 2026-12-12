@@ -1,41 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "1548212": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 1.0002777777777778,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-12T00:34:23Z",
-   "id": "1548212",
-   "in_progress_first_seen": "2026-12-12T00:34:23Z",
-   "kind": null,
-   "last_seen": "2026-12-12T01:34:24Z",
-   "lat": 35.16334,
-   "lon": -90.0058,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-12T00:29:11Z",
-   "start_basis": "reported",
-   "status": "Customer Svc is working this single customer outage",
-   "zips": []
-  },
   "1548213": {
    "cause": null,
    "customer_hours_before_first_seen": 2.1,
-   "customer_hours_observed": 4.484999999999999,
+   "customer_hours_observed": 6.7325,
    "customers": 9,
    "etr": null,
    "first_seen": "2026-12-12T01:04:30Z",
    "id": "1548213",
    "in_progress_first_seen": "2026-12-12T01:04:30Z",
    "kind": null,
-   "last_seen": "2026-12-12T01:34:24Z",
+   "last_seen": "2026-12-12T01:49:23Z",
    "lat": 35.21053,
    "lon": -90.0044,
    "max_gap_minutes": 15,
@@ -47,6 +23,30 @@
    "start": "2026-12-12T00:50:41Z",
    "start_basis": "reported",
    "status": "Waiting for an available crew to perform repairs",
+   "zips": []
+  },
+  "1548215": {
+   "cause": null,
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-12T01:49:23Z",
+   "id": "1548215",
+   "in_progress_first_seen": "2026-12-12T01:49:23Z",
+   "kind": null,
+   "last_seen": "2026-12-12T01:49:23Z",
+   "lat": 35.16302,
+   "lon": -89.90754,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [],
+   "planned": null,
+   "start": "2026-12-12T01:38:38Z",
+   "start_basis": "reported",
+   "status": "Customer Svc is working this single customer outage",
    "zips": []
   }
  },
@@ -611,6 +611,7 @@
   "1548207": "2026-12-12T01:34:24Z",
   "1548208": "2026-12-11T22:34:25Z",
   "1548209": "2026-12-12T00:34:23Z",
-  "1548211": "2026-12-12T00:34:23Z"
+  "1548211": "2026-12-12T00:34:23Z",
+  "1548212": "2026-12-12T01:49:23Z"
  }
 }
