@@ -4,14 +4,14 @@
   "2600003739": {
    "cause": "Not Found",
    "customer_hours_before_first_seen": 34.3,
-   "customer_hours_observed": 22.800555555555555,
+   "customer_hours_observed": 45.60111111111111,
    "customers": 91,
    "etr": "2026-12-12T23:00:00Z",
    "first_seen": "2026-12-12T21:19:24Z",
    "id": "2600003739",
    "in_progress_first_seen": "2026-12-12T21:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T21:34:26Z",
+   "last_seen": "2026-12-12T21:49:28Z",
    "lat": 43.64050143,
    "lon": -116.2051285,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-12T20:56:46Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83702"
    ]

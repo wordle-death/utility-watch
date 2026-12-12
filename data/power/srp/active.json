@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261226406": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 1.0,
-   "customer_hours_observed": 131.25694444444446,
-   "customers": 25,
+  "261226449": {
+   "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+   "customer_hours_before_first_seen": 0.0,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
    "etr": null,
-   "first_seen": "2026-12-12T16:19:25Z",
-   "id": "261226406",
-   "in_progress_first_seen": "2026-12-12T16:19:25Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-12T21:34:26Z",
-   "lat": 33.5029379969812,
-   "lon": -112.1788876354195,
-   "max_gap_minutes": 15,
+   "first_seen": "2026-12-12T21:49:28Z",
+   "id": "261226449",
+   "in_progress_first_seen": "2026-12-12T21:49:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-12T21:49:28Z",
+   "lat": 33.463065440110796,
+   "lon": -112.255344484763,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 25,
+   "peak_customers": 1,
    "pending": false,
    "places": [
-    "N 59TH  AVE TO N 51ST  AVE AND W CAMELBACK  RD TO W INDIAN SCHOOL  RD"
+    "S 95TH  AVE TO N 86TH  DR AND W MCDOWELL  RD TO W ROOSEVELT  ST"
    ],
-   "planned": true,
-   "start": "2026-12-12T16:16:55Z",
+   "planned": false,
+   "start": "2026-12-12T21:48:47Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -175,6 +175,7 @@
   "261226388": "2026-12-12T07:34:24Z",
   "261226403": "2026-12-12T16:19:25Z",
   "261226404": "2026-12-12T17:04:24Z",
+  "261226406": "2026-12-12T21:49:28Z",
   "261226409": "2026-12-12T15:49:24Z",
   "261226414": "2026-12-12T17:49:24Z"
  }
