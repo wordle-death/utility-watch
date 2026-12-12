@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261226449": {
-   "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 0.7486111111111111,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-12T21:49:28Z",
-   "id": "261226449",
-   "in_progress_first_seen": "2026-12-12T21:49:28Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T22:34:23Z",
-   "lat": 33.463065440110796,
-   "lon": -112.255344484763,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "S 95TH  AVE TO N 86TH  DR AND W MCDOWELL  RD TO W ROOSEVELT  ST"
-   ],
-   "planned": false,
-   "start": "2026-12-12T21:48:47Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261225238": "2026-12-06T00:19:23Z",
   "261225272": "2026-12-05T22:49:23Z",
@@ -177,6 +150,7 @@
   "261226404": "2026-12-12T17:04:24Z",
   "261226406": "2026-12-12T21:49:28Z",
   "261226409": "2026-12-12T15:49:24Z",
-  "261226414": "2026-12-12T17:49:24Z"
+  "261226414": "2026-12-12T17:49:24Z",
+  "261226449": "2026-12-12T22:49:23Z"
  }
 }
