@@ -4,14 +4,14 @@
   "261226384": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 20.986666666666665,
+   "customer_hours_observed": 22.48833333333333,
    "customers": 6,
    "etr": null,
    "first_seen": "2026-12-12T03:49:31Z",
    "id": "261226384",
    "in_progress_first_seen": "2026-12-12T03:49:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T07:19:23Z",
+   "last_seen": "2026-12-12T07:34:24Z",
    "lat": 33.39135860889925,
    "lon": -111.9401759034595,
    "max_gap_minutes": 15,
@@ -30,14 +30,14 @@
   "261226384#2": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 13.2,
-   "customer_hours_observed": 8.998333333333333,
+   "customer_hours_observed": 10.5,
    "customers": 6,
    "etr": null,
    "first_seen": "2026-12-12T05:49:24Z",
    "id": "261226384#2",
    "in_progress_first_seen": "2026-12-12T05:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T07:19:23Z",
+   "last_seen": "2026-12-12T07:34:24Z",
    "lat": 33.39135860889925,
    "lon": -111.9401759034595,
    "max_gap_minutes": 15,
@@ -49,32 +49,6 @@
    ],
    "planned": false,
    "start": "2026-12-12T03:37:38Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261226388": {
-   "cause": "A transformer has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 5.248333333333333,
-   "customers": 3,
-   "etr": null,
-   "first_seen": "2026-12-12T05:34:25Z",
-   "id": "261226388",
-   "in_progress_first_seen": "2026-12-12T05:34:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T07:19:23Z",
-   "lat": 33.73468221272755,
-   "lon": -111.7052981343335,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 3,
-   "pending": false,
-   "places": [
-    "N 172ND  ST TO N 176TH  ST AND E RIO VERDE  DR TO NON-DEDICATED"
-   ],
-   "planned": false,
-   "start": "2026-12-12T05:26:27Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -232,6 +206,7 @@
   "261226323": "2026-12-11T19:04:34Z",
   "261226340": "2026-12-11T21:04:24Z",
   "261226368": "2026-12-12T05:19:33Z",
-  "261226378": "2026-12-12T03:49:31Z"
+  "261226378": "2026-12-12T03:49:31Z",
+  "261226388": "2026-12-12T07:34:24Z"
  }
 }
