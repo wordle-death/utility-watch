@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261226368": {
-   "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 4.5008333333333335,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-12T00:34:23Z",
-   "id": "261226368",
-   "in_progress_first_seen": "2026-12-12T00:34:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T05:04:26Z",
-   "lat": 33.4085512544385,
-   "lon": -111.998465951661,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "S 36TH  ST TO S 40TH  ST AND E MARICOPA  FWY TO E ROESER  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-12T00:34:17Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261226384": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 7.491666666666667,
+   "customer_hours_observed": 9.003333333333334,
    "customers": 6,
    "etr": null,
    "first_seen": "2026-12-12T03:49:31Z",
    "id": "261226384",
    "in_progress_first_seen": "2026-12-12T03:49:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T05:04:26Z",
+   "last_seen": "2026-12-12T05:19:33Z",
    "lat": 33.39135860889925,
    "lon": -111.9401759034595,
    "max_gap_minutes": 15,
@@ -205,6 +179,7 @@
   "261226313": "2026-12-11T18:34:25Z",
   "261226323": "2026-12-11T19:04:34Z",
   "261226340": "2026-12-11T21:04:24Z",
+  "261226368": "2026-12-12T05:19:33Z",
   "261226378": "2026-12-12T03:49:31Z"
  }
 }
