@@ -4,14 +4,14 @@
   "261226368": {
    "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 0.25027777777777777,
+   "customer_hours_observed": 0.5019444444444444,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-12T00:34:23Z",
    "id": "261226368",
    "in_progress_first_seen": "2026-12-12T00:34:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T00:49:24Z",
+   "last_seen": "2026-12-12T01:04:30Z",
    "lat": 33.4085512544385,
    "lon": -111.998465951661,
    "max_gap_minutes": 15,
@@ -29,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261225091": "2026-12-05T01:04:23Z",
   "261225238": "2026-12-06T00:19:23Z",
   "261225240": "2026-12-05T12:04:23Z",
   "261225241": "2026-12-05T12:34:24Z",
