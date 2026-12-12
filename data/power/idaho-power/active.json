@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003747": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 30.8,
+   "customer_hours_observed": 0.0,
+   "customers": 153,
+   "etr": "2026-12-13T02:30:00Z",
+   "first_seen": "2026-12-12T23:34:25Z",
+   "id": "2600003747",
+   "in_progress_first_seen": "2026-12-12T23:34:25Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-12T23:34:25Z",
+   "lat": 44.11506921,
+   "lon": -115.41222521,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 153,
+   "pending": false,
+   "places": [
+    "LOWMAN"
+   ],
+   "planned": false,
+   "start": "2026-12-12T23:22:20Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83637"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002545": "2026-12-07T22:49:23Z",
   "2600002903": "2026-12-07T18:34:30Z",
