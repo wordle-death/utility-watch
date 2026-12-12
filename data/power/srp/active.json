@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261226403": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.0,
+   "customer_hours_observed": 0.0,
+   "customers": 3,
+   "etr": null,
+   "first_seen": "2026-12-12T14:34:31Z",
+   "id": "261226403",
+   "in_progress_first_seen": "2026-12-12T14:34:31Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-12T14:34:31Z",
+   "lat": 33.50963987270965,
+   "lon": -112.224762721947,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 3,
+   "pending": false,
+   "places": [
+    "N 79TH  AVE TO N 75TH  AVE AND W MISSOURI  AVE TO W CAMPBELL  AVE"
+   ],
+   "planned": true,
+   "start": "2026-12-12T14:34:15Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261225238": "2026-12-06T00:19:23Z",
   "261225266": "2026-12-05T15:04:24Z",
