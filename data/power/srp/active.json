@@ -4,14 +4,14 @@
   "261226403": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 2.9941666666666666,
+   "customer_hours_observed": 3.7441666666666666,
    "customers": 3,
    "etr": null,
    "first_seen": "2026-12-12T14:34:31Z",
    "id": "261226403",
    "in_progress_first_seen": "2026-12-12T14:34:31Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-12T15:34:24Z",
+   "last_seen": "2026-12-12T15:49:24Z",
    "lat": 33.50963987270965,
    "lon": -112.224762721947,
    "max_gap_minutes": 15,
@@ -30,14 +30,14 @@
   "261226404": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 1.0005555555555556,
-   "customers": 2,
+   "customer_hours_observed": 1.5005555555555556,
+   "customers": 1,
    "etr": null,
    "first_seen": "2026-12-12T15:04:23Z",
    "id": "261226404",
    "in_progress_first_seen": "2026-12-12T15:04:23Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-12T15:34:24Z",
+   "last_seen": "2026-12-12T15:49:24Z",
    "lat": 33.22076689522565,
    "lon": -111.633787001985,
    "max_gap_minutes": 15,
@@ -52,32 +52,6 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
-  },
-  "261226409": {
-   "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 0.0,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-12T15:34:24Z",
-   "id": "261226409",
-   "in_progress_first_seen": "2026-12-12T15:34:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-12T15:34:24Z",
-   "lat": 33.5692444563076,
-   "lon": -112.120782908651,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N 31ST  AVE TO N BLACK CANYON  HWY AND W MOUNTAIN VIEW  RD TO W BUTLER  DR"
-   ],
-   "planned": false,
-   "start": "2026-12-12T15:29:39Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
   }
  },
  "logged_recent": {
@@ -85,7 +59,6 @@
   "261225272": "2026-12-05T22:49:23Z",
   "261225274": "2026-12-05T16:04:26Z",
   "261225276": "2026-12-05T16:19:23Z",
-  "261225277": "2026-12-05T15:49:23Z",
   "261225284": "2026-12-05T16:19:23Z",
   "261225298": "2026-12-05T19:34:24Z",
   "261225311": "2026-12-05T17:49:22Z",
@@ -231,6 +204,7 @@
   "261226378": "2026-12-12T03:49:31Z",
   "261226384": "2026-12-12T13:04:32Z",
   "261226384#2": "2026-12-12T11:34:24Z",
-  "261226388": "2026-12-12T07:34:24Z"
+  "261226388": "2026-12-12T07:34:24Z",
+  "261226409": "2026-12-12T15:49:24Z"
  }
 }
