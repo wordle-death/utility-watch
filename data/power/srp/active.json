@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261226275": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 20.00222222222222,
-   "customers": 2,
+  "261226368": {
+   "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
+   "customer_hours_before_first_seen": 0.0,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
    "etr": null,
-   "first_seen": "2026-12-11T14:19:25Z",
-   "id": "261226275",
-   "in_progress_first_seen": "2026-12-11T14:19:25Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-12T00:19:29Z",
-   "lat": 33.454707488256346,
-   "lon": -112.16989591703151,
-   "max_gap_minutes": 15,
+   "first_seen": "2026-12-12T00:34:23Z",
+   "id": "261226368",
+   "in_progress_first_seen": "2026-12-12T00:34:23Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-12T00:34:23Z",
+   "lat": 33.4085512544385,
+   "lon": -111.998465951661,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 2,
+   "peak_customers": 1,
    "pending": false,
    "places": [
-    "N 55TH  AVE TO N 47TH  AVE AND W ROOSEVELT  ST TO W VAN BUREN  ST"
+    "S 36TH  ST TO S 40TH  ST AND E MARICOPA  FWY TO E ROESER  RD"
    ],
-   "planned": true,
-   "start": "2026-12-11T14:17:33Z",
+   "planned": false,
+   "start": "2026-12-12T00:34:17Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -166,6 +166,7 @@
   "261226261": "2026-12-11T07:19:23Z",
   "261226266": "2026-12-11T12:04:25Z",
   "261226273": "2026-12-11T13:04:24Z",
+  "261226275": "2026-12-12T00:34:23Z",
   "261226278": "2026-12-11T17:04:25Z",
   "261226281": "2026-12-11T16:19:24Z",
   "261226283": "2026-12-11T17:19:31Z",
