@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261226403": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 4.495,
-   "customers": 3,
-   "etr": null,
-   "first_seen": "2026-12-12T14:34:31Z",
-   "id": "261226403",
-   "in_progress_first_seen": "2026-12-12T14:34:31Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-12T16:04:25Z",
-   "lat": 33.50963987270965,
-   "lon": -112.224762721947,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 3,
-   "pending": false,
-   "places": [
-    "N 79TH  AVE TO N 75TH  AVE AND W MISSOURI  AVE TO W CAMPBELL  AVE"
-   ],
-   "planned": true,
-   "start": "2026-12-12T14:34:15Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261226404": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 1.7508333333333335,
+   "customer_hours_observed": 2.0008333333333335,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-12T15:04:23Z",
    "id": "261226404",
    "in_progress_first_seen": "2026-12-12T15:04:23Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-12T16:04:25Z",
+   "last_seen": "2026-12-12T16:19:25Z",
    "lat": 33.22076689522565,
    "lon": -111.633787001985,
    "max_gap_minutes": 15,
@@ -52,14 +26,63 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
+  },
+  "261226406": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 1.0,
+   "customer_hours_observed": 0.0,
+   "customers": 25,
+   "etr": null,
+   "first_seen": "2026-12-12T16:19:25Z",
+   "id": "261226406",
+   "in_progress_first_seen": "2026-12-12T16:19:25Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-12T16:19:25Z",
+   "lat": 33.5029379969812,
+   "lon": -112.1788876354195,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 25,
+   "pending": false,
+   "places": [
+    "N 59TH  AVE TO N 51ST  AVE AND W CAMELBACK  RD TO W INDIAN SCHOOL  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-12T16:16:55Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
+  "261226414": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 219.5,
+   "customer_hours_observed": 0.0,
+   "customers": 1078,
+   "etr": null,
+   "first_seen": "2026-12-12T16:19:25Z",
+   "id": "261226414",
+   "in_progress_first_seen": "2026-12-12T16:19:25Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-12T16:19:25Z",
+   "lat": 33.393906363604,
+   "lon": -111.754533257225,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1078,
+   "pending": false,
+   "places": [
+    "S LINDSAY  RD TO S GREENFIELD  RD AND E BROADWAY  RD TO E BASELINE  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-12T16:07:12Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
   }
  },
  "logged_recent": {
   "261225238": "2026-12-06T00:19:23Z",
   "261225272": "2026-12-05T22:49:23Z",
-  "261225274": "2026-12-05T16:04:26Z",
-  "261225276": "2026-12-05T16:19:23Z",
-  "261225284": "2026-12-05T16:19:23Z",
   "261225298": "2026-12-05T19:34:24Z",
   "261225311": "2026-12-05T17:49:22Z",
   "261225334": "2026-12-06T05:19:23Z",
@@ -205,6 +228,7 @@
   "261226384": "2026-12-12T13:04:32Z",
   "261226384#2": "2026-12-12T11:34:24Z",
   "261226388": "2026-12-12T07:34:24Z",
+  "261226403": "2026-12-12T16:19:25Z",
   "261226409": "2026-12-12T15:49:24Z"
  }
 }
