@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003743": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 241.7,
-   "customer_hours_observed": 1559.9416666666664,
-   "customers": 318,
-   "etr": "2026-12-13T04:30:00Z",
-   "first_seen": "2026-12-12T23:49:24Z",
-   "id": "2600003743",
-   "in_progress_first_seen": "2026-12-12T23:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-13T04:04:29Z",
-   "lat": 44.08735198,
-   "lon": -115.48701749,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 382,
-   "pending": false,
-   "places": [
-    "LOWMAN"
-   ],
-   "planned": false,
-   "start": "2026-12-12T23:11:26Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83637"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002545": "2026-12-07T22:49:23Z",
   "2600002903": "2026-12-07T18:34:30Z",
@@ -92,6 +63,7 @@
   "2600003723": "2026-12-12T15:49:24Z",
   "2600003739": "2026-12-12T23:19:23Z",
   "2600003741": "2026-12-12T23:19:23Z",
+  "2600003743": "2026-12-13T04:19:27Z",
   "2600003747": "2026-12-12T23:49:24Z"
  }
 }

@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261226465": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.3,
+   "customer_hours_observed": 0.0,
+   "customers": 2,
+   "etr": null,
+   "first_seen": "2026-12-13T04:19:27Z",
+   "id": "261226465",
+   "in_progress_first_seen": "2026-12-13T04:19:27Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-13T04:19:27Z",
+   "lat": 33.394000307466996,
+   "lon": -111.749852112185,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 2,
+   "pending": false,
+   "places": [
+    "S VAL VISTA  DR TO S GREENFIELD  RD AND E PUEBLO  AVE TO E SUPERSTITION  FWY"
+   ],
+   "planned": true,
+   "start": "2026-12-13T04:11:35Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261225334": "2026-12-06T05:19:23Z",
   "261225379": "2026-12-06T05:19:23Z",
