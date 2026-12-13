@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261226475": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 5.2,
+   "customer_hours_observed": 0.0,
+   "customers": 29,
+   "etr": null,
+   "first_seen": "2026-12-13T09:04:23Z",
+   "id": "261226475",
+   "in_progress_first_seen": "2026-12-13T09:04:23Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-13T09:04:23Z",
+   "lat": 33.40751380762485,
+   "lon": -111.76822409474201,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 29,
+   "pending": false,
+   "places": [
+    "S LINDSAY  RD TO S 32ND  ST AND E MAIN  ST TO E PUEBLO  AVE"
+   ],
+   "planned": false,
+   "start": "2026-12-13T08:53:37Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261225384": "2026-12-06T11:34:23Z",
   "261225414": "2026-12-06T10:34:24Z",
