@@ -1,50 +1,22 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003762": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 4.1,
-   "customer_hours_observed": 15.005555555555556,
-   "customers": 10,
-   "etr": "2026-12-13T20:00:00Z",
-   "first_seen": "2026-12-13T16:34:24Z",
-   "id": "2600003762",
-   "in_progress_first_seen": "2026-12-13T16:34:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-13T18:04:26Z",
-   "lat": 42.85935637,
-   "lon": -114.97441605,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 10,
-   "pending": false,
-   "places": [
-    "HAGERMAN"
-   ],
-   "planned": false,
-   "start": "2026-12-13T16:09:51Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83332"
-   ]
-  },
   "2600003765": {
-   "cause": "Under Investigation",
+   "cause": "Not Found",
    "customer_hours_before_first_seen": 2.7,
-   "customer_hours_observed": 2.7561111111111107,
-   "customers": 11,
-   "etr": "2026-12-13T21:00:00Z",
+   "customer_hours_observed": 5.518333333333333,
+   "customers": 21,
+   "etr": "2026-12-13T18:30:00Z",
    "first_seen": "2026-12-13T17:49:24Z",
    "id": "2600003765",
    "in_progress_first_seen": "2026-12-13T17:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-13T18:04:26Z",
+   "last_seen": "2026-12-13T18:19:30Z",
    "lat": 42.85108524,
    "lon": -114.92952638,
    "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 11,
+   "peak_customers": 21,
    "pending": false,
    "places": [
     "HAGERMAN"
@@ -52,7 +24,7 @@
    "planned": false,
    "start": "2026-12-13T17:34:36Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On-site",
    "zips": [
     "83332"
    ]
@@ -120,6 +92,7 @@
   "2600003741": "2026-12-12T23:19:23Z",
   "2600003743": "2026-12-13T04:19:27Z",
   "2600003747": "2026-12-12T23:49:24Z",
-  "2600003759": "2026-12-13T17:34:27Z"
+  "2600003759": "2026-12-13T17:34:27Z",
+  "2600003762": "2026-12-13T18:19:30Z"
  }
 }
