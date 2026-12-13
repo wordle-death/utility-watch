@@ -4,14 +4,14 @@
   "261226487": {
    "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 710363823.0,
-   "customer_hours_observed": 440.78833333333324,
+   "customer_hours_observed": 456.53833333333324,
    "customers": 63,
    "etr": null,
    "first_seen": "2026-12-13T14:34:29Z",
    "id": "261226487",
    "in_progress_first_seen": "2026-12-13T14:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-13T22:34:29Z",
+   "last_seen": "2026-12-13T22:49:29Z",
    "lat": 33.7540583163436,
    "lon": -111.7821074801365,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": false,
    "start": "0001-01-01T07:00:00Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261226535": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 0.6,
-   "customer_hours_observed": 9.006666666666666,
-   "customers": 6,
-   "etr": null,
-   "first_seen": "2026-12-13T21:04:25Z",
-   "id": "261226535",
-   "in_progress_first_seen": "2026-12-13T21:04:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-13T22:34:29Z",
-   "lat": 33.564635669682644,
-   "lon": -112.09192507267801,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 6,
-   "pending": false,
-   "places": [
-    "N 19TH  AVE TO N 7TH  AVE AND W DUNLAP  AVE TO W BUTLER  DR"
-   ],
-   "planned": false,
-   "start": "2026-12-13T20:58:53Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -196,6 +170,7 @@
   "261226492": "2026-12-13T19:34:25Z",
   "261226495": "2026-12-13T17:19:23Z",
   "261226506": "2026-12-13T18:34:25Z",
-  "261226530": "2026-12-13T22:04:28Z"
+  "261226530": "2026-12-13T22:04:28Z",
+  "261226535": "2026-12-13T22:49:29Z"
  }
 }
