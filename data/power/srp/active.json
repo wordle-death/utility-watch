@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261226487": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 710363823.0,
+   "customer_hours_observed": 0.0,
+   "customers": 40,
+   "etr": null,
+   "first_seen": "2026-12-13T14:34:29Z",
+   "id": "261226487",
+   "in_progress_first_seen": "2026-12-13T14:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-13T14:34:29Z",
+   "lat": 33.7540583163436,
+   "lon": -111.7821074801365,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 40,
+   "pending": false,
+   "places": [
+    "WESTERN BOUNDS OF SERVICE TERRITORY TO N 144TH  ST AND E MONTGOMERY  RD TO E PEAK VIEW  RD"
+   ],
+   "planned": false,
+   "start": "0001-01-01T07:00:00Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261225425": "2026-12-06T15:34:22Z",
   "261225427": "2026-12-07T04:19:24Z",
