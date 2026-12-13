@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261226470": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 34.9,
+   "customer_hours_observed": 0.0,
+   "customers": 142,
+   "etr": null,
+   "first_seen": "2026-12-13T06:04:23Z",
+   "id": "261226470",
+   "in_progress_first_seen": "2026-12-13T06:04:23Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-13T06:04:23Z",
+   "lat": 33.36871958019425,
+   "lon": -112.06274345360299,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 142,
+   "pending": false,
+   "places": [
+    "S CENTRAL  AVE TO S 12TH  ST AND E BASELINE  RD TO E DOBBINS  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-13T05:49:39Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261225384": "2026-12-06T11:34:23Z",
   "261225400": "2026-12-06T08:49:23Z",
