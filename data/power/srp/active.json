@@ -1,10 +1,61 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261226561": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.5,
+   "customer_hours_observed": 0.0,
+   "customers": 3,
+   "etr": null,
+   "first_seen": "2026-12-14T02:49:24Z",
+   "id": "261226561",
+   "in_progress_first_seen": "2026-12-14T02:49:24Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-14T02:49:24Z",
+   "lat": 33.36498657144085,
+   "lon": -111.824747393779,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 3,
+   "pending": false,
+   "places": [
+    "S COUNTRY CLUB  DR TO N HORNE  ST AND W HOUSTON  AVE TO W ELLIOT  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-14T02:38:27Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
+  "261226561#2": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.5,
+   "customer_hours_observed": 0.0,
+   "customers": 3,
+   "etr": null,
+   "first_seen": "2026-12-14T02:49:24Z",
+   "id": "261226561#2",
+   "in_progress_first_seen": "2026-12-14T02:49:24Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-14T02:49:24Z",
+   "lat": 33.36498657144085,
+   "lon": -111.824747393779,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 3,
+   "pending": false,
+   "places": [
+    "S COUNTRY CLUB  DR TO N HORNE  ST AND W HOUSTON  AVE TO W ELLIOT  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-14T02:38:27Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261225427": "2026-12-07T04:19:24Z",
-  "261225427#2": "2026-12-07T02:34:24Z",
-  "261225482": "2026-12-07T02:34:24Z",
   "261225489": "2026-12-07T02:49:24Z",
   "261225492": "2026-12-07T07:04:24Z",
   "261225501": "2026-12-07T04:34:25Z",
