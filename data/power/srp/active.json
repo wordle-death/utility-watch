@@ -4,19 +4,19 @@
   "261226582": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 0.8,
-   "customer_hours_observed": 5.496944444444445,
-   "customers": 11,
+   "customer_hours_observed": 8.256111111111112,
+   "customers": 13,
    "etr": null,
    "first_seen": "2026-12-14T13:19:25Z",
    "id": "261226582",
    "in_progress_first_seen": "2026-12-14T13:19:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T13:49:24Z",
+   "last_seen": "2026-12-14T14:04:27Z",
    "lat": 33.536025697576704,
    "lon": -112.0953419383315,
    "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 11,
+   "peak_customers": 13,
    "pending": false,
    "places": [
     "N 19TH  AVE TO N 15TH  AVE AND W GLENDALE  AVE TO W MARYLAND  AVE"
