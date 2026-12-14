@@ -4,14 +4,14 @@
   "261226575": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 26.5,
-   "customer_hours_observed": 68.69333333333333,
+   "customer_hours_observed": 87.19333333333333,
    "customers": 74,
    "etr": null,
    "first_seen": "2026-12-14T11:04:32Z",
    "id": "261226575",
    "in_progress_first_seen": "2026-12-14T11:04:32Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T11:34:24Z",
+   "last_seen": "2026-12-14T11:49:24Z",
    "lat": 33.4843934315622,
    "lon": -112.14728885401999,
    "max_gap_minutes": 15,
@@ -26,39 +26,10 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
-  },
-  "261226577": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.6,
-   "customer_hours_observed": 2.986666666666667,
-   "customers": 6,
-   "etr": null,
-   "first_seen": "2026-12-14T11:04:32Z",
-   "id": "261226577",
-   "in_progress_first_seen": "2026-12-14T11:04:32Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-14T11:34:24Z",
-   "lat": 33.474517645863,
-   "lon": -111.90810247645649,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 6,
-   "pending": false,
-   "places": [
-    "N MILLER  RD TO N GRANITE REEF  RD AND E THOMAS  RD TO E MCDOWELL  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-14T10:58:39Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
   }
  },
  "logged_recent": {
   "261225518": "2026-12-07T12:49:24Z",
-  "261225528": "2026-12-07T11:34:24Z",
-  "261225528#2": "2026-12-07T11:34:24Z",
-  "261225528#3": "2026-12-07T11:34:24Z",
   "261225541": "2026-12-07T13:34:33Z",
   "261225550": "2026-12-07T16:04:31Z",
   "261225551": "2026-12-07T15:49:27Z",
@@ -190,6 +161,7 @@
   "261226535": "2026-12-13T22:49:29Z",
   "261226552": "2026-12-14T00:49:25Z",
   "261226561": "2026-12-14T10:04:25Z",
-  "261226561#2": "2026-12-14T10:04:25Z"
+  "261226561#2": "2026-12-14T10:04:25Z",
+  "261226577": "2026-12-14T11:49:24Z"
  }
 }
