@@ -1,37 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003790": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 14.2,
-   "customer_hours_observed": 39.908055555555556,
-   "customers": 67,
-   "etr": "2026-12-14T14:00:00Z",
-   "first_seen": "2026-12-14T11:04:32Z",
-   "id": "2600003790",
-   "in_progress_first_seen": "2026-12-14T11:04:32Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T11:49:24Z",
-   "lat": 44.65067497,
-   "lon": -115.65738354,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 67,
-   "pending": false,
-   "places": [
-    "CASCADE",
-    "MCCALL"
-   ],
-   "planned": false,
-   "start": "2026-12-14T10:31:42Z",
-   "start_basis": "reported",
-   "status": "On the Way",
-   "zips": [
-    "83611",
-    "83638"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002545": "2026-12-07T22:49:23Z",
   "2600002903": "2026-12-07T18:34:30Z",
@@ -93,6 +62,7 @@
   "2600003765": "2026-12-13T21:19:25Z",
   "2600003787": "2026-12-14T03:34:23Z",
   "2600003788": "2026-12-14T07:04:25Z",
-  "2600003789": "2026-12-14T09:34:24Z"
+  "2600003789": "2026-12-14T09:34:24Z",
+  "2600003790": "2026-12-14T12:04:31Z"
  }
 }
