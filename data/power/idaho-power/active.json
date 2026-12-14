@@ -4,14 +4,14 @@
   "2600003002": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.3,
-   "customer_hours_observed": 28.017777777777773,
+   "customer_hours_observed": 31.977777777777774,
    "customers": 16,
    "etr": "2026-12-14T18:00:00Z",
    "first_seen": "2026-12-14T16:19:28Z",
    "id": "2600003002",
    "in_progress_first_seen": "2026-12-14T16:19:28Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-14T18:04:32Z",
+   "last_seen": "2026-12-14T18:19:23Z",
    "lat": 43.61675876,
    "lon": -116.4124234,
    "max_gap_minutes": 15,
@@ -27,64 +27,6 @@
    "status": "Assigned",
    "zips": [
     "83642"
-   ]
-  },
-  "2600003800": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 23.3,
-   "customer_hours_observed": 229.11777777777777,
-   "customers": 52,
-   "etr": "2026-12-14T19:00:00Z",
-   "first_seen": "2026-12-14T13:49:24Z",
-   "id": "2600003800",
-   "in_progress_first_seen": "2026-12-14T13:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T18:04:32Z",
-   "lat": 42.16508136,
-   "lon": -114.70878746,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 56,
-   "pending": false,
-   "places": [
-    "CASTLEFORD",
-    "TWIN FALLS"
-   ],
-   "planned": false,
-   "start": "2026-12-14T13:24:25Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83301",
-    "83321"
-   ]
-  },
-  "2600003828": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 140.3,
-   "customer_hours_observed": 307.6588888888889,
-   "customers": 409,
-   "etr": "2026-12-14T20:30:00Z",
-   "first_seen": "2026-12-14T17:19:24Z",
-   "id": "2600003828",
-   "in_progress_first_seen": "2026-12-14T17:19:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T18:04:32Z",
-   "lat": 42.16668044,
-   "lon": -113.90090088,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 409,
-   "pending": false,
-   "places": [
-    "OAKLEY"
-   ],
-   "planned": false,
-   "start": "2026-12-14T16:58:49Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83346"
    ]
   }
  },
@@ -149,7 +91,9 @@
   "2600003790": "2026-12-14T12:04:31Z",
   "2600003795": "2026-12-14T12:19:27Z",
   "2600003797": "2026-12-14T15:34:32Z",
+  "2600003800": "2026-12-14T18:19:23Z",
   "2600003813": "2026-12-14T15:34:32Z",
-  "2600003825": "2026-12-14T17:49:24Z"
+  "2600003825": "2026-12-14T17:49:24Z",
+  "2600003828": "2026-12-14T18:19:23Z"
  }
 }
