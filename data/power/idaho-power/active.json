@@ -4,17 +4,17 @@
   "2600003789": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.0,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 3.246388888888889,
    "customers": 13,
    "etr": "2026-12-14T08:30:00Z",
    "first_seen": "2026-12-14T07:19:25Z",
    "id": "2600003789",
    "in_progress_first_seen": "2026-12-14T07:19:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T07:19:25Z",
+   "last_seen": "2026-12-14T07:34:24Z",
    "lat": 43.55332649,
    "lon": -116.56909141,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 13,
    "pending": false,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-14T07:00:47Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83686"
    ]
