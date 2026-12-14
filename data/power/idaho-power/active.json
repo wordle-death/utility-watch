@@ -1,47 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003797": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 199.1,
-   "customer_hours_observed": 148.32888888888888,
-   "customers": 148,
-   "etr": "2026-12-14T16:30:00Z",
-   "first_seen": "2026-12-14T14:19:24Z",
-   "id": "2600003797",
-   "in_progress_first_seen": "2026-12-14T14:19:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T15:19:32Z",
-   "lat": 44.87500635,
-   "lon": -115.52513761,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 148,
-   "pending": false,
-   "places": [
-    "MCCALL",
-    "YELLOW PINE"
-   ],
-   "planned": false,
-   "start": "2026-12-14T12:58:42Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83638",
-    "83677"
-   ]
-  },
   "2600003800": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 23.3,
-   "customer_hours_observed": 84.12444444444444,
+   "customer_hours_observed": 98.12444444444444,
    "customers": 56,
    "etr": "2026-12-14T17:00:00Z",
    "first_seen": "2026-12-14T13:49:24Z",
    "id": "2600003800",
    "in_progress_first_seen": "2026-12-14T13:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T15:19:32Z",
+   "last_seen": "2026-12-14T15:34:32Z",
    "lat": 42.16508136,
    "lon": -114.70878746,
    "max_gap_minutes": 15,
@@ -59,36 +29,6 @@
    "zips": [
     "83301",
     "83321"
-   ]
-  },
-  "2600003813": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 21.1,
-   "customer_hours_observed": 16.88027777777778,
-   "customers": 67,
-   "etr": "2026-12-14T17:30:00Z",
-   "first_seen": "2026-12-14T15:04:25Z",
-   "id": "2600003813",
-   "in_progress_first_seen": "2026-12-14T15:04:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T15:19:32Z",
-   "lat": 44.65064116,
-   "lon": -115.67089305,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 67,
-   "pending": false,
-   "places": [
-    "CASCADE",
-    "MCCALL"
-   ],
-   "planned": false,
-   "start": "2026-12-14T14:45:33Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83611",
-    "83638"
    ]
   }
  },
@@ -154,6 +94,8 @@
   "2600003788": "2026-12-14T07:04:25Z",
   "2600003789": "2026-12-14T09:34:24Z",
   "2600003790": "2026-12-14T12:04:31Z",
-  "2600003795": "2026-12-14T12:19:27Z"
+  "2600003795": "2026-12-14T12:19:27Z",
+  "2600003797": "2026-12-14T15:34:32Z",
+  "2600003813": "2026-12-14T15:34:32Z"
  }
 }
