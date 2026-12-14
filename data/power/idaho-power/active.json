@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003789": {
-   "cause": "Vehicle Accident",
-   "customer_hours_before_first_seen": 4.0,
-   "customer_hours_observed": 26.018055555555556,
-   "customers": 13,
-   "etr": "2026-12-14T11:00:00Z",
-   "first_seen": "2026-12-14T07:19:25Z",
-   "id": "2600003789",
-   "in_progress_first_seen": "2026-12-14T07:19:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T09:19:30Z",
-   "lat": 43.55332649,
-   "lon": -116.56909141,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 13,
-   "pending": false,
-   "places": [
-    "NAMPA"
-   ],
-   "planned": false,
-   "start": "2026-12-14T07:00:47Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83686"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002545": "2026-12-07T22:49:23Z",
   "2600002903": "2026-12-07T18:34:30Z",
@@ -90,6 +61,7 @@
   "2600003762": "2026-12-13T18:19:30Z",
   "2600003765": "2026-12-13T21:19:25Z",
   "2600003787": "2026-12-14T03:34:23Z",
-  "2600003788": "2026-12-14T07:04:25Z"
+  "2600003788": "2026-12-14T07:04:25Z",
+  "2600003789": "2026-12-14T09:34:24Z"
  }
 }
