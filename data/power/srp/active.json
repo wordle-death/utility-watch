@@ -1,38 +1,9 @@
 {
  "empty_streak": 0,
- "events": {
-  "261226487": {
-   "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 710363823.0,
-   "customer_hours_observed": 645.4683333333334,
-   "customers": 63,
-   "etr": null,
-   "first_seen": "2026-12-13T14:34:29Z",
-   "id": "261226487",
-   "in_progress_first_seen": "2026-12-13T14:34:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T01:49:25Z",
-   "lat": 33.7540583163436,
-   "lon": -111.7821074801365,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 63,
-   "pending": false,
-   "places": [
-    "WESTERN BOUNDS OF SERVICE TERRITORY TO N 144TH  ST AND E MONTGOMERY  RD TO E PEAK VIEW  RD"
-   ],
-   "planned": false,
-   "start": "0001-01-01T07:00:00Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261225427": "2026-12-07T04:19:24Z",
   "261225427#2": "2026-12-07T02:34:24Z",
-  "261225448": "2026-12-07T02:04:23Z",
-  "261225448#2": "2026-12-07T02:04:23Z",
   "261225482": "2026-12-07T02:34:24Z",
   "261225489": "2026-12-07T02:49:24Z",
   "261225492": "2026-12-07T07:04:24Z",
@@ -165,6 +136,7 @@
   "261226465": "2026-12-13T05:19:24Z",
   "261226470": "2026-12-13T07:49:24Z",
   "261226475": "2026-12-13T10:34:32Z",
+  "261226487": "2026-12-14T02:04:24Z",
   "261226490": "2026-12-13T17:49:24Z",
   "261226491": "2026-12-13T16:34:24Z",
   "261226492": "2026-12-13T19:34:25Z",
