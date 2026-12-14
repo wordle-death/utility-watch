@@ -4,14 +4,14 @@
   "2600003849": {
    "cause": "Third-Party Damage",
    "customer_hours_before_first_seen": 554.0,
-   "customer_hours_observed": 44.577777777777776,
+   "customer_hours_observed": 78.76666666666667,
    "customers": 136,
    "etr": "2026-12-15T00:00:00Z",
    "first_seen": "2026-12-14T23:14:44Z",
    "id": "2600003849",
    "in_progress_first_seen": "2026-12-14T23:14:44Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T23:34:24Z",
+   "last_seen": "2026-12-14T23:49:29Z",
    "lat": 45.01508714,
    "lon": -116.29805802,
    "max_gap_minutes": 15,
@@ -28,36 +28,6 @@
    "zips": [
     "83654"
    ]
-  },
-  "2600003865": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 77.9,
-   "customer_hours_observed": 161.7,
-   "customers": 216,
-   "etr": "2026-12-15T00:00:00Z",
-   "first_seen": "2026-12-14T22:49:29Z",
-   "id": "2600003865",
-   "in_progress_first_seen": "2026-12-14T22:49:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T23:34:24Z",
-   "lat": 43.58596715,
-   "lon": -116.34039535,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 216,
-   "pending": false,
-   "places": [
-    "BOISE",
-    "MERIDIAN"
-   ],
-   "planned": false,
-   "start": "2026-12-14T22:27:50Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83642",
-    "83709"
-   ]
   }
  },
  "logged_recent": {
@@ -72,7 +42,6 @@
   "2600003126": "2026-12-10T20:49:25Z",
   "2600003381": "2026-12-11T18:49:24Z",
   "2600003420": "2026-12-08T02:49:24Z",
-  "2600003423": "2026-12-07T23:49:23Z",
   "2600003426": "2026-12-08T00:49:22Z",
   "2600003448": "2026-12-08T16:04:24Z",
   "2600003456": "2026-12-08T17:19:23Z",
@@ -121,6 +90,7 @@
   "2600003825": "2026-12-14T17:49:24Z",
   "2600003828": "2026-12-14T18:19:23Z",
   "2600003848": "2026-12-14T20:34:25Z",
-  "2600003854": "2026-12-14T23:14:44Z"
+  "2600003854": "2026-12-14T23:14:44Z",
+  "2600003865": "2026-12-14T23:49:29Z"
  }
 }
