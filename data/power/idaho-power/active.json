@@ -4,14 +4,14 @@
   "2600003069": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 9.7,
-   "customer_hours_observed": 105.00972222222222,
+   "customer_hours_observed": 113.75,
    "customers": 35,
    "etr": "2026-12-15T20:00:00Z",
    "first_seen": "2026-12-15T16:19:24Z",
    "id": "2600003069",
    "in_progress_first_seen": "2026-12-15T16:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-15T19:19:25Z",
+   "last_seen": "2026-12-15T19:34:24Z",
    "lat": 43.64373931,
    "lon": -116.31796619,
    "max_gap_minutes": 15,
@@ -29,45 +29,47 @@
     "83713"
    ]
   },
-  "2600003911": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 19.6,
-   "customer_hours_observed": 3.75,
+  "2600003138": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 4.4,
+   "customer_hours_observed": 0.0,
    "customers": 15,
-   "etr": "2026-12-15T19:30:00Z",
-   "first_seen": "2026-12-15T19:04:25Z",
-   "id": "2600003911",
-   "in_progress_first_seen": "2026-12-15T19:04:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T19:19:25Z",
-   "lat": 42.42623341,
-   "lon": -114.5751814,
-   "max_gap_minutes": 15,
+   "etr": "2026-12-15T23:00:00Z",
+   "first_seen": "2026-12-15T19:34:24Z",
+   "id": "2600003138",
+   "in_progress_first_seen": "2026-12-15T19:34:24Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-15T19:34:24Z",
+   "lat": 43.59480089,
+   "lon": -117.0301375,
+   "max_gap_minutes": 0,
    "opened_pending": false,
    "peak_customers": 15,
    "pending": false,
    "places": [
-    "TWIN FALLS"
+    "ADRIAN",
+    "HOMEDALE"
    ],
-   "planned": false,
-   "start": "2026-12-15T17:45:52Z",
+   "planned": true,
+   "start": "2026-12-15T19:16:48Z",
    "start_basis": "reported",
    "status": "On-site",
    "zips": [
-    "83301"
+    "83628",
+    "97901"
    ]
   },
   "2600003917": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 8.5,
-   "customer_hours_observed": 9.494722222222222,
+   "customer_hours_observed": 14.239444444444445,
    "customers": 19,
    "etr": "2026-12-15T21:30:00Z",
    "first_seen": "2026-12-15T18:49:26Z",
    "id": "2600003917",
    "in_progress_first_seen": "2026-12-15T18:49:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T19:19:25Z",
+   "last_seen": "2026-12-15T19:34:24Z",
    "lat": 42.53629848,
    "lon": -114.90131662,
    "max_gap_minutes": 15,
@@ -81,7 +83,7 @@
    "planned": false,
    "start": "2026-12-15T18:22:44Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83316",
     "83321"
@@ -150,6 +152,7 @@
   "2600003886": "2026-12-15T12:04:29Z",
   "2600003890": "2026-12-15T18:19:31Z",
   "2600003908": "2026-12-15T18:34:24Z",
+  "2600003911": "2026-12-15T19:34:24Z",
   "2600003913": "2026-12-15T19:19:25Z"
  }
 }
