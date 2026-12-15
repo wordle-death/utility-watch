@@ -4,14 +4,14 @@
   "2600003069": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 9.7,
-   "customer_hours_observed": 96.25972222222222,
+   "customer_hours_observed": 105.00972222222222,
    "customers": 35,
    "etr": "2026-12-15T20:00:00Z",
    "first_seen": "2026-12-15T16:19:24Z",
    "id": "2600003069",
    "in_progress_first_seen": "2026-12-15T16:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-15T19:04:25Z",
+   "last_seen": "2026-12-15T19:19:25Z",
    "lat": 43.64373931,
    "lon": -116.31796619,
    "max_gap_minutes": 15,
@@ -32,17 +32,17 @@
   "2600003911": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 19.6,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 3.75,
    "customers": 15,
    "etr": "2026-12-15T19:30:00Z",
    "first_seen": "2026-12-15T19:04:25Z",
    "id": "2600003911",
    "in_progress_first_seen": "2026-12-15T19:04:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T19:04:25Z",
+   "last_seen": "2026-12-15T19:19:25Z",
    "lat": 42.42623341,
    "lon": -114.5751814,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 15,
    "pending": false,
@@ -57,49 +57,17 @@
     "83301"
    ]
   },
-  "2600003913": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 4.9,
-   "customer_hours_observed": 24.0,
-   "customers": 24,
-   "etr": "2026-12-15T21:00:00Z",
-   "first_seen": "2026-12-15T18:04:25Z",
-   "id": "2600003913",
-   "in_progress_first_seen": "2026-12-15T18:04:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T19:04:25Z",
-   "lat": 42.85167977,
-   "lon": -113.75832465,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 24,
-   "pending": false,
-   "places": [
-    "DIETRICH",
-    "RICHFIELD",
-    "RUPERT"
-   ],
-   "planned": false,
-   "start": "2026-12-15T17:52:04Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83324",
-    "83349",
-    "83350"
-   ]
-  },
   "2600003917": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 8.5,
-   "customer_hours_observed": 4.744722222222222,
+   "customer_hours_observed": 9.494722222222222,
    "customers": 19,
    "etr": "2026-12-15T21:30:00Z",
    "first_seen": "2026-12-15T18:49:26Z",
    "id": "2600003917",
    "in_progress_first_seen": "2026-12-15T18:49:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T19:04:25Z",
+   "last_seen": "2026-12-15T19:19:25Z",
    "lat": 42.53629848,
    "lon": -114.90131662,
    "max_gap_minutes": 15,
@@ -113,7 +81,7 @@
    "planned": false,
    "start": "2026-12-15T18:22:44Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83316",
     "83321"
@@ -132,7 +100,6 @@
   "2600003137": "2026-12-15T09:04:26Z",
   "2600003381": "2026-12-11T18:49:24Z",
   "2600003461": "2026-12-08T20:04:24Z",
-  "2600003472": "2026-12-08T19:19:24Z",
   "2600003487": "2026-12-09T11:49:24Z",
   "2600003489": "2026-12-09T03:49:23Z",
   "2600003492": "2026-12-08T23:04:23Z",
@@ -182,6 +149,7 @@
   "2600003875": "2026-12-15T02:04:23Z",
   "2600003886": "2026-12-15T12:04:29Z",
   "2600003890": "2026-12-15T18:19:31Z",
-  "2600003908": "2026-12-15T18:34:24Z"
+  "2600003908": "2026-12-15T18:34:24Z",
+  "2600003913": "2026-12-15T19:19:25Z"
  }
 }
