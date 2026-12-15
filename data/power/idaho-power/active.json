@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003849": {
-   "cause": "Third-Party Damage",
-   "customer_hours_before_first_seen": 554.0,
-   "customer_hours_observed": 78.76666666666667,
-   "customers": 136,
-   "etr": "2026-12-15T00:00:00Z",
-   "first_seen": "2026-12-14T23:14:44Z",
-   "id": "2600003849",
-   "in_progress_first_seen": "2026-12-14T23:14:44Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-14T23:49:29Z",
-   "lat": 45.01508714,
-   "lon": -116.29805802,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 136,
-   "pending": false,
-   "places": [
-    "NEW MEADOWS"
-   ],
-   "planned": false,
-   "start": "2026-12-14T19:10:18Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83654"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002908": "2026-12-08T08:34:24Z",
   "2600002949": "2026-12-09T01:19:23Z",
@@ -90,6 +61,7 @@
   "2600003825": "2026-12-14T17:49:24Z",
   "2600003828": "2026-12-14T18:19:23Z",
   "2600003848": "2026-12-14T20:34:25Z",
+  "2600003849": "2026-12-15T00:04:23Z",
   "2600003854": "2026-12-14T23:14:44Z",
   "2600003865": "2026-12-14T23:49:29Z"
  }
