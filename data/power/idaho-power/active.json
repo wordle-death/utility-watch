@@ -1,47 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003138": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 4.4,
-   "customer_hours_observed": 26.25,
-   "customers": 15,
-   "etr": "2026-12-15T23:00:00Z",
-   "first_seen": "2026-12-15T19:34:24Z",
-   "id": "2600003138",
-   "in_progress_first_seen": "2026-12-15T19:34:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-15T21:19:24Z",
-   "lat": 43.59480089,
-   "lon": -117.0301375,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 15,
-   "pending": false,
-   "places": [
-    "ADRIAN",
-    "HOMEDALE"
-   ],
-   "planned": true,
-   "start": "2026-12-15T19:16:48Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83628",
-    "97901"
-   ]
-  },
   "2600003923": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 47.6,
-   "customer_hours_observed": 6.735,
+   "customer_hours_observed": 13.485,
    "customers": 27,
    "etr": "2026-12-15T22:30:00Z",
    "first_seen": "2026-12-15T21:04:26Z",
    "id": "2600003923",
    "in_progress_first_seen": "2026-12-15T21:04:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T21:19:24Z",
+   "last_seen": "2026-12-15T21:34:24Z",
    "lat": 42.67730105,
    "lon": -114.30433026,
    "max_gap_minutes": 15,
@@ -70,6 +40,7 @@
   "2600003070": "2026-12-09T20:49:26Z",
   "2600003126": "2026-12-10T20:49:25Z",
   "2600003137": "2026-12-15T09:04:26Z",
+  "2600003138": "2026-12-15T21:34:24Z",
   "2600003381": "2026-12-11T18:49:24Z",
   "2600003487": "2026-12-09T11:49:24Z",
   "2600003489": "2026-12-09T03:49:23Z",
