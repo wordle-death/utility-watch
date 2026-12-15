@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261226784": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
+   "customers": 6,
+   "etr": null,
+   "first_seen": "2026-12-15T06:49:31Z",
+   "id": "261226784",
+   "in_progress_first_seen": "2026-12-15T06:49:31Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-15T06:49:31Z",
+   "lat": 33.606548178903495,
+   "lon": -111.7148194213685,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 6,
+   "pending": false,
+   "places": [
+    "N 136TH  ST TO N BEELINE  HWY AND E JOMAX  RD TO E SHEA  BLVD"
+   ],
+   "planned": true,
+   "start": "2026-12-15T06:47:51Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261225695": "2026-12-08T15:04:29Z",
   "261225696": "2026-12-08T09:49:23Z",
