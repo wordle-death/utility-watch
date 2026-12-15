@@ -4,14 +4,14 @@
   "2600003069": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 9.7,
-   "customer_hours_observed": 113.75,
+   "customer_hours_observed": 122.5,
    "customers": 35,
    "etr": "2026-12-15T20:00:00Z",
    "first_seen": "2026-12-15T16:19:24Z",
    "id": "2600003069",
    "in_progress_first_seen": "2026-12-15T16:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-15T19:34:24Z",
+   "last_seen": "2026-12-15T19:49:24Z",
    "lat": 43.64373931,
    "lon": -116.31796619,
    "max_gap_minutes": 15,
@@ -32,17 +32,17 @@
   "2600003138": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.4,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 3.75,
    "customers": 15,
    "etr": "2026-12-15T23:00:00Z",
    "first_seen": "2026-12-15T19:34:24Z",
    "id": "2600003138",
    "in_progress_first_seen": "2026-12-15T19:34:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-15T19:34:24Z",
+   "last_seen": "2026-12-15T19:49:24Z",
    "lat": 43.59480089,
    "lon": -117.0301375,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 15,
    "pending": false,
@@ -59,34 +59,32 @@
     "97901"
    ]
   },
-  "2600003917": {
+  "2600003925": {
    "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 8.5,
-   "customer_hours_observed": 14.239444444444445,
-   "customers": 19,
-   "etr": "2026-12-15T21:30:00Z",
-   "first_seen": "2026-12-15T18:49:26Z",
-   "id": "2600003917",
-   "in_progress_first_seen": "2026-12-15T18:49:26Z",
+   "customer_hours_before_first_seen": 35.1,
+   "customer_hours_observed": 0.0,
+   "customers": 150,
+   "etr": "2026-12-15T23:00:00Z",
+   "first_seen": "2026-12-15T19:49:24Z",
+   "id": "2600003925",
+   "in_progress_first_seen": "2026-12-15T19:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T19:34:24Z",
-   "lat": 42.53629848,
-   "lon": -114.90131662,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-15T19:49:24Z",
+   "lat": 44.41669781,
+   "lon": -118.17746394,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 19,
+   "peak_customers": 150,
    "pending": false,
    "places": [
-    "BUHL",
-    "CASTLEFORD"
+    "UNITY"
    ],
    "planned": false,
-   "start": "2026-12-15T18:22:44Z",
+   "start": "2026-12-15T19:35:21Z",
    "start_basis": "reported",
    "status": "On-site",
    "zips": [
-    "83316",
-    "83321"
+    "97884"
    ]
   }
  },
@@ -153,6 +151,7 @@
   "2600003890": "2026-12-15T18:19:31Z",
   "2600003908": "2026-12-15T18:34:24Z",
   "2600003911": "2026-12-15T19:34:24Z",
-  "2600003913": "2026-12-15T19:19:25Z"
+  "2600003913": "2026-12-15T19:19:25Z",
+  "2600003917": "2026-12-15T19:49:24Z"
  }
 }
