@@ -1,46 +1,20 @@
 {
  "empty_streak": 0,
  "events": {
-  "261226749": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 5.9,
-   "customer_hours_observed": 47.801944444444445,
-   "customers": 9,
-   "etr": null,
-   "first_seen": "2026-12-15T00:04:23Z",
-   "id": "261226749",
-   "in_progress_first_seen": "2026-12-15T00:04:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T02:04:23Z",
-   "lat": 33.2995112118509,
-   "lon": -111.9412608723905,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 26,
-   "pending": false,
-   "places": [
-    "S KYRENE  RD TO N RURAL  RD AND W CHANDLER  BLVD TO W SANTAN  FWY"
-   ],
-   "planned": false,
-   "start": "2026-12-14T23:50:48Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261226769": {
    "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 0.7508333333333332,
    "customers": 3,
    "etr": null,
    "first_seen": "2026-12-15T02:04:23Z",
    "id": "261226769",
    "in_progress_first_seen": "2026-12-15T02:04:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T02:04:23Z",
+   "last_seen": "2026-12-15T02:19:24Z",
    "lat": 33.5398627971121,
    "lon": -112.221673561485,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 3,
    "pending": false,
@@ -193,6 +167,7 @@
   "261226699": "2026-12-15T02:04:23Z",
   "261226701": "2026-12-14T21:19:25Z",
   "261226735": "2026-12-15T00:04:23Z",
-  "261226739": "2026-12-15T00:19:33Z"
+  "261226739": "2026-12-15T00:19:33Z",
+  "261226749": "2026-12-15T02:19:24Z"
  }
 }
