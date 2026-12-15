@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261226791": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 55.2,
-   "customer_hours_observed": 1898.793333333333,
-   "customers": 8,
-   "etr": null,
-   "first_seen": "2026-12-15T11:19:26Z",
-   "id": "261226791",
-   "in_progress_first_seen": "2026-12-15T11:19:26Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T23:19:26Z",
-   "lat": 33.4814503764025,
-   "lon": -112.217439471539,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 374,
-   "pending": false,
-   "places": [
-    "N 79TH  AVE TO N 67TH  AVE AND W INDIAN SCHOOL  RD TO W MCDOWELL  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-15T11:10:35Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261226881": {
    "cause": "Power lines are down in the area. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 14.003888888888888,
+   "customer_hours_observed": 15.800555555555555,
    "customers": 7,
    "etr": null,
    "first_seen": "2026-12-15T21:19:24Z",
    "id": "261226881",
    "in_progress_first_seen": "2026-12-15T21:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T23:19:26Z",
+   "last_seen": "2026-12-15T23:34:50Z",
    "lat": 33.423341556444754,
    "lon": -111.70774827919851,
    "max_gap_minutes": 15,
@@ -55,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261225776": "2026-12-08T23:34:32Z",
   "261225809": "2026-12-09T00:19:24Z",
   "261225817": "2026-12-09T02:49:25Z",
   "261225832": "2026-12-09T11:04:24Z",
@@ -185,6 +158,7 @@
   "261226749": "2026-12-15T02:19:24Z",
   "261226769": "2026-12-15T02:49:24Z",
   "261226784": "2026-12-15T13:19:24Z",
+  "261226791": "2026-12-15T23:34:50Z",
   "261226799": "2026-12-15T14:49:28Z",
   "261226801": "2026-12-15T16:19:24Z",
   "261226803": "2026-12-15T18:34:24Z",
