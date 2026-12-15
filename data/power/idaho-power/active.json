@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003069": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 9.7,
-   "customer_hours_observed": 122.5,
-   "customers": 35,
-   "etr": "2026-12-15T20:00:00Z",
-   "first_seen": "2026-12-15T16:19:24Z",
-   "id": "2600003069",
-   "in_progress_first_seen": "2026-12-15T16:19:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-15T19:49:24Z",
-   "lat": 43.64373931,
-   "lon": -116.31796619,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 35,
-   "pending": false,
-   "places": [
-    "BOISE"
-   ],
-   "planned": true,
-   "start": "2026-12-15T16:02:46Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83713"
-   ]
-  },
   "2600003138": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.4,
-   "customer_hours_observed": 3.75,
+   "customer_hours_observed": 7.504166666666666,
    "customers": 15,
    "etr": "2026-12-15T23:00:00Z",
    "first_seen": "2026-12-15T19:34:24Z",
    "id": "2600003138",
    "in_progress_first_seen": "2026-12-15T19:34:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-15T19:49:24Z",
+   "last_seen": "2026-12-15T20:04:25Z",
    "lat": 43.59480089,
    "lon": -117.0301375,
    "max_gap_minutes": 15,
@@ -58,34 +30,6 @@
     "83628",
     "97901"
    ]
-  },
-  "2600003925": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 35.1,
-   "customer_hours_observed": 0.0,
-   "customers": 150,
-   "etr": "2026-12-15T23:00:00Z",
-   "first_seen": "2026-12-15T19:49:24Z",
-   "id": "2600003925",
-   "in_progress_first_seen": "2026-12-15T19:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T19:49:24Z",
-   "lat": 44.41669781,
-   "lon": -118.17746394,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 150,
-   "pending": false,
-   "places": [
-    "UNITY"
-   ],
-   "planned": false,
-   "start": "2026-12-15T19:35:21Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "97884"
-   ]
   }
  },
  "logged_recent": {
@@ -95,11 +39,11 @@
   "2600003041": "2026-12-09T23:19:33Z",
   "2600003050": "2026-12-08T20:19:23Z",
   "2600003058": "2026-12-10T22:04:24Z",
+  "2600003069": "2026-12-15T20:04:25Z",
   "2600003070": "2026-12-09T20:49:26Z",
   "2600003126": "2026-12-10T20:49:25Z",
   "2600003137": "2026-12-15T09:04:26Z",
   "2600003381": "2026-12-11T18:49:24Z",
-  "2600003461": "2026-12-08T20:04:24Z",
   "2600003487": "2026-12-09T11:49:24Z",
   "2600003489": "2026-12-09T03:49:23Z",
   "2600003492": "2026-12-08T23:04:23Z",
@@ -152,6 +96,7 @@
   "2600003908": "2026-12-15T18:34:24Z",
   "2600003911": "2026-12-15T19:34:24Z",
   "2600003913": "2026-12-15T19:19:25Z",
-  "2600003917": "2026-12-15T19:49:24Z"
+  "2600003917": "2026-12-15T19:49:24Z",
+  "2600003925": "2026-12-15T20:04:25Z"
  }
 }
