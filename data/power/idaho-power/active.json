@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003137": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 10.2,
-   "customer_hours_observed": 90.0,
-   "customers": 36,
-   "etr": "2026-12-15T10:00:00Z",
-   "first_seen": "2026-12-15T06:19:24Z",
-   "id": "2600003137",
-   "in_progress_first_seen": "2026-12-15T06:19:24Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-15T08:49:24Z",
-   "lat": 44.07826019,
-   "lon": -116.93480532,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 36,
-   "pending": false,
-   "places": [
-    "PAYETTE"
-   ],
-   "planned": true,
-   "start": "2026-12-15T06:02:21Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83661"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600002949": "2026-12-09T01:19:23Z",
   "2600003002": "2026-12-14T18:34:26Z",
@@ -39,6 +10,7 @@
   "2600003058": "2026-12-10T22:04:24Z",
   "2600003070": "2026-12-09T20:49:26Z",
   "2600003126": "2026-12-10T20:49:25Z",
+  "2600003137": "2026-12-15T09:04:26Z",
   "2600003381": "2026-12-11T18:49:24Z",
   "2600003448": "2026-12-08T16:04:24Z",
   "2600003456": "2026-12-08T17:19:23Z",
