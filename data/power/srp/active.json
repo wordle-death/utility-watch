@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261226769": {
-   "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 1.5008333333333332,
-   "customers": 3,
-   "etr": null,
-   "first_seen": "2026-12-15T02:04:23Z",
-   "id": "261226769",
-   "in_progress_first_seen": "2026-12-15T02:04:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T02:34:24Z",
-   "lat": 33.5398627971121,
-   "lon": -112.221673561485,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 3,
-   "pending": false,
-   "places": [
-    "N 79TH  AVE TO N 71ST  AVE AND W ORANGEWOOD  AVE TO W GLENDALE  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-15T01:59:20Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261225695": "2026-12-08T15:04:29Z",
   "261225696": "2026-12-08T09:49:23Z",
@@ -168,6 +141,7 @@
   "261226701": "2026-12-14T21:19:25Z",
   "261226735": "2026-12-15T00:04:23Z",
   "261226739": "2026-12-15T00:19:33Z",
-  "261226749": "2026-12-15T02:19:24Z"
+  "261226749": "2026-12-15T02:19:24Z",
+  "261226769": "2026-12-15T02:49:24Z"
  }
 }
