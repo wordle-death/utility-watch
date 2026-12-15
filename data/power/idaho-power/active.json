@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003137": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 10.2,
+   "customer_hours_observed": 0.0,
+   "customers": 36,
+   "etr": "2026-12-15T10:00:00Z",
+   "first_seen": "2026-12-15T06:19:24Z",
+   "id": "2600003137",
+   "in_progress_first_seen": "2026-12-15T06:19:24Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-15T06:19:24Z",
+   "lat": 44.07826019,
+   "lon": -116.93480532,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 36,
+   "pending": false,
+   "places": [
+    "PAYETTE"
+   ],
+   "planned": true,
+   "start": "2026-12-15T06:02:21Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83661"
+   ]
+  }
+ },
  "logged_recent": {
   "2600002908": "2026-12-08T08:34:24Z",
   "2600002949": "2026-12-09T01:19:23Z",
