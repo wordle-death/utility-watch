@@ -4,14 +4,14 @@
   "2600003069": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 9.7,
-   "customer_hours_observed": 78.75,
+   "customer_hours_observed": 87.51944444444445,
    "customers": 35,
    "etr": "2026-12-15T20:00:00Z",
    "first_seen": "2026-12-15T16:19:24Z",
    "id": "2600003069",
    "in_progress_first_seen": "2026-12-15T16:19:24Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-15T18:34:24Z",
+   "last_seen": "2026-12-15T18:49:26Z",
    "lat": 43.64373931,
    "lon": -116.31796619,
    "max_gap_minutes": 15,
@@ -29,45 +29,17 @@
     "83713"
    ]
   },
-  "2600003537": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 29.3,
-   "customer_hours_observed": 121.03444444444443,
-   "customers": 97,
-   "etr": "2026-12-15T20:00:00Z",
-   "first_seen": "2026-12-15T17:19:32Z",
-   "id": "2600003537",
-   "in_progress_first_seen": "2026-12-15T17:19:32Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-15T18:34:24Z",
-   "lat": 42.8134219,
-   "lon": -112.4080983,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 97,
-   "pending": false,
-   "places": [
-    "POCATELLO"
-   ],
-   "planned": true,
-   "start": "2026-12-15T17:01:24Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83204"
-   ]
-  },
   "2600003913": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 4.9,
-   "customer_hours_observed": 11.993333333333332,
+   "customer_hours_observed": 18.006666666666664,
    "customers": 24,
    "etr": "2026-12-15T21:00:00Z",
    "first_seen": "2026-12-15T18:04:25Z",
    "id": "2600003913",
    "in_progress_first_seen": "2026-12-15T18:04:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-15T18:34:24Z",
+   "last_seen": "2026-12-15T18:49:26Z",
    "lat": 42.85167977,
    "lon": -113.75832465,
    "max_gap_minutes": 15,
@@ -87,6 +59,36 @@
     "83324",
     "83349",
     "83350"
+   ]
+  },
+  "2600003917": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 8.5,
+   "customer_hours_observed": 0.0,
+   "customers": 19,
+   "etr": "2026-12-15T21:30:00Z",
+   "first_seen": "2026-12-15T18:49:26Z",
+   "id": "2600003917",
+   "in_progress_first_seen": "2026-12-15T18:49:26Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-15T18:49:26Z",
+   "lat": 42.53629848,
+   "lon": -114.90131662,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 19,
+   "pending": false,
+   "places": [
+    "BUHL",
+    "CASTLEFORD"
+   ],
+   "planned": false,
+   "start": "2026-12-15T18:22:44Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83316",
+    "83321"
    ]
   }
  },
@@ -109,6 +111,7 @@
   "2600003520": "2026-12-09T08:19:25Z",
   "2600003523": "2026-12-09T09:04:23Z",
   "2600003532": "2026-12-09T20:34:24Z",
+  "2600003537": "2026-12-15T18:49:26Z",
   "2600003540": "2026-12-09T17:19:25Z",
   "2600003560": "2026-12-09T19:34:24Z",
   "2600003562": "2026-12-09T21:19:23Z",
