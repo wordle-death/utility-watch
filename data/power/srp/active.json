@@ -1,36 +1,8 @@
 {
  "empty_streak": 0,
- "events": {
-  "261226964": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 5.5,
-   "customer_hours_observed": 256.485,
-   "customers": 54,
-   "etr": null,
-   "first_seen": "2026-12-16T14:49:26Z",
-   "id": "261226964",
-   "in_progress_first_seen": "2026-12-16T14:49:26Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-16T19:34:25Z",
-   "lat": 33.41129736497705,
-   "lon": -111.652252297464,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 54,
-   "pending": false,
-   "places": [
-    "S 80TH  ST TO N 88TH  ST AND E UNIVERSITY  DR TO E PUEBLO  AVE"
-   ],
-   "planned": true,
-   "start": "2026-12-16T14:43:18Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261225852": "2026-12-10T02:19:26Z",
-  "261225857": "2026-12-09T19:49:25Z",
   "261225861": "2026-12-09T21:19:23Z",
   "261225867": "2026-12-09T21:49:32Z",
   "261225890": "2026-12-09T21:34:24Z",
@@ -170,6 +142,7 @@
   "261226955": "2026-12-16T17:34:24Z",
   "261226957": "2026-12-16T14:49:26Z",
   "261226960": "2026-12-16T17:49:30Z",
+  "261226964": "2026-12-16T19:49:33Z",
   "261226977": "2026-12-16T16:34:37Z",
   "261226981": "2026-12-16T17:19:25Z",
   "261226984": "2026-12-16T19:04:26Z",
