@@ -4,14 +4,14 @@
   "261226938": {
    "cause": "A transformer has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 7.500555555555556,
+   "customer_hours_observed": 8.010555555555555,
    "customers": 2,
    "etr": null,
    "first_seen": "2026-12-16T08:19:26Z",
    "id": "261226938",
    "in_progress_first_seen": "2026-12-16T08:19:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T12:04:27Z",
+   "last_seen": "2026-12-16T12:19:45Z",
    "lat": 33.44691203894806,
    "lon": -111.631031303808,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": false,
    "start": "2026-12-16T08:08:12Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261226946": {
-   "cause": "A transformer has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 7.991111111111111,
-   "customers": 8,
-   "etr": null,
-   "first_seen": "2026-12-16T11:04:31Z",
-   "id": "261226946",
-   "in_progress_first_seen": "2026-12-16T11:04:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T12:04:27Z",
-   "lat": 33.447820842606404,
-   "lon": -111.63053090254499,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 8,
-   "pending": false,
-   "places": [
-    "N ELLSWORTH  RD TO N 96TH  ST AND E MCKELLIPS  RD TO E MCLELLAN  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-16T11:01:58Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -202,6 +176,7 @@
   "261226852": "2026-12-15T19:19:25Z",
   "261226881": "2026-12-16T01:19:24Z",
   "261226883": "2026-12-15T22:04:25Z",
-  "261226915": "2026-12-16T02:49:24Z"
+  "261226915": "2026-12-16T02:49:24Z",
+  "261226946": "2026-12-16T12:19:45Z"
  }
 }
