@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261226915": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 5.995555555555556,
-   "customers": 4,
-   "etr": null,
-   "first_seen": "2026-12-16T01:04:28Z",
-   "id": "261226915",
-   "in_progress_first_seen": "2026-12-16T01:04:28Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-16T02:34:24Z",
-   "lat": 33.2971580942213,
-   "lon": -111.956927974652,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 4,
-   "pending": false,
-   "places": [
-    "S 56TH  ST TO S KYRENE  RD AND W CHANDLER  BLVD TO W SANTAN  FWY"
-   ],
-   "planned": true,
-   "start": "2026-12-16T01:01:55Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261225817": "2026-12-09T02:49:25Z",
   "261225832": "2026-12-09T11:04:24Z",
@@ -177,6 +150,7 @@
   "261226848": "2026-12-15T18:19:31Z",
   "261226852": "2026-12-15T19:19:25Z",
   "261226881": "2026-12-16T01:19:24Z",
-  "261226883": "2026-12-15T22:04:25Z"
+  "261226883": "2026-12-15T22:04:25Z",
+  "261226915": "2026-12-16T02:49:24Z"
  }
 }
