@@ -4,14 +4,14 @@
   "2600004008": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 3.8,
-   "customer_hours_observed": 72.49166666666667,
+   "customer_hours_observed": 75.01111111111112,
    "customers": 10,
    "etr": "2026-12-17T00:00:00Z",
    "first_seen": "2026-12-16T15:34:28Z",
    "id": "2600004008",
    "in_progress_first_seen": "2026-12-16T15:34:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T22:49:25Z",
+   "last_seen": "2026-12-16T23:04:32Z",
    "lat": 44.60260827,
    "lon": -116.14539034,
    "max_gap_minutes": 15,
@@ -27,34 +27,6 @@
    "status": "On-site",
    "zips": [
     "83611"
-   ]
-  },
-  "2600004040": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 19.99722222222222,
-   "customers": 10,
-   "etr": "2026-12-16T22:30:00Z",
-   "first_seen": "2026-12-16T20:49:26Z",
-   "id": "2600004040",
-   "in_progress_first_seen": "2026-12-16T20:49:26Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T22:49:25Z",
-   "lat": 43.57371742,
-   "lon": -116.34616283,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 10,
-   "pending": false,
-   "places": [
-    "MERIDIAN"
-   ],
-   "planned": false,
-   "start": "2026-12-16T20:30:31Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83642"
    ]
   }
  },
@@ -129,6 +101,7 @@
   "2600004000": "2026-12-16T11:49:25Z",
   "2600004007": "2026-12-16T21:19:24Z",
   "2600004009": "2026-12-16T16:19:27Z",
-  "2600004027": "2026-12-16T21:04:47Z"
+  "2600004027": "2026-12-16T21:04:47Z",
+  "2600004040": "2026-12-16T23:04:32Z"
  }
 }
