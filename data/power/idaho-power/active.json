@@ -1,31 +1,31 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003997": {
+  "2600004000": {
    "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 6.2,
-   "customer_hours_observed": 37.491666666666674,
-   "customers": 15,
-   "etr": "2026-12-16T11:00:00Z",
-   "first_seen": "2026-12-16T08:19:26Z",
-   "id": "2600003997",
-   "in_progress_first_seen": "2026-12-16T08:19:26Z",
+   "customer_hours_before_first_seen": 3.0,
+   "customer_hours_observed": 0.0,
+   "customers": 14,
+   "etr": "2026-12-16T14:00:00Z",
+   "first_seen": "2026-12-16T11:04:31Z",
+   "id": "2600004000",
+   "in_progress_first_seen": "2026-12-16T11:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T10:49:24Z",
-   "lat": 42.5067265,
-   "lon": -114.17159123,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-16T11:04:31Z",
+   "lat": 42.50616038,
+   "lon": -114.17179399,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 15,
+   "peak_customers": 14,
    "pending": false,
    "places": [
     "HANSEN",
     "MURTAUGH"
    ],
    "planned": false,
-   "start": "2026-12-16T07:54:28Z",
+   "start": "2026-12-16T10:51:30Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "Pending",
    "zips": [
     "83334",
     "83344"
@@ -102,6 +102,7 @@
   "2600003975": "2026-12-15T23:49:24Z",
   "2600003979": "2026-12-16T03:19:23Z",
   "2600003980": "2026-12-16T04:49:23Z",
-  "2600003983": "2026-12-16T01:19:24Z"
+  "2600003983": "2026-12-16T01:19:24Z",
+  "2600003997": "2026-12-16T11:04:31Z"
  }
 }
