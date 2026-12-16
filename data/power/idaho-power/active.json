@@ -4,14 +4,14 @@
   "2600003950": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 439.1,
-   "customer_hours_observed": 718.9402777777781,
+   "customer_hours_observed": 722.186666666667,
    "customers": 13,
    "etr": "2026-12-16T05:00:00Z",
    "first_seen": "2026-12-15T22:19:25Z",
    "id": "2600003950",
    "in_progress_first_seen": "2026-12-15T22:19:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T04:34:24Z",
+   "last_seen": "2026-12-16T04:49:23Z",
    "lat": 43.5786333,
    "lon": -116.35035853,
    "max_gap_minutes": 30,
@@ -27,34 +27,6 @@
    "status": "On-site",
    "zips": [
     "83642"
-   ]
-  },
-  "2600003980": {
-   "cause": "Third-Party Damage",
-   "customer_hours_before_first_seen": 301.0,
-   "customer_hours_observed": 6248.791666666666,
-   "customers": 187,
-   "etr": "2026-12-16T04:00:00Z",
-   "first_seen": "2026-12-15T23:49:24Z",
-   "id": "2600003980",
-   "in_progress_first_seen": "2026-12-15T23:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T04:34:24Z",
-   "lat": 42.81609133,
-   "lon": -114.88314649,
-   "max_gap_minutes": 30,
-   "opened_pending": false,
-   "peak_customers": 1426,
-   "pending": false,
-   "places": [
-    "HAGERMAN"
-   ],
-   "planned": false,
-   "start": "2026-12-15T23:36:44Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83332"
    ]
   }
  },
@@ -128,6 +100,7 @@
   "2600003965": "2026-12-16T01:04:28Z",
   "2600003975": "2026-12-15T23:49:24Z",
   "2600003979": "2026-12-16T03:19:23Z",
+  "2600003980": "2026-12-16T04:49:23Z",
   "2600003983": "2026-12-16T01:19:24Z"
  }
 }
