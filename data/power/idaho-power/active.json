@@ -4,14 +4,14 @@
   "2600004007": {
    "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 101.7,
-   "customer_hours_observed": 450.18305555555554,
+   "customer_hours_observed": 488.7258333333333,
    "customers": 154,
    "etr": "2026-12-16T19:00:00Z",
    "first_seen": "2026-12-16T15:04:25Z",
    "id": "2600004007",
    "in_progress_first_seen": "2026-12-16T15:04:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T16:04:26Z",
+   "last_seen": "2026-12-16T16:19:27Z",
    "lat": 43.51207773,
    "lon": -116.43919562,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600004008": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 3.8,
-   "customer_hours_observed": 4.9944444444444445,
+   "customer_hours_observed": 7.497222222222222,
    "customers": 10,
    "etr": "2026-12-16T19:00:00Z",
    "first_seen": "2026-12-16T15:34:28Z",
    "id": "2600004008",
    "in_progress_first_seen": "2026-12-16T15:34:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T16:04:26Z",
+   "last_seen": "2026-12-16T16:19:27Z",
    "lat": 44.60260827,
    "lon": -116.14539034,
    "max_gap_minutes": 15,
@@ -55,34 +55,6 @@
    "status": "On-site",
    "zips": [
     "83611"
-   ]
-  },
-  "2600004009": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 5.4,
-   "customer_hours_observed": 3.257222222222222,
-   "customers": 13,
-   "etr": "2026-12-16T16:00:00Z",
-   "first_seen": "2026-12-16T15:49:24Z",
-   "id": "2600004009",
-   "in_progress_first_seen": "2026-12-16T15:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T16:04:26Z",
-   "lat": 43.5199541,
-   "lon": -114.31612945,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 13,
-   "pending": false,
-   "places": [
-    "HAILEY"
-   ],
-   "planned": false,
-   "start": "2026-12-16T15:24:38Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83333"
    ]
   }
  },
@@ -157,6 +129,7 @@
   "2600003980": "2026-12-16T04:49:23Z",
   "2600003983": "2026-12-16T01:19:24Z",
   "2600003997": "2026-12-16T11:04:31Z",
-  "2600004000": "2026-12-16T11:49:25Z"
+  "2600004000": "2026-12-16T11:49:25Z",
+  "2600004009": "2026-12-16T16:19:27Z"
  }
 }
