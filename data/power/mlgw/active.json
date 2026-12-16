@@ -4,14 +4,14 @@
   "1548666": {
    "cause": null,
    "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 9.500277777777779,
+   "customer_hours_observed": 9.750833333333334,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-15T21:19:24Z",
    "id": "1548666",
    "in_progress_first_seen": "2026-12-15T21:19:24Z",
    "kind": null,
-   "last_seen": "2026-12-16T06:49:25Z",
+   "last_seen": "2026-12-16T07:04:27Z",
    "lat": 35.0992,
    "lon": -89.87364,
    "max_gap_minutes": 15,
@@ -28,14 +28,14 @@
   "1548693": {
    "cause": null,
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.7502777777777778,
+   "customer_hours_observed": 1.0008333333333335,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-16T06:04:24Z",
    "id": "1548693",
    "in_progress_first_seen": "2026-12-16T06:04:24Z",
    "kind": null,
-   "last_seen": "2026-12-16T06:49:25Z",
+   "last_seen": "2026-12-16T07:04:27Z",
    "lat": 35.12618,
    "lon": -90.0622,
    "max_gap_minutes": 15,
@@ -48,34 +48,9 @@
    "start_basis": "reported",
    "status": "Customer Svc is working this single customer outage",
    "zips": []
-  },
-  "1548694": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.7,
-   "customer_hours_observed": 1.5008333333333332,
-   "customers": 3,
-   "etr": null,
-   "first_seen": "2026-12-16T06:19:24Z",
-   "id": "1548694",
-   "in_progress_first_seen": "2026-12-16T06:19:24Z",
-   "kind": null,
-   "last_seen": "2026-12-16T06:49:25Z",
-   "lat": 35.23646,
-   "lon": -90.00524,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 3,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-16T06:06:17Z",
-   "start_basis": "reported",
-   "status": "A crew is currently working on the problem",
-   "zips": []
   }
  },
  "logged_recent": {
-  "1547951": "2026-12-09T06:49:27Z",
   "1547973": "2026-12-09T07:34:33Z",
   "1547979": "2026-12-09T07:34:33Z",
   "1547980": "2026-12-09T07:19:23Z",
@@ -530,6 +505,7 @@
   "1548689": "2026-12-16T05:49:24Z",
   "1548690": "2026-12-16T05:34:25Z",
   "1548691": "2026-12-16T06:49:25Z",
-  "1548692": "2026-12-16T06:04:24Z"
+  "1548692": "2026-12-16T06:04:24Z",
+  "1548694": "2026-12-16T07:04:27Z"
  }
 }
