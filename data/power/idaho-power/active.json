@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003176": {
-   "cause": "Equipment Upgrade",
-   "customer_hours_before_first_seen": 340.3,
-   "customer_hours_observed": 2682.027777777778,
-   "customers": 347,
-   "etr": "2026-12-17T23:00:00Z",
-   "first_seen": "2026-12-17T18:34:29Z",
-   "id": "2600003176",
-   "in_progress_first_seen": "2026-12-17T18:34:29Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-17T22:19:29Z",
-   "lat": 44.3702668,
-   "lon": -116.00421959,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 772,
-   "pending": false,
-   "places": [
-    "CASCADE"
-   ],
-   "planned": true,
-   "start": "2026-12-17T18:08:02Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83611"
-   ]
-  },
   "2600004092": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 14.1,
-   "customer_hours_observed": 77.0488888888889,
+   "customer_hours_observed": 88.06111111111112,
    "customers": 44,
    "etr": "2026-12-17T23:30:00Z",
    "first_seen": "2026-12-17T20:34:25Z",
    "id": "2600004092",
    "in_progress_first_seen": "2026-12-17T20:34:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-17T22:19:29Z",
+   "last_seen": "2026-12-17T22:34:30Z",
    "lat": 43.73969575,
    "lon": -116.36869998,
    "max_gap_minutes": 15,
@@ -67,6 +39,7 @@
   "2600003069": "2026-12-15T20:04:25Z",
   "2600003137": "2026-12-15T09:04:26Z",
   "2600003138": "2026-12-15T21:34:24Z",
+  "2600003176": "2026-12-17T22:34:30Z",
   "2600003381": "2026-12-11T18:49:24Z",
   "2600003410": "2026-12-17T11:19:33Z",
   "2600003452": "2026-12-16T22:19:24Z",
