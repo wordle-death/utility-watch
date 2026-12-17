@@ -4,14 +4,14 @@
   "2600003014": {
    "cause": "Line Maintenance",
    "customer_hours_before_first_seen": 16.3,
-   "customer_hours_observed": 35.97777777777778,
+   "customer_hours_observed": 39.740277777777784,
    "customers": 15,
    "etr": "2026-12-17T21:00:00Z",
    "first_seen": "2026-12-17T16:19:39Z",
    "id": "2600003014",
    "in_progress_first_seen": "2026-12-17T16:19:39Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-17T17:49:25Z",
+   "last_seen": "2026-12-17T18:04:28Z",
    "lat": 43.58513464,
    "lon": -116.17158644,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600003685": {
    "cause": "Equipment Upgrade",
    "customer_hours_before_first_seen": 8.9,
-   "customer_hours_observed": 13.79,
+   "customer_hours_observed": 20.813333333333333,
    "customers": 28,
    "etr": "2026-12-17T23:00:00Z",
    "first_seen": "2026-12-17T17:19:52Z",
    "id": "2600003685",
    "in_progress_first_seen": "2026-12-17T17:19:52Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-17T17:49:25Z",
+   "last_seen": "2026-12-17T18:04:28Z",
    "lat": 43.91569733,
    "lon": -118.1635381,
    "max_gap_minutes": 15,
@@ -62,14 +62,14 @@
   "2600004067": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 46.73777777777779,
+   "customer_hours_observed": 49.49694444444445,
    "customers": 11,
    "etr": "2026-12-17T19:30:00Z",
    "first_seen": "2026-12-17T13:34:29Z",
    "id": "2600004067",
    "in_progress_first_seen": "2026-12-17T13:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-17T17:49:25Z",
+   "last_seen": "2026-12-17T18:04:28Z",
    "lat": 43.61943337,
    "lon": -116.26212567,
    "max_gap_minutes": 15,
@@ -85,6 +85,34 @@
    "status": "On-site",
    "zips": [
     "83704"
+   ]
+  },
+  "2600004078": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 26.2,
+   "customer_hours_observed": 0.0,
+   "customers": 39,
+   "etr": "2026-12-17T18:00:00Z",
+   "first_seen": "2026-12-17T18:04:28Z",
+   "id": "2600004078",
+   "in_progress_first_seen": "2026-12-17T18:04:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-17T18:04:28Z",
+   "lat": 43.62424261,
+   "lon": -116.20318911,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 39,
+   "pending": false,
+   "places": [
+    "BOISE"
+   ],
+   "planned": false,
+   "start": "2026-12-17T17:24:13Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83702"
    ]
   }
  },
