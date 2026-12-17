@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600003410": {
-   "cause": "Underground Cable Replacement",
-   "customer_hours_before_first_seen": 6.5,
-   "customer_hours_observed": 105.05000000000001,
-   "customers": 20,
-   "etr": "2026-12-17T11:00:00Z",
-   "first_seen": "2026-12-17T05:49:23Z",
-   "id": "2600003410",
-   "in_progress_first_seen": "2026-12-17T05:49:23Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-17T11:04:32Z",
-   "lat": 43.64289438,
-   "lon": -116.26415881,
-   "max_gap_minutes": 16,
-   "opened_pending": false,
-   "peak_customers": 20,
-   "pending": false,
-   "places": [
-    "GARDEN CITY"
-   ],
-   "planned": true,
-   "start": "2026-12-17T05:29:47Z",
-   "start_basis": "reported",
-   "status": "Assigned",
-   "zips": [
-    "83714"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003002": "2026-12-14T18:34:26Z",
   "2600003011": "2026-12-15T23:49:24Z",
@@ -41,6 +12,7 @@
   "2600003137": "2026-12-15T09:04:26Z",
   "2600003138": "2026-12-15T21:34:24Z",
   "2600003381": "2026-12-11T18:49:24Z",
+  "2600003410": "2026-12-17T11:19:33Z",
   "2600003452": "2026-12-16T22:19:24Z",
   "2600003533": "2026-12-16T19:04:26Z",
   "2600003537": "2026-12-15T18:49:26Z",
