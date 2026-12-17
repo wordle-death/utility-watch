@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227035": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 18.99944444444445,
-   "customers": 2,
-   "etr": null,
-   "first_seen": "2026-12-16T22:34:25Z",
-   "id": "261227035",
-   "in_progress_first_seen": "2026-12-16T22:34:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-17T08:04:24Z",
-   "lat": 33.432058989176696,
-   "lon": -111.75463694879451,
-   "max_gap_minutes": 16,
-   "opened_pending": false,
-   "peak_customers": 2,
-   "pending": false,
-   "places": [
-    "N 32ND  ST TO N 40TH  ST AND E BROWN  RD TO E ADOBE  ST"
-   ],
-   "planned": false,
-   "start": "2026-12-16T22:33:32Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226080": "2026-12-10T09:49:24Z",
   "261226084": "2026-12-10T12:34:24Z",
@@ -163,6 +136,7 @@
   "261226981": "2026-12-16T17:19:25Z",
   "261226984": "2026-12-16T19:04:26Z",
   "261226996": "2026-12-16T18:47:29Z",
+  "261227035": "2026-12-17T08:19:24Z",
   "261227070": "2026-12-17T07:49:54Z",
   "261227071": "2026-12-17T07:49:54Z",
   "261227073": "2026-12-17T07:49:54Z"
