@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600004051": {
-   "cause": "Not Found",
-   "customer_hours_before_first_seen": 24.2,
-   "customer_hours_observed": 27.668055555555554,
-   "customers": 55,
-   "etr": "2026-12-17T00:00:00Z",
-   "first_seen": "2026-12-16T23:19:31Z",
-   "id": "2600004051",
-   "in_progress_first_seen": "2026-12-16T23:19:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-16T23:49:42Z",
-   "lat": 43.6634693,
-   "lon": -116.68982396,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 55,
-   "pending": false,
-   "places": [
-    "CALDWELL"
-   ],
-   "planned": false,
-   "start": "2026-12-16T22:53:04Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83605"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003002": "2026-12-14T18:34:26Z",
   "2600003011": "2026-12-15T23:49:24Z",
@@ -102,6 +73,7 @@
   "2600004008": "2026-12-16T23:49:42Z",
   "2600004009": "2026-12-16T16:19:27Z",
   "2600004027": "2026-12-16T21:04:47Z",
-  "2600004040": "2026-12-16T23:04:32Z"
+  "2600004040": "2026-12-16T23:04:32Z",
+  "2600004051": "2026-12-17T00:04:25Z"
  }
 }
