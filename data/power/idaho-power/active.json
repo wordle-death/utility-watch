@@ -4,14 +4,14 @@
   "2600003803": {
    "cause": "Equipment Upgrade",
    "customer_hours_before_first_seen": 5.2,
-   "customer_hours_observed": 12.992777777777778,
+   "customer_hours_observed": 16.23916666666667,
    "customers": 13,
    "etr": "2026-12-18T21:00:00Z",
    "first_seen": "2026-12-18T17:34:31Z",
    "id": "2600003803",
    "in_progress_first_seen": "2026-12-18T17:34:31Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-18T18:34:29Z",
+   "last_seen": "2026-12-18T18:49:28Z",
    "lat": 43.22272491,
    "lon": -115.77736041,
    "max_gap_minutes": 15,
@@ -28,34 +28,6 @@
    "zips": [
     "83647"
    ]
-  },
-  "2600003824": {
-   "cause": "Line Maintenance",
-   "customer_hours_before_first_seen": 15.6,
-   "customer_hours_observed": 121.46999999999998,
-   "customers": 54,
-   "etr": "2026-12-18T20:00:00Z",
-   "first_seen": "2026-12-18T16:19:31Z",
-   "id": "2600003824",
-   "in_progress_first_seen": "2026-12-18T16:19:31Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-18T18:34:29Z",
-   "lat": 42.64123098,
-   "lon": -113.03075103,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 54,
-   "pending": false,
-   "places": [
-    "AMERICAN FALLS"
-   ],
-   "planned": true,
-   "start": "2026-12-18T16:02:13Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83211"
-   ]
   }
  },
  "logged_recent": {
@@ -68,7 +40,6 @@
   "2600003137": "2026-12-15T09:04:26Z",
   "2600003138": "2026-12-15T21:34:24Z",
   "2600003176": "2026-12-17T22:34:30Z",
-  "2600003381": "2026-12-11T18:49:24Z",
   "2600003410": "2026-12-17T11:19:33Z",
   "2600003452": "2026-12-16T22:19:24Z",
   "2600003533": "2026-12-16T19:04:26Z",
@@ -92,6 +63,7 @@
   "2600003797": "2026-12-14T15:34:32Z",
   "2600003800": "2026-12-14T18:19:23Z",
   "2600003813": "2026-12-14T15:34:32Z",
+  "2600003824": "2026-12-18T18:49:28Z",
   "2600003825": "2026-12-14T17:49:24Z",
   "2600003828": "2026-12-14T18:19:23Z",
   "2600003848": "2026-12-14T20:34:25Z",
