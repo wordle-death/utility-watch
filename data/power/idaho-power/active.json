@@ -4,14 +4,14 @@
   "2600004154": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 10.1,
-   "customer_hours_observed": 7.5,
+   "customer_hours_observed": 11.2375,
    "customers": 15,
    "etr": "2026-12-18T23:00:00Z",
    "first_seen": "2026-12-18T21:34:30Z",
    "id": "2600004154",
    "in_progress_first_seen": "2026-12-18T21:34:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T22:04:30Z",
+   "last_seen": "2026-12-18T22:19:27Z",
    "lat": 43.58478197,
    "lon": -116.7471563,
    "max_gap_minutes": 15,
@@ -27,6 +27,34 @@
    "status": "Pending",
    "zips": [
     "83607"
+   ]
+  },
+  "2600004159": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 9.0,
+   "customer_hours_observed": 0.0,
+   "customers": 22,
+   "etr": "2026-12-19T01:30:00Z",
+   "first_seen": "2026-12-18T22:19:27Z",
+   "id": "2600004159",
+   "in_progress_first_seen": "2026-12-18T22:19:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-18T22:19:27Z",
+   "lat": 42.826368,
+   "lon": -114.84355676,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 22,
+   "pending": false,
+   "places": [
+    "HAGERMAN"
+   ],
+   "planned": false,
+   "start": "2026-12-18T21:55:02Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83332"
    ]
   }
  },
