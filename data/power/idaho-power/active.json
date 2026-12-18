@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600003824": {
+   "cause": "Line Maintenance",
+   "customer_hours_before_first_seen": 15.6,
+   "customer_hours_observed": 0.0,
+   "customers": 54,
+   "etr": "2026-12-18T20:00:00Z",
+   "first_seen": "2026-12-18T16:19:31Z",
+   "id": "2600003824",
+   "in_progress_first_seen": "2026-12-18T16:19:31Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-18T16:19:31Z",
+   "lat": 42.64123098,
+   "lon": -113.03075103,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 54,
+   "pending": false,
+   "places": [
+    "AMERICAN FALLS"
+   ],
+   "planned": true,
+   "start": "2026-12-18T16:02:13Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83211"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003002": "2026-12-14T18:34:26Z",
   "2600003011": "2026-12-15T23:49:24Z",
