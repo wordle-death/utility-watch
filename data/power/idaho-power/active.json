@@ -1,32 +1,32 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003803": {
-   "cause": "Equipment Upgrade",
-   "customer_hours_before_first_seen": 5.2,
-   "customer_hours_observed": 22.80416666666667,
-   "customers": 13,
-   "etr": "2026-12-18T21:00:00Z",
-   "first_seen": "2026-12-18T17:34:31Z",
-   "id": "2600003803",
-   "in_progress_first_seen": "2026-12-18T17:34:31Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-18T19:19:46Z",
-   "lat": 43.22272491,
-   "lon": -115.77736041,
-   "max_gap_minutes": 15,
+  "2600004145": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 30.0,
+   "customer_hours_observed": 0.0,
+   "customers": 76,
+   "etr": "2026-12-18T22:30:00Z",
+   "first_seen": "2026-12-18T19:34:29Z",
+   "id": "2600004145",
+   "in_progress_first_seen": "2026-12-18T19:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-18T19:34:29Z",
+   "lat": 42.79743574,
+   "lon": -114.5653277,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 13,
+   "peak_customers": 76,
    "pending": false,
    "places": [
-    "MOUNTAIN HOME"
+    "JEROME"
    ],
-   "planned": true,
-   "start": "2026-12-18T17:10:36Z",
+   "planned": false,
+   "start": "2026-12-18T19:10:46Z",
    "start_basis": "reported",
    "status": "On-site",
    "zips": [
-    "83647"
+    "83338"
    ]
   }
  },
@@ -62,6 +62,7 @@
   "2600003795": "2026-12-14T12:19:27Z",
   "2600003797": "2026-12-14T15:34:32Z",
   "2600003800": "2026-12-14T18:19:23Z",
+  "2600003803": "2026-12-18T19:34:29Z",
   "2600003813": "2026-12-14T15:34:32Z",
   "2600003824": "2026-12-18T18:49:28Z",
   "2600003825": "2026-12-14T17:49:24Z",
