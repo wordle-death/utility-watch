@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227384": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 5.998888888888889,
-   "customers": 2,
-   "etr": null,
-   "first_seen": "2026-12-18T17:04:30Z",
-   "id": "261227384",
-   "in_progress_first_seen": "2026-12-18T17:04:30Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-18T20:04:28Z",
-   "lat": 33.2774122360982,
-   "lon": -111.8388486655375,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 2,
-   "pending": false,
-   "places": [
-    "S HARTFORD  ST TO S HAMILTON  ST AND E WILLIS  RD TO E RYAN  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-18T16:51:39Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226275": "2026-12-12T00:34:23Z",
   "261226340": "2026-12-11T21:04:24Z",
@@ -159,6 +132,7 @@
   "261227368": "2026-12-18T17:04:30Z",
   "261227376": "2026-12-18T17:04:30Z",
   "261227378": "2026-12-18T19:00:11Z",
+  "261227384": "2026-12-18T20:19:29Z",
   "261227389": "2026-12-18T18:49:28Z"
  }
 }
