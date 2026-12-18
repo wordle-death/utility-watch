@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227425": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 3.6,
-   "customer_hours_observed": 23.739444444444445,
-   "customers": 19,
-   "etr": null,
-   "first_seen": "2026-12-18T22:04:30Z",
-   "id": "261227425",
-   "in_progress_first_seen": "2026-12-18T22:04:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T23:19:28Z",
-   "lat": 33.353888180178046,
-   "lon": -111.8862586998595,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 19,
-   "pending": false,
-   "places": [
-    "N PRICE  FWY TO N DOBSON  RD AND W GUADALUPE  RD TO W ELLIOT  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-18T21:53:06Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226275": "2026-12-12T00:34:23Z",
   "261226368": "2026-12-12T05:19:33Z",
@@ -161,6 +134,7 @@
   "261227384": "2026-12-18T20:19:29Z",
   "261227389": "2026-12-18T18:49:28Z",
   "261227395": "2026-12-18T22:41:23Z",
+  "261227425": "2026-12-18T23:34:28Z",
   "261227431": "2026-12-18T23:19:28Z"
  }
 }
