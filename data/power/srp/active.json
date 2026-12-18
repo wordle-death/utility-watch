@@ -4,14 +4,14 @@
   "261227311": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 11.3,
-   "customer_hours_observed": 60.03333333333333,
+   "customer_hours_observed": 75.03333333333333,
    "customers": 60,
    "etr": null,
    "first_seen": "2026-12-18T10:49:28Z",
    "id": "261227311",
    "in_progress_first_seen": "2026-12-18T10:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T11:49:30Z",
+   "last_seen": "2026-12-18T12:04:30Z",
    "lat": 33.4566349431582,
    "lon": -112.15891303217299,
    "max_gap_minutes": 15,
@@ -26,10 +26,35 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
+  },
+  "261227315": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.0,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-18T12:04:30Z",
+   "id": "261227315",
+   "in_progress_first_seen": "2026-12-18T12:04:30Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-18T12:04:30Z",
+   "lat": 33.322786826157596,
+   "lon": -111.878340376294,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [
+    "N RAINTREE  WAY TO N ARROWHEAD  DR AND W WARNER  RD TO W RAY  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-18T12:01:41Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
   }
  },
  "logged_recent": {
-  "261226266": "2026-12-11T12:04:25Z",
   "261226273": "2026-12-11T13:04:24Z",
   "261226275": "2026-12-12T00:34:23Z",
   "261226278": "2026-12-11T17:04:25Z",
