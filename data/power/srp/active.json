@@ -1,35 +1,34 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227308": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.505,
-   "customers": 1,
+  "261227307": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 0.4,
+   "customer_hours_observed": 0.0,
+   "customers": 8,
    "etr": null,
-   "first_seen": "2026-12-18T09:49:29Z",
-   "id": "261227308",
-   "in_progress_first_seen": "2026-12-18T09:49:29Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-18T10:19:47Z",
-   "lat": 33.4617761885279,
-   "lon": -111.927201751781,
-   "max_gap_minutes": 15,
+   "first_seen": "2026-12-18T10:34:31Z",
+   "id": "261227307",
+   "in_progress_first_seen": "2026-12-18T10:34:31Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-18T10:34:31Z",
+   "lat": 33.5170646253781,
+   "lon": -112.13051000180499,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 1,
+   "peak_customers": 8,
    "pending": false,
    "places": [
-    "N 68TH  ST TO N MILLER  RD AND E MCDOWELL  RD TO E CONTINENTAL  DR"
+    "N 35TH  AVE TO N 31ST  AVE AND W BETHANY HOME  RD TO W CAMELBACK  RD"
    ],
-   "planned": true,
-   "start": "2026-12-18T09:36:24Z",
+   "planned": false,
+   "start": "2026-12-18T10:31:39Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
   }
  },
  "logged_recent": {
-  "261226219": "2026-12-11T10:34:27Z",
   "261226266": "2026-12-11T12:04:25Z",
   "261226273": "2026-12-11T13:04:24Z",
   "261226275": "2026-12-12T00:34:23Z",
@@ -161,6 +160,7 @@
   "261227177": "2026-12-17T20:49:44Z",
   "261227244": "2026-12-18T02:34:47Z",
   "261227248": "2026-12-18T02:34:47Z",
-  "261227304": "2026-12-18T09:49:29Z"
+  "261227304": "2026-12-18T09:49:29Z",
+  "261227308": "2026-12-18T10:34:31Z"
  }
 }
