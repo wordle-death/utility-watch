@@ -1,17 +1,45 @@
 {
  "empty_streak": 0,
  "events": {
+  "2600003803": {
+   "cause": "Equipment Upgrade",
+   "customer_hours_before_first_seen": 5.2,
+   "customer_hours_observed": 0.0,
+   "customers": 13,
+   "etr": "2026-12-18T21:00:00Z",
+   "first_seen": "2026-12-18T17:34:31Z",
+   "id": "2600003803",
+   "in_progress_first_seen": "2026-12-18T17:34:31Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-18T17:34:31Z",
+   "lat": 43.22272491,
+   "lon": -115.77736041,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 13,
+   "pending": false,
+   "places": [
+    "MOUNTAIN HOME"
+   ],
+   "planned": true,
+   "start": "2026-12-18T17:10:36Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83647"
+   ]
+  },
   "2600003824": {
    "cause": "Line Maintenance",
    "customer_hours_before_first_seen": 15.6,
-   "customer_hours_observed": 53.955,
+   "customer_hours_observed": 67.5,
    "customers": 54,
    "etr": "2026-12-18T20:00:00Z",
    "first_seen": "2026-12-18T16:19:31Z",
    "id": "2600003824",
    "in_progress_first_seen": "2026-12-18T16:19:31Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-18T17:19:28Z",
+   "last_seen": "2026-12-18T17:34:31Z",
    "lat": 42.64123098,
    "lon": -113.03075103,
    "max_gap_minutes": 15,
