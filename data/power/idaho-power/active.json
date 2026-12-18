@@ -4,14 +4,14 @@
   "2600003632": {
    "cause": "Line Maintenance",
    "customer_hours_before_first_seen": 90.7,
-   "customer_hours_observed": 76.92611111111111,
+   "customer_hours_observed": 151.16777777777776,
    "customers": 302,
    "etr": "2026-12-18T09:00:00Z",
    "first_seen": "2026-12-18T05:19:29Z",
    "id": "2600003632",
    "in_progress_first_seen": "2026-12-18T05:19:29Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-18T05:34:46Z",
+   "last_seen": "2026-12-18T05:49:31Z",
    "lat": 43.29117186,
    "lon": -115.84796951,
    "max_gap_minutes": 15,
@@ -25,7 +25,7 @@
    "planned": true,
    "start": "2026-12-18T05:01:28Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On-site",
    "zips": [
     "83647",
     "83716"
