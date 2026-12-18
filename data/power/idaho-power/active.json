@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600004145": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 30.0,
-   "customer_hours_observed": 57.0,
-   "customers": 76,
-   "etr": "2026-12-18T22:30:00Z",
-   "first_seen": "2026-12-18T19:34:29Z",
-   "id": "2600004145",
-   "in_progress_first_seen": "2026-12-18T19:34:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T20:19:29Z",
-   "lat": 42.79743574,
-   "lon": -114.5653277,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 76,
-   "pending": false,
-   "places": [
-    "JEROME"
-   ],
-   "planned": false,
-   "start": "2026-12-18T19:10:46Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83338"
-   ]
-  },
   "2600004147": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 9.2,
-   "customer_hours_observed": 14.508055555555554,
+   "customer_hours_observed": 21.758055555555554,
    "customers": 29,
    "etr": "2026-12-18T21:30:00Z",
    "first_seen": "2026-12-18T19:49:28Z",
    "id": "2600004147",
    "in_progress_first_seen": "2026-12-18T19:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T20:19:29Z",
+   "last_seen": "2026-12-18T20:34:29Z",
    "lat": 42.89050397,
    "lon": -115.96609041,
    "max_gap_minutes": 15,
@@ -131,6 +103,7 @@
   "2600004082": "2026-12-17T22:49:24Z",
   "2600004092": "2026-12-18T00:34:28Z",
   "2600004113": "2026-12-18T02:04:24Z",
-  "2600004123": "2026-12-18T09:49:29Z"
+  "2600004123": "2026-12-18T09:49:29Z",
+  "2600004145": "2026-12-18T20:34:29Z"
  }
 }
