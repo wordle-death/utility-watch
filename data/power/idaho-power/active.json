@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600004113": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 5.8,
-   "customer_hours_observed": 15.012500000000001,
-   "customers": 15,
-   "etr": "2026-12-18T03:30:00Z",
-   "first_seen": "2026-12-18T00:49:27Z",
-   "id": "2600004113",
-   "in_progress_first_seen": "2026-12-18T00:49:27Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T01:49:30Z",
-   "lat": 43.56143952,
-   "lon": -114.39513888,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 15,
-   "pending": false,
-   "places": [
-    "HAILEY"
-   ],
-   "planned": false,
-   "start": "2026-12-18T00:26:22Z",
-   "start_basis": "reported",
-   "status": "On the Way",
-   "zips": [
-    "83333"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003002": "2026-12-14T18:34:26Z",
   "2600003011": "2026-12-15T23:49:24Z",
@@ -106,6 +77,7 @@
   "2600004078": "2026-12-17T19:04:30Z",
   "2600004080": "2026-12-17T20:34:25Z",
   "2600004082": "2026-12-17T22:49:24Z",
-  "2600004092": "2026-12-18T00:34:28Z"
+  "2600004092": "2026-12-18T00:34:28Z",
+  "2600004113": "2026-12-18T02:04:24Z"
  }
 }
