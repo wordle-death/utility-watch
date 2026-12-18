@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227311": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 11.3,
-   "customer_hours_observed": 105.06666666666666,
-   "customers": 60,
-   "etr": null,
-   "first_seen": "2026-12-18T10:49:28Z",
-   "id": "261227311",
-   "in_progress_first_seen": "2026-12-18T10:49:28Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T12:34:32Z",
-   "lat": 33.4566349431582,
-   "lon": -112.15891303217299,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 60,
-   "pending": false,
-   "places": [
-    "N 51ST  AVE TO N 39TH  AVE AND W MCDOWELL  RD TO W BUCKEYE  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-18T10:38:08Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261227315": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 0.5005555555555555,
+   "customer_hours_observed": 0.75,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-18T12:04:30Z",
    "id": "261227315",
    "in_progress_first_seen": "2026-12-18T12:04:30Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-18T12:34:32Z",
+   "last_seen": "2026-12-18T12:49:30Z",
    "lat": 33.322786826157596,
    "lon": -111.878340376294,
    "max_gap_minutes": 15,
@@ -187,6 +161,7 @@
   "261227248": "2026-12-18T02:34:47Z",
   "261227304": "2026-12-18T09:49:29Z",
   "261227307": "2026-12-18T11:04:40Z",
-  "261227308": "2026-12-18T10:34:31Z"
+  "261227308": "2026-12-18T10:34:31Z",
+  "261227311": "2026-12-18T12:49:30Z"
  }
 }
