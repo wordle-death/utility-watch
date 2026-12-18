@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227395": {
-   "cause": "A transformer has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 22.00611111111111,
-   "customers": 11,
-   "etr": null,
-   "first_seen": "2026-12-18T20:34:29Z",
-   "id": "261227395",
-   "in_progress_first_seen": "2026-12-18T20:34:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T22:34:31Z",
-   "lat": 33.49453264532305,
-   "lon": -112.021159760269,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 11,
-   "pending": false,
-   "places": [
-    "N 24TH  ST TO N 32ND  ST AND E CAMPBELL  AVE TO E OSBORN  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-18T20:27:40Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261227425": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 3.6,
-   "customer_hours_observed": 9.505277777777778,
+   "customer_hours_observed": 11.679722222222223,
    "customers": 19,
    "etr": null,
    "first_seen": "2026-12-18T22:04:30Z",
    "id": "261227425",
    "in_progress_first_seen": "2026-12-18T22:04:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T22:34:31Z",
+   "last_seen": "2026-12-18T22:41:23Z",
    "lat": 33.353888180178046,
    "lon": -111.8862586998595,
    "max_gap_minutes": 15,
@@ -185,6 +159,7 @@
   "261227376": "2026-12-18T17:04:30Z",
   "261227378": "2026-12-18T19:00:11Z",
   "261227384": "2026-12-18T20:19:29Z",
-  "261227389": "2026-12-18T18:49:28Z"
+  "261227389": "2026-12-18T18:49:28Z",
+  "261227395": "2026-12-18T22:41:23Z"
  }
 }
