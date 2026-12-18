@@ -4,17 +4,17 @@
   "261227244": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.8,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 1.9866666666666666,
    "customers": 8,
    "etr": null,
    "first_seen": "2026-12-18T00:04:34Z",
    "id": "261227244",
    "in_progress_first_seen": "2026-12-18T00:04:34Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-18T00:04:34Z",
+   "last_seen": "2026-12-18T00:19:28Z",
    "lat": 33.304595185225,
    "lon": -111.865817387846,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 8,
    "pending": false,
@@ -29,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261226212": "2026-12-11T00:19:24Z",
   "261226219": "2026-12-11T10:34:27Z",
   "261226224": "2026-12-11T08:19:30Z",
   "261226240": "2026-12-11T03:19:25Z",
