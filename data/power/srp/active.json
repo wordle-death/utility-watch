@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227304": {
+  "261227308": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 1.2502777777777778,
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
    "customers": 1,
    "etr": null,
-   "first_seen": "2026-12-18T08:19:29Z",
-   "id": "261227304",
-   "in_progress_first_seen": "2026-12-18T08:19:29Z",
+   "first_seen": "2026-12-18T09:49:29Z",
+   "id": "261227308",
+   "in_progress_first_seen": "2026-12-18T09:49:29Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-18T09:34:30Z",
-   "lat": 33.4080196772305,
-   "lon": -111.903546899405,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-18T09:49:29Z",
+   "lat": 33.4617761885279,
+   "lon": -111.927201751781,
+   "max_gap_minutes": 0,
    "opened_pending": false,
    "peak_customers": 1,
    "pending": false,
    "places": [
-    "S MCCLINTOCK  DR TO S COUNTRY CLUB  WAY AND E APACHE  BLVD TO E ALAMEDA  DR"
+    "N 68TH  ST TO N MILLER  RD AND E MCDOWELL  RD TO E CONTINENTAL  DR"
    ],
    "planned": true,
-   "start": "2026-12-18T08:15:13Z",
+   "start": "2026-12-18T09:36:24Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -160,6 +160,7 @@
   "261227169": "2026-12-17T18:19:25Z",
   "261227177": "2026-12-17T20:49:44Z",
   "261227244": "2026-12-18T02:34:47Z",
-  "261227248": "2026-12-18T02:34:47Z"
+  "261227248": "2026-12-18T02:34:47Z",
+  "261227304": "2026-12-18T09:49:29Z"
  }
 }
