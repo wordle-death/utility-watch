@@ -4,14 +4,14 @@
   "2600004147": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 9.2,
-   "customer_hours_observed": 43.65305555555556,
+   "customer_hours_observed": 50.766111111111115,
    "customers": 29,
-   "etr": "2026-12-18T21:30:00Z",
+   "etr": "2026-12-18T22:30:00Z",
    "first_seen": "2026-12-18T19:49:28Z",
    "id": "2600004147",
    "in_progress_first_seen": "2026-12-18T19:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T21:19:47Z",
+   "last_seen": "2026-12-18T21:34:30Z",
    "lat": 42.89050397,
    "lon": -115.96609041,
    "max_gap_minutes": 15,
@@ -29,20 +29,48 @@
     "83624"
    ]
   },
+  "2600004154": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 10.1,
+   "customer_hours_observed": 0.0,
+   "customers": 15,
+   "etr": "2026-12-18T23:00:00Z",
+   "first_seen": "2026-12-18T21:34:30Z",
+   "id": "2600004154",
+   "in_progress_first_seen": "2026-12-18T21:34:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-18T21:34:30Z",
+   "lat": 43.58478197,
+   "lon": -116.7471563,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 15,
+   "pending": false,
+   "places": [
+    "CALDWELL"
+   ],
+   "planned": false,
+   "start": "2026-12-18T20:54:09Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83607"
+   ]
+  },
   "2600004155": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.7,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 2.9433333333333334,
    "customers": 12,
    "etr": "2026-12-18T22:30:00Z",
    "first_seen": "2026-12-18T21:19:47Z",
    "id": "2600004155",
    "in_progress_first_seen": "2026-12-18T21:19:47Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T21:19:47Z",
+   "last_seen": "2026-12-18T21:34:30Z",
    "lat": 43.65287454,
    "lon": -116.55162435,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 12,
    "pending": false,
@@ -52,7 +80,7 @@
    "planned": false,
    "start": "2026-12-18T20:56:32Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On-site",
    "zips": [
     "83687"
    ]
