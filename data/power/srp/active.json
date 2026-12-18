@@ -1,59 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227244": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.8,
-   "customer_hours_observed": 17.993333333333332,
-   "customers": 8,
-   "etr": null,
-   "first_seen": "2026-12-18T00:04:34Z",
-   "id": "261227244",
-   "in_progress_first_seen": "2026-12-18T00:04:34Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-18T02:19:31Z",
-   "lat": 33.304595185225,
-   "lon": -111.865817387846,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 8,
-   "pending": false,
-   "places": [
-    "N DOBSON  RD TO N ALMA SCHOOL  RD AND W GALVESTON  ST TO W FRYE  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-17T23:58:45Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261227248": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 598.6,
-   "customer_hours_observed": 3916.2075,
-   "customers": 2541,
-   "etr": null,
-   "first_seen": "2026-12-18T00:49:27Z",
-   "id": "261227248",
-   "in_progress_first_seen": "2026-12-18T00:49:27Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T02:19:31Z",
-   "lat": 33.40927635914245,
-   "lon": -111.88117683108851,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 2644,
-   "pending": false,
-   "places": [
-    "S MCCLINTOCK  DR TO S ALMA SCHOOL  RD AND E UNIVERSITY  DR TO W 8TH  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-18T00:35:52Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226219": "2026-12-11T10:34:27Z",
   "261226224": "2026-12-11T08:19:30Z",
@@ -187,6 +134,8 @@
   "261227163": "2026-12-17T18:54:09Z",
   "261227165": "2026-12-17T18:19:25Z",
   "261227169": "2026-12-17T18:19:25Z",
-  "261227177": "2026-12-17T20:49:44Z"
+  "261227177": "2026-12-17T20:49:44Z",
+  "261227244": "2026-12-18T02:34:47Z",
+  "261227248": "2026-12-18T02:34:47Z"
  }
 }
