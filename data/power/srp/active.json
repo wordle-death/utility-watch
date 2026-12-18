@@ -1,46 +1,20 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227307": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 1.9933333333333334,
-   "customers": 8,
-   "etr": null,
-   "first_seen": "2026-12-18T10:34:31Z",
-   "id": "261227307",
-   "in_progress_first_seen": "2026-12-18T10:34:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T10:49:28Z",
-   "lat": 33.5170646253781,
-   "lon": -112.13051000180499,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 8,
-   "pending": false,
-   "places": [
-    "N 35TH  AVE TO N 31ST  AVE AND W BETHANY HOME  RD TO W CAMELBACK  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-18T10:31:39Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261227311": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 11.3,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 15.200000000000001,
    "customers": 60,
    "etr": null,
    "first_seen": "2026-12-18T10:49:28Z",
    "id": "261227311",
    "in_progress_first_seen": "2026-12-18T10:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T10:49:28Z",
+   "last_seen": "2026-12-18T11:04:40Z",
    "lat": 33.4566349431582,
    "lon": -112.15891303217299,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 60,
    "pending": false,
@@ -187,6 +161,7 @@
   "261227244": "2026-12-18T02:34:47Z",
   "261227248": "2026-12-18T02:34:47Z",
   "261227304": "2026-12-18T09:49:29Z",
+  "261227307": "2026-12-18T11:04:40Z",
   "261227308": "2026-12-18T10:34:31Z"
  }
 }
