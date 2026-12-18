@@ -1,47 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003632": {
-   "cause": "Line Maintenance",
-   "customer_hours_before_first_seen": 90.7,
-   "customer_hours_observed": 830.4161111111109,
-   "customers": 302,
-   "etr": "2026-12-18T09:00:00Z",
-   "first_seen": "2026-12-18T05:19:29Z",
-   "id": "2600003632",
-   "in_progress_first_seen": "2026-12-18T05:19:29Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-18T08:04:28Z",
-   "lat": 43.29117186,
-   "lon": -115.84796951,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 302,
-   "pending": false,
-   "places": [
-    "BOISE",
-    "MOUNTAIN HOME"
-   ],
-   "planned": true,
-   "start": "2026-12-18T05:01:28Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83647",
-    "83716"
-   ]
-  },
   "2600004123": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 34.0,
-   "customer_hours_observed": 125.96000000000001,
+   "customer_hours_observed": 143.98000000000002,
    "customers": 72,
    "etr": "2026-12-18T08:00:00Z",
    "first_seen": "2026-12-18T06:19:30Z",
    "id": "2600004123",
    "in_progress_first_seen": "2026-12-18T06:19:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-18T08:04:28Z",
+   "last_seen": "2026-12-18T08:19:29Z",
    "lat": 43.59209472,
    "lon": -116.26093523,
    "max_gap_minutes": 15,
@@ -75,6 +45,7 @@
   "2600003452": "2026-12-16T22:19:24Z",
   "2600003533": "2026-12-16T19:04:26Z",
   "2600003537": "2026-12-15T18:49:26Z",
+  "2600003632": "2026-12-18T08:19:29Z",
   "2600003660": "2026-12-11T08:49:24Z",
   "2600003661": "2026-12-11T13:49:25Z",
   "2600003662": "2026-12-11T14:34:25Z",

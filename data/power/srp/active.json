@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261227304": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-18T08:19:29Z",
+   "id": "261227304",
+   "in_progress_first_seen": "2026-12-18T08:19:29Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-18T08:19:29Z",
+   "lat": 33.4080196772305,
+   "lon": -111.903546899405,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [
+    "S MCCLINTOCK  DR TO S COUNTRY CLUB  WAY AND E APACHE  BLVD TO E ALAMEDA  DR"
+   ],
+   "planned": true,
+   "start": "2026-12-18T08:15:13Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261226219": "2026-12-11T10:34:27Z",
   "261226224": "2026-12-11T08:19:30Z",
