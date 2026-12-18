@@ -4,14 +4,14 @@
   "2600004092": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 14.1,
-   "customer_hours_observed": 143.0611111111111,
+   "customer_hours_observed": 154.10999999999999,
    "customers": 44,
    "etr": "2026-12-17T23:30:00Z",
    "first_seen": "2026-12-17T20:34:25Z",
    "id": "2600004092",
    "in_progress_first_seen": "2026-12-17T20:34:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-17T23:49:30Z",
+   "last_seen": "2026-12-18T00:04:34Z",
    "lat": 43.73969575,
    "lon": -116.36869998,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-17T20:15:08Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "On the Way",
    "zips": [
     "83616"
    ]
