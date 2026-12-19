@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227473": {
-   "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.9,
-   "customer_hours_observed": 31.507777777777775,
-   "customers": 14,
-   "etr": null,
-   "first_seen": "2026-12-19T19:04:26Z",
-   "id": "261227473",
-   "in_progress_first_seen": "2026-12-19T19:04:26Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-19T21:19:28Z",
-   "lat": 33.513876185352444,
-   "lon": -112.179418713302,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 14,
-   "pending": false,
-   "places": [
-    "N 59TH  AVE TO N 51ST  AVE AND W MISSOURI  AVE TO W CAMELBACK  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-19T19:00:42Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226406": "2026-12-12T21:49:28Z",
   "261226449": "2026-12-12T22:49:23Z",
@@ -157,6 +130,7 @@
   "261227443": "2026-12-19T04:04:29Z",
   "261227463": "2026-12-19T14:04:28Z",
   "261227465": "2026-12-19T19:49:28Z",
-  "261227466": "2026-12-19T18:49:30Z"
+  "261227466": "2026-12-19T18:49:30Z",
+  "261227473": "2026-12-19T21:34:43Z"
  }
 }
