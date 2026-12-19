@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261227441": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
+   "customers": 2,
+   "etr": null,
+   "first_seen": "2026-12-19T00:49:30Z",
+   "id": "261227441",
+   "in_progress_first_seen": "2026-12-19T00:49:30Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-19T00:49:30Z",
+   "lat": 33.459076214976,
+   "lon": -112.278788978633,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 2,
+   "pending": false,
+   "places": [
+    "N 103RD  AVE TO N 99TH  AVE AND W PAPAGO  FWY TO W ROOSEVELT  ST"
+   ],
+   "planned": true,
+   "start": "2026-12-19T00:43:45Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261226368": "2026-12-12T05:19:33Z",
   "261226378": "2026-12-12T03:49:31Z",
