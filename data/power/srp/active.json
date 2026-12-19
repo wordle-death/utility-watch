@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227465": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 5.504722222222222,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-19T14:04:28Z",
-   "id": "261227465",
-   "in_progress_first_seen": "2026-12-19T14:04:28Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-19T19:34:45Z",
-   "lat": 33.392975396777004,
-   "lon": -111.80055641604301,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "S STAPLEY  DR TO S HARRIS  DR AND E 8TH  AVE TO E SUPERSTITION  FWY"
-   ],
-   "planned": true,
-   "start": "2026-12-19T13:57:55Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261227473": {
    "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 0.9,
-   "customer_hours_observed": 7.07388888888889,
+   "customer_hours_observed": 10.507777777777779,
    "customers": 14,
    "etr": null,
    "first_seen": "2026-12-19T19:04:26Z",
    "id": "261227473",
    "in_progress_first_seen": "2026-12-19T19:04:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-19T19:34:45Z",
+   "last_seen": "2026-12-19T19:49:28Z",
    "lat": 33.513876185352444,
    "lon": -112.179418713302,
    "max_gap_minutes": 15,
@@ -182,6 +156,7 @@
   "261227441": "2026-12-19T06:34:30Z",
   "261227443": "2026-12-19T04:04:29Z",
   "261227463": "2026-12-19T14:04:28Z",
+  "261227465": "2026-12-19T19:49:28Z",
   "261227466": "2026-12-19T18:49:30Z"
  }
 }
