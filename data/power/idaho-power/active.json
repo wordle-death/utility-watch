@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600004180": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 3.7,
-   "customer_hours_observed": 18.770833333333336,
-   "customers": 15,
-   "etr": "2026-12-19T21:00:00Z",
-   "first_seen": "2026-12-19T19:04:26Z",
-   "id": "2600004180",
-   "in_progress_first_seen": "2026-12-19T19:04:26Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-19T20:19:31Z",
-   "lat": 43.51158232,
-   "lon": -116.81492077,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 15,
-   "pending": false,
-   "places": [
-    "MARSING"
-   ],
-   "planned": false,
-   "start": "2026-12-19T18:49:40Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83639"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003002": "2026-12-14T18:34:26Z",
   "2600003011": "2026-12-15T23:49:24Z",
@@ -106,6 +77,7 @@
   "2600004154": "2026-12-18T22:34:31Z",
   "2600004155": "2026-12-18T22:04:30Z",
   "2600004159": "2026-12-18T22:49:30Z",
-  "2600004169": "2026-12-19T03:49:28Z"
+  "2600004169": "2026-12-19T03:49:28Z",
+  "2600004180": "2026-12-19T20:34:25Z"
  }
 }
