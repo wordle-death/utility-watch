@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261227502": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 1.4,
+   "customer_hours_observed": 0.0,
+   "customers": 8,
+   "etr": null,
+   "first_seen": "2026-12-19T23:04:29Z",
+   "id": "261227502",
+   "in_progress_first_seen": "2026-12-19T23:04:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-19T23:04:29Z",
+   "lat": 33.5378031647309,
+   "lon": -112.094119066834,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 8,
+   "pending": false,
+   "places": [
+    "N 19TH  AVE TO N 15TH  AVE AND W ORANGEWOOD  AVE TO W MARYLAND  AVE"
+   ],
+   "planned": false,
+   "start": "2026-12-19T22:54:07Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261226465": "2026-12-13T05:19:24Z",
   "261226470": "2026-12-13T07:49:24Z",
