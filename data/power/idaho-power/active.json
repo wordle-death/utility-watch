@@ -4,14 +4,14 @@
   "2600004169": {
    "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 13.5,
-   "customer_hours_observed": 73.62666666666667,
+   "customer_hours_observed": 90.09,
    "customers": 66,
    "etr": "2026-12-19T05:30:00Z",
    "first_seen": "2026-12-19T01:42:33Z",
    "id": "2600004169",
    "in_progress_first_seen": "2026-12-19T01:42:33Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-19T02:49:29Z",
+   "last_seen": "2026-12-19T03:04:27Z",
    "lat": 42.52567443,
    "lon": -114.3696208,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-19T01:30:16Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "On the Way",
    "zips": [
     "83341"
    ]
