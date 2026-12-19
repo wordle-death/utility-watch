@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227463": {
+  "261227465": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.9,
-   "customer_hours_observed": 3.0166666666666666,
-   "customers": 4,
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
    "etr": null,
-   "first_seen": "2026-12-19T13:04:13Z",
-   "id": "261227463",
-   "in_progress_first_seen": "2026-12-19T13:04:13Z",
+   "first_seen": "2026-12-19T14:04:28Z",
+   "id": "261227465",
+   "in_progress_first_seen": "2026-12-19T14:04:28Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-19T13:49:28Z",
-   "lat": 33.2234799971034,
-   "lon": -111.563796858357,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-19T14:04:28Z",
+   "lat": 33.392975396777004,
+   "lon": -111.80055641604301,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 4,
+   "peak_customers": 1,
    "pending": false,
    "places": [
-    "N PAINTED DESERT  DR TO N KENWORTHY  RD AND W RED FERN  RD TO W COMBS  RD"
+    "S STAPLEY  DR TO S HARRIS  DR AND E 8TH  AVE TO E SUPERSTITION  FWY"
    ],
    "planned": true,
-   "start": "2026-12-19T12:51:08Z",
+   "start": "2026-12-19T13:57:55Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -158,6 +158,7 @@
   "261227425": "2026-12-18T23:34:28Z",
   "261227431": "2026-12-18T23:19:28Z",
   "261227441": "2026-12-19T06:34:30Z",
-  "261227443": "2026-12-19T04:04:29Z"
+  "261227443": "2026-12-19T04:04:29Z",
+  "261227463": "2026-12-19T14:04:28Z"
  }
 }
