@@ -4,14 +4,14 @@
   "2600004211": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 17.3,
-   "customer_hours_observed": 70.00972222222222,
+   "customer_hours_observed": 78.75,
    "customers": 35,
    "etr": "2026-12-20T20:00:00Z",
    "first_seen": "2026-12-20T18:04:28Z",
    "id": "2600004211",
    "in_progress_first_seen": "2026-12-20T18:04:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-20T20:04:29Z",
+   "last_seen": "2026-12-20T20:19:28Z",
    "lat": 45.55970586,
    "lon": -113.94389148,
    "max_gap_minutes": 15,
@@ -24,37 +24,9 @@
    "planned": false,
    "start": "2026-12-20T17:34:52Z",
    "start_basis": "reported",
-   "status": "On the Way",
-   "zips": [
-    "83463"
-   ]
-  },
-  "2600004215": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 22.8,
-   "customer_hours_observed": 3.7458333333333336,
-   "customers": 15,
-   "etr": "2026-12-20T20:30:00Z",
-   "first_seen": "2026-12-20T19:49:30Z",
-   "id": "2600004215",
-   "in_progress_first_seen": "2026-12-20T19:49:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-20T20:04:29Z",
-   "lat": 42.34058226,
-   "lon": -113.97128998,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 15,
-   "pending": false,
-   "places": [
-    "BURLEY"
-   ],
-   "planned": false,
-   "start": "2026-12-20T18:18:20Z",
-   "start_basis": "reported",
    "status": "On-site",
    "zips": [
-    "83318"
+    "83463"
    ]
   }
  },
@@ -131,6 +103,7 @@
   "2600004169": "2026-12-19T03:49:28Z",
   "2600004180": "2026-12-19T20:34:25Z",
   "2600004184": "2026-12-20T04:19:30Z",
-  "2600004204": "2026-12-20T17:04:47Z"
+  "2600004204": "2026-12-20T17:04:47Z",
+  "2600004215": "2026-12-20T20:19:28Z"
  }
 }
