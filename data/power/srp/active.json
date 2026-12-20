@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227520": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 66.76222222222222,
-   "customers": 45,
-   "etr": null,
-   "first_seen": "2026-12-20T06:49:27Z",
-   "id": "261227520",
-   "in_progress_first_seen": "2026-12-20T06:49:27Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-20T08:19:28Z",
-   "lat": 33.5211044844181,
-   "lon": -112.154489774065,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 45,
-   "pending": false,
-   "places": [
-    "N 47TH  AVE TO N 39TH  AVE AND W BETHANY HOME  RD TO W MISSOURI  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-20T06:49:03Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226475": "2026-12-13T10:34:32Z",
   "261226487": "2026-12-14T02:04:24Z",
@@ -156,6 +129,7 @@
   "261227466": "2026-12-19T18:49:30Z",
   "261227473": "2026-12-19T21:34:43Z",
   "261227502": "2026-12-20T03:04:28Z",
-  "261227512": "2026-12-20T07:34:28Z"
+  "261227512": "2026-12-20T07:34:28Z",
+  "261227520": "2026-12-20T08:34:27Z"
  }
 }
