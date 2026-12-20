@@ -4,14 +4,14 @@
   "261227536": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 17.494444444444444,
+   "customer_hours_observed": 19.991666666666667,
    "customers": 10,
    "etr": null,
    "first_seen": "2026-12-20T14:34:30Z",
    "id": "261227536",
    "in_progress_first_seen": "2026-12-20T14:34:30Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-20T16:19:28Z",
+   "last_seen": "2026-12-20T16:34:27Z",
    "lat": 33.41573025523495,
    "lon": -111.58744246985651,
    "max_gap_minutes": 15,
@@ -27,43 +27,17 @@
    "status": null,
    "zips": []
   },
-  "261227537": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 5.8,
-   "customer_hours_observed": 21.33277777777778,
-   "customers": 86,
-   "etr": null,
-   "first_seen": "2026-12-20T16:04:35Z",
-   "id": "261227537",
-   "in_progress_first_seen": "2026-12-20T16:04:35Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-20T16:19:28Z",
-   "lat": 33.4028870152129,
-   "lon": -111.7688558739255,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 86,
-   "pending": false,
-   "places": [
-    "S 24TH  ST TO S 32ND  ST AND E BROADWAY  RD TO E SOUTHERN  AVE"
-   ],
-   "planned": true,
-   "start": "2026-12-20T16:00:31Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261227539": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 3.3,
-   "customer_hours_observed": 34.98444444444444,
+   "customer_hours_observed": 41.97666666666667,
    "customers": 28,
    "etr": null,
    "first_seen": "2026-12-20T15:04:30Z",
    "id": "261227539",
    "in_progress_first_seen": "2026-12-20T15:04:30Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-20T16:19:28Z",
+   "last_seen": "2026-12-20T16:34:27Z",
    "lat": 33.3613210811948,
    "lon": -112.08406213460151,
    "max_gap_minutes": 15,
@@ -83,7 +57,6 @@
  "logged_recent": {
   "261226487": "2026-12-14T02:04:24Z",
   "261226490": "2026-12-13T17:49:24Z",
-  "261226491": "2026-12-13T16:34:24Z",
   "261226492": "2026-12-13T19:34:25Z",
   "261226495": "2026-12-13T17:19:23Z",
   "261226506": "2026-12-13T18:34:25Z",
@@ -212,6 +185,7 @@
   "261227523": "2026-12-20T11:04:27Z",
   "261227529": "2026-12-20T12:34:29Z",
   "261227531": "2026-12-20T12:49:38Z",
-  "261227534": "2026-12-20T14:34:30Z"
+  "261227534": "2026-12-20T14:34:30Z",
+  "261227537": "2026-12-20T16:34:27Z"
  }
 }
