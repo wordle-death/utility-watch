@@ -1,36 +1,8 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227557": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 1.7,
-   "customer_hours_observed": 2.746944444444444,
-   "customers": 11,
-   "etr": null,
-   "first_seen": "2026-12-20T22:19:30Z",
-   "id": "261227557",
-   "in_progress_first_seen": "2026-12-20T22:19:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-20T22:34:29Z",
-   "lat": 33.48820967871635,
-   "lon": -112.0166287448385,
-   "max_gap_minutes": 8,
-   "opened_pending": false,
-   "peak_customers": 11,
-   "pending": false,
-   "places": [
-    "N 28TH  ST TO N 32ND  ST AND E INDIAN SCHOOL  RD TO E THOMAS  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-20T22:10:08Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226487": "2026-12-14T02:04:24Z",
-  "261226535": "2026-12-13T22:49:29Z",
   "261226552": "2026-12-14T00:49:25Z",
   "261226561": "2026-12-14T10:04:25Z",
   "261226561#2": "2026-12-14T10:04:25Z",
@@ -158,6 +130,7 @@
   "261227536": "2026-12-20T17:04:47Z",
   "261227537": "2026-12-20T16:34:27Z",
   "261227539": "2026-12-20T18:04:28Z",
-  "261227553": "2026-12-20T22:04:29Z"
+  "261227553": "2026-12-20T22:04:29Z",
+  "261227557": "2026-12-20T22:49:31Z"
  }
 }
