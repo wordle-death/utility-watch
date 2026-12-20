@@ -1,36 +1,8 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227553": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 1.1,
-   "customer_hours_observed": 7.496666666666666,
-   "customers": 6,
-   "etr": null,
-   "first_seen": "2026-12-20T20:34:30Z",
-   "id": "261227553",
-   "in_progress_first_seen": "2026-12-20T20:34:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-20T21:49:28Z",
-   "lat": 33.5025378416487,
-   "lon": -111.9465627594235,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 6,
-   "pending": false,
-   "places": [
-    "N JOKAKE  DR TO N 64TH  ST AND E CHAPARRAL  RD TO E INDIAN SCHOOL  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-20T20:23:56Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226487": "2026-12-14T02:04:24Z",
-  "261226530": "2026-12-13T22:04:28Z",
   "261226535": "2026-12-13T22:49:29Z",
   "261226552": "2026-12-14T00:49:25Z",
   "261226561": "2026-12-14T10:04:25Z",
@@ -158,6 +130,7 @@
   "261227534": "2026-12-20T14:34:30Z",
   "261227536": "2026-12-20T17:04:47Z",
   "261227537": "2026-12-20T16:34:27Z",
-  "261227539": "2026-12-20T18:04:28Z"
+  "261227539": "2026-12-20T18:04:28Z",
+  "261227553": "2026-12-20T22:04:29Z"
  }
 }
