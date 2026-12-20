@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004204": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 11.8,
+   "customer_hours_observed": 0.0,
+   "customers": 36,
+   "etr": "2026-12-20T18:00:00Z",
+   "first_seen": "2026-12-20T15:19:28Z",
+   "id": "2600004204",
+   "in_progress_first_seen": "2026-12-20T15:19:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-20T15:19:28Z",
+   "lat": 43.79267809,
+   "lon": -117.04016702,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 36,
+   "pending": false,
+   "places": [
+    "NYSSA"
+   ],
+   "planned": false,
+   "start": "2026-12-20T14:59:53Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "97913"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003002": "2026-12-14T18:34:26Z",
   "2600003011": "2026-12-15T23:49:24Z",
