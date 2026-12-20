@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004211": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 17.3,
+   "customer_hours_observed": 0.0,
+   "customers": 35,
+   "etr": "2026-12-20T20:00:00Z",
+   "first_seen": "2026-12-20T18:04:28Z",
+   "id": "2600004211",
+   "in_progress_first_seen": "2026-12-20T18:04:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-20T18:04:28Z",
+   "lat": 45.55970586,
+   "lon": -113.94389148,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 35,
+   "pending": false,
+   "places": [
+    "GIBBONSVILLE"
+   ],
+   "planned": false,
+   "start": "2026-12-20T17:34:52Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83463"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003002": "2026-12-14T18:34:26Z",
   "2600003011": "2026-12-15T23:49:24Z",
