@@ -1,58 +1,8 @@
 {
  "empty_streak": 0,
- "events": {
-  "1549097": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 0.75,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-20T01:04:30Z",
-   "id": "1549097",
-   "in_progress_first_seen": "2026-12-20T01:04:30Z",
-   "kind": null,
-   "last_seen": "2026-12-20T01:49:30Z",
-   "lat": 35.15009,
-   "lon": -89.92189,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-20T00:59:26Z",
-   "start_basis": "reported",
-   "status": "Customer Svc is working this single customer outage",
-   "zips": []
-  },
-  "1549108": {
-   "cause": null,
-   "customer_hours_before_first_seen": 296.8,
-   "customer_hours_observed": 0.0,
-   "customers": 1943,
-   "etr": null,
-   "first_seen": "2026-12-20T01:49:30Z",
-   "id": "1549108",
-   "in_progress_first_seen": "2026-12-20T01:49:30Z",
-   "kind": null,
-   "last_seen": "2026-12-20T01:49:30Z",
-   "lat": 35.14469,
-   "lon": -89.92539,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1943,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-20T01:40:20Z",
-   "start_basis": "reported",
-   "status": "A crew is currently working on the problem",
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "1548314": "2026-12-13T03:49:31Z",
-  "1548323": "2026-12-13T01:49:30Z",
   "1548324": "2026-12-13T03:34:23Z",
   "1548325": "2026-12-13T07:34:25Z",
   "1548326": "2026-12-13T08:49:25Z",
@@ -548,6 +498,8 @@
   "1549094": "2026-12-20T01:19:30Z",
   "1549095": "2026-12-20T01:34:46Z",
   "1549096": "2026-12-20T01:19:30Z",
-  "1549105": "2026-12-20T01:34:46Z"
+  "1549097": "2026-12-20T02:04:40Z",
+  "1549105": "2026-12-20T01:34:46Z",
+  "1549108": "2026-12-20T02:04:40Z"
  }
 }
