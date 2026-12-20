@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227534": {
+  "261227536": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 12.8,
-   "customer_hours_observed": 43.0,
-   "customers": 86,
+   "customer_hours_before_first_seen": 0.4,
+   "customer_hours_observed": 0.0,
+   "customers": 10,
    "etr": null,
-   "first_seen": "2026-12-20T13:49:29Z",
-   "id": "261227534",
-   "in_progress_first_seen": "2026-12-20T13:49:29Z",
+   "first_seen": "2026-12-20T14:34:30Z",
+   "id": "261227536",
+   "in_progress_first_seen": "2026-12-20T14:34:30Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-20T14:19:29Z",
-   "lat": 33.4028870152129,
-   "lon": -111.7688558739255,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-20T14:34:30Z",
+   "lat": 33.41573025523495,
+   "lon": -111.58744246985651,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 86,
+   "peak_customers": 10,
    "pending": false,
    "places": [
-    "S 24TH  ST TO S 32ND  ST AND E BROADWAY  RD TO E SOUTHERN  AVE"
+    "N SIGNAL BUTTE  RD TO N MERIDIAN  RD AND E UNIVERSITY  DR TO E BROADWAY  RD"
    ],
    "planned": true,
-   "start": "2026-12-20T13:40:33Z",
+   "start": "2026-12-20T14:32:23Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -159,6 +159,7 @@
   "261227520": "2026-12-20T08:34:27Z",
   "261227523": "2026-12-20T11:04:27Z",
   "261227529": "2026-12-20T12:34:29Z",
-  "261227531": "2026-12-20T12:49:38Z"
+  "261227531": "2026-12-20T12:49:38Z",
+  "261227534": "2026-12-20T14:34:30Z"
  }
 }
