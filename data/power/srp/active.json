@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261227523": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 108.0,
+   "customer_hours_observed": 0.0,
+   "customers": 1023,
+   "etr": null,
+   "first_seen": "2026-12-20T09:19:27Z",
+   "id": "261227523",
+   "in_progress_first_seen": "2026-12-20T09:19:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-20T09:19:27Z",
+   "lat": 33.364058932252846,
+   "lon": -112.2028403589025,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1023,
+   "pending": false,
+   "places": [
+    "S 79TH  AVE TO S 51ST  AVE AND W BASELINE  RD TO W OLNEY  AVE"
+   ],
+   "planned": false,
+   "start": "2026-12-20T09:13:07Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261226475": "2026-12-13T10:34:32Z",
   "261226487": "2026-12-14T02:04:24Z",
