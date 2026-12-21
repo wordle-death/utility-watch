@@ -4,14 +4,14 @@
   "261227566": {
    "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 42.8,
-   "customer_hours_observed": 2293.4275000000002,
+   "customer_hours_observed": 2320.9075000000003,
    "customers": 108,
    "etr": null,
    "first_seen": "2026-12-21T02:49:30Z",
    "id": "261227566",
    "in_progress_first_seen": "2026-12-21T02:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T13:34:28Z",
+   "last_seen": "2026-12-21T13:49:44Z",
    "lat": 33.501928898087,
    "lon": -111.936411481323,
    "max_gap_minutes": 15,
@@ -27,35 +27,34 @@
    "status": null,
    "zips": []
   },
-  "261227575": {
+  "261227591": {
    "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 39.8,
-   "customer_hours_observed": 1032.75,
-   "customers": 243,
+   "customer_hours_before_first_seen": 2.1,
+   "customer_hours_observed": 0.0,
+   "customers": 20,
    "etr": null,
-   "first_seen": "2026-12-21T09:19:28Z",
-   "id": "261227575",
-   "in_progress_first_seen": "2026-12-21T09:19:28Z",
+   "first_seen": "2026-12-21T13:49:44Z",
+   "id": "261227591",
+   "in_progress_first_seen": "2026-12-21T13:49:44Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T13:34:28Z",
-   "lat": 33.4168379771172,
-   "lon": -111.978060624909,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-21T13:49:44Z",
+   "lat": 33.497743428963446,
+   "lon": -112.01359704225601,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 243,
+   "peak_customers": 20,
    "pending": false,
    "places": [
-    "S 40TH  ST TO S PRIEST  DR AND W 1ST  ST TO W BROADWAY  RD"
+    "N 28TH  ST TO N 36TH  ST AND E CAMPBELL  AVE TO E INDIAN SCHOOL  RD"
    ],
    "planned": false,
-   "start": "2026-12-21T09:09:38Z",
+   "start": "2026-12-21T13:43:31Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
   }
  },
  "logged_recent": {
-  "261226579": "2026-12-14T13:49:24Z",
   "261226582": "2026-12-14T23:34:24Z",
   "261226588": "2026-12-14T18:49:25Z",
   "261226591": "2026-12-14T15:49:26Z",
@@ -178,6 +177,7 @@
   "261227539": "2026-12-20T18:04:28Z",
   "261227553": "2026-12-20T22:04:29Z",
   "261227557": "2026-12-20T22:49:31Z",
+  "261227575": "2026-12-21T13:49:44Z",
   "261227583": "2026-12-21T11:34:46Z",
   "261227588": "2026-12-21T13:34:28Z"
  }
