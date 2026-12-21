@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261227566": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 42.8,
+   "customer_hours_observed": 0.0,
+   "customers": 560,
+   "etr": null,
+   "first_seen": "2026-12-21T02:49:30Z",
+   "id": "261227566",
+   "in_progress_first_seen": "2026-12-21T02:49:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-21T02:49:30Z",
+   "lat": 33.501928898087,
+   "lon": -111.936411481323,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 560,
+   "pending": false,
+   "places": [
+    "N JOKAKE  DR TO N MILLER  RD AND E JACKRABBIT  RD TO E INDIAN SCHOOL  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-21T02:44:55Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261226561": "2026-12-14T10:04:25Z",
   "261226561#2": "2026-12-14T10:04:25Z",
