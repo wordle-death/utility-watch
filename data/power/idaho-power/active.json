@@ -4,14 +4,14 @@
   "2600004228": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 13.4,
-   "customer_hours_observed": 29.098333333333336,
+   "customer_hours_observed": 38.848333333333336,
    "customers": 39,
    "etr": "2026-12-21T06:30:00Z",
    "first_seen": "2026-12-21T03:49:44Z",
    "id": "2600004228",
    "in_progress_first_seen": "2026-12-21T03:49:44Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T04:34:30Z",
+   "last_seen": "2026-12-21T04:49:30Z",
    "lat": 43.87632044,
    "lon": -116.44811306,
    "max_gap_minutes": 15,
@@ -27,6 +27,64 @@
    "status": "On-site",
    "zips": [
     "83617"
+   ]
+  },
+  "2600004233": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 10.0,
+   "customer_hours_observed": 0.0,
+   "customers": 19,
+   "etr": "2026-12-21T07:30:00Z",
+   "first_seen": "2026-12-21T04:49:30Z",
+   "id": "2600004233",
+   "in_progress_first_seen": "2026-12-21T04:49:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-21T04:49:30Z",
+   "lat": 44.52358143,
+   "lon": -116.41947741,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 19,
+   "pending": false,
+   "places": [
+    "INDIAN VALLEY"
+   ],
+   "planned": false,
+   "start": "2026-12-21T04:17:56Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83632"
+   ]
+  },
+  "2600004236": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 95.4,
+   "customer_hours_observed": 0.0,
+   "customers": 294,
+   "etr": "2026-12-21T07:30:00Z",
+   "first_seen": "2026-12-21T04:49:30Z",
+   "id": "2600004236",
+   "in_progress_first_seen": "2026-12-21T04:49:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-21T04:49:30Z",
+   "lat": 44.9520718,
+   "lon": -116.15189194,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 294,
+   "pending": false,
+   "places": [
+    "MCCALL",
+    "NEW MEADOWS"
+   ],
+   "planned": false,
+   "start": "2026-12-21T04:30:02Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83638",
+    "83654"
    ]
   }
  },
