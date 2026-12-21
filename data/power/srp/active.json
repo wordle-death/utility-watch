@@ -4,14 +4,14 @@
   "261227615": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 2.8,
-   "customer_hours_observed": 21.755,
+   "customer_hours_observed": 22.499166666666667,
    "customers": 3,
    "etr": null,
    "first_seen": "2026-12-21T17:04:31Z",
    "id": "261227615",
    "in_progress_first_seen": "2026-12-21T17:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T20:34:37Z",
+   "last_seen": "2026-12-21T20:49:30Z",
    "lat": 33.5025647197522,
    "lon": -111.9454797119255,
    "max_gap_minutes": 15,
@@ -27,43 +27,17 @@
    "status": null,
    "zips": []
   },
-  "261227659": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 4.485,
-   "customers": 6,
-   "etr": null,
-   "first_seen": "2026-12-21T19:49:46Z",
-   "id": "261227659",
-   "in_progress_first_seen": "2026-12-21T19:49:46Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-21T20:34:37Z",
-   "lat": 33.5326998536764,
-   "lon": -112.228552645917,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 6,
-   "pending": false,
-   "places": [
-    "N 83RD  AVE TO N 75TH  AVE AND W GLENDALE  AVE TO W MARYLAND  AVE"
-   ],
-   "planned": true,
-   "start": "2026-12-21T19:46:58Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261227668": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 3.278888888888889,
+   "customer_hours_observed": 6.503611111111111,
    "customers": 13,
    "etr": null,
    "first_seen": "2026-12-21T20:19:29Z",
    "id": "261227668",
    "in_progress_first_seen": "2026-12-21T20:19:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T20:34:37Z",
+   "last_seen": "2026-12-21T20:49:30Z",
    "lat": 33.473013177476,
    "lon": -110.83956963086149,
    "max_gap_minutes": 15,
@@ -82,8 +56,6 @@
  },
  "logged_recent": {
   "261226582": "2026-12-14T23:34:24Z",
-  "261226640": "2026-12-14T20:49:24Z",
-  "261226640#2": "2026-12-14T20:49:24Z",
   "261226644": "2026-12-14T23:34:24Z",
   "261226699": "2026-12-15T02:04:23Z",
   "261226701": "2026-12-14T21:19:25Z",
@@ -199,6 +171,7 @@
   "261227621": "2026-12-21T18:04:46Z",
   "261227625": "2026-12-21T20:04:30Z",
   "261227631": "2026-12-21T18:19:31Z",
-  "261227637": "2026-12-21T20:04:30Z"
+  "261227637": "2026-12-21T20:04:30Z",
+  "261227659": "2026-12-21T20:49:30Z"
  }
 }
