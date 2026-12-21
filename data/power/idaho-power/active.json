@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600004228": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 13.4,
-   "customer_hours_observed": 48.76083333333334,
-   "customers": 39,
-   "etr": "2026-12-21T06:30:00Z",
-   "first_seen": "2026-12-21T03:49:44Z",
-   "id": "2600004228",
-   "in_progress_first_seen": "2026-12-21T03:49:44Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T05:04:45Z",
-   "lat": 43.87632044,
-   "lon": -116.44811306,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 39,
-   "pending": false,
-   "places": [
-    "EMMETT"
-   ],
-   "planned": false,
-   "start": "2026-12-21T03:29:10Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83617"
-   ]
-  },
   "2600004233": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 10.0,
-   "customer_hours_observed": 4.829166666666667,
+   "customer_hours_observed": 9.558055555555555,
    "customers": 19,
    "etr": "2026-12-21T07:30:00Z",
    "first_seen": "2026-12-21T04:49:30Z",
    "id": "2600004233",
    "in_progress_first_seen": "2026-12-21T04:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T05:04:45Z",
+   "last_seen": "2026-12-21T05:19:41Z",
    "lat": 44.52358143,
    "lon": -116.41947741,
    "max_gap_minutes": 15,
@@ -60,14 +32,14 @@
   "2600004236": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 95.4,
-   "customer_hours_observed": 74.725,
+   "customer_hours_observed": 147.8983333333333,
    "customers": 294,
    "etr": "2026-12-21T07:30:00Z",
    "first_seen": "2026-12-21T04:49:30Z",
    "id": "2600004236",
    "in_progress_first_seen": "2026-12-21T04:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T05:04:45Z",
+   "last_seen": "2026-12-21T05:19:41Z",
    "lat": 44.9520718,
    "lon": -116.15189194,
    "max_gap_minutes": 15,
@@ -90,17 +62,17 @@
   "2600004239": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 319.2,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 219.51999999999998,
    "customers": 882,
    "etr": "2026-12-21T08:00:00Z",
    "first_seen": "2026-12-21T05:04:45Z",
    "id": "2600004239",
    "in_progress_first_seen": "2026-12-21T05:04:45Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T05:04:45Z",
+   "last_seen": "2026-12-21T05:19:41Z",
    "lat": 44.94141627,
    "lon": -116.11143795,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 882,
    "pending": false,
@@ -111,6 +83,34 @@
    "start": "2026-12-21T04:43:02Z",
    "start_basis": "reported",
    "status": "Assigned",
+   "zips": [
+    "83638"
+   ]
+  },
+  "2600004245": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 186.8,
+   "customer_hours_observed": 0.0,
+   "customers": 618,
+   "etr": "2026-12-21T08:30:00Z",
+   "first_seen": "2026-12-21T05:19:41Z",
+   "id": "2600004245",
+   "in_progress_first_seen": "2026-12-21T05:19:41Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-21T05:19:41Z",
+   "lat": 44.90156721,
+   "lon": -116.10996882,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 618,
+   "pending": false,
+   "places": [
+    "MCCALL"
+   ],
+   "planned": false,
+   "start": "2026-12-21T05:01:33Z",
+   "start_basis": "reported",
+   "status": "Pending",
    "zips": [
     "83638"
    ]
@@ -190,6 +190,7 @@
   "2600004204": "2026-12-20T17:04:47Z",
   "2600004211": "2026-12-20T20:34:30Z",
   "2600004215": "2026-12-20T20:19:28Z",
-  "2600004225": "2026-12-21T02:49:30Z"
+  "2600004225": "2026-12-21T02:49:30Z",
+  "2600004228": "2026-12-21T05:19:41Z"
  }
 }
