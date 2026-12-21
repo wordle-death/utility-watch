@@ -4,14 +4,14 @@
   "261227566": {
    "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 42.8,
-   "customer_hours_observed": 2050.3975,
+   "customer_hours_observed": 2077.9675,
    "customers": 108,
    "etr": null,
    "first_seen": "2026-12-21T02:49:30Z",
    "id": "261227566",
    "in_progress_first_seen": "2026-12-21T02:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T11:19:27Z",
+   "last_seen": "2026-12-21T11:34:46Z",
    "lat": 33.501928898087,
    "lon": -111.936411481323,
    "max_gap_minutes": 15,
@@ -30,14 +30,14 @@
   "261227575": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 39.8,
-   "customer_hours_observed": 485.9325,
+   "customer_hours_observed": 547.965,
    "customers": 243,
    "etr": null,
    "first_seen": "2026-12-21T09:19:28Z",
    "id": "261227575",
    "in_progress_first_seen": "2026-12-21T09:19:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T11:19:27Z",
+   "last_seen": "2026-12-21T11:34:46Z",
    "lat": 33.4168379771172,
    "lon": -111.978060624909,
    "max_gap_minutes": 15,
@@ -49,32 +49,6 @@
    ],
    "planned": false,
    "start": "2026-12-21T09:09:38Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261227583": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 5.5,
-   "customer_hours_observed": 0.0,
-   "customers": 43,
-   "etr": null,
-   "first_seen": "2026-12-21T11:19:27Z",
-   "id": "261227583",
-   "in_progress_first_seen": "2026-12-21T11:19:27Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-21T11:19:27Z",
-   "lat": 33.49653086765505,
-   "lon": -111.945485973985,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 43,
-   "pending": false,
-   "places": [
-    "N JOKAKE  DR TO N 68TH  ST AND E CAMELBACK  RD TO E INDIAN SCHOOL  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-21T11:11:45Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -206,6 +180,7 @@
   "261227537": "2026-12-20T16:34:27Z",
   "261227539": "2026-12-20T18:04:28Z",
   "261227553": "2026-12-20T22:04:29Z",
-  "261227557": "2026-12-20T22:49:31Z"
+  "261227557": "2026-12-20T22:49:31Z",
+  "261227583": "2026-12-21T11:34:46Z"
  }
 }
