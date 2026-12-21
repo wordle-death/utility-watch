@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227599": {
+  "261227618": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 2.7,
-   "customer_hours_observed": 9.757222222222222,
-   "customers": 13,
+   "customer_hours_before_first_seen": 0.3,
+   "customer_hours_observed": 0.0,
+   "customers": 8,
    "etr": null,
-   "first_seen": "2026-12-21T15:49:28Z",
-   "id": "261227599",
-   "in_progress_first_seen": "2026-12-21T15:49:28Z",
+   "first_seen": "2026-12-21T16:49:29Z",
+   "id": "261227618",
+   "in_progress_first_seen": "2026-12-21T16:49:29Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-21T16:34:30Z",
-   "lat": 33.402848627540294,
-   "lon": -112.27874177771949,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-21T16:49:29Z",
+   "lat": 33.238793286888,
+   "lon": -111.5568112311195,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 13,
+   "peak_customers": 8,
    "pending": false,
    "places": [
-    "S 107TH  AVE TO S 99TH  AVE AND W BROADWAY  RD TO W SOUTHERN  AVE"
+    "N GANTZEL  RD TO N KENWORTHY  RD AND E OCOTILLO  RD TO E CHANDLER HEIGHTS  BLVD"
    ],
    "planned": true,
-   "start": "2026-12-21T15:37:14Z",
+   "start": "2026-12-21T16:47:33Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -39,7 +39,6 @@
   "261226603": "2026-12-14T18:04:32Z",
   "261226604": "2026-12-14T18:34:26Z",
   "261226610": "2026-12-14T17:04:26Z",
-  "261226614": "2026-12-14T16:49:24Z",
   "261226627": "2026-12-14T17:19:24Z",
   "261226633": "2026-12-14T18:04:32Z",
   "261226640": "2026-12-14T20:49:24Z",
@@ -153,6 +152,7 @@
   "261227575": "2026-12-21T13:49:44Z",
   "261227583": "2026-12-21T11:34:46Z",
   "261227588": "2026-12-21T13:34:28Z",
-  "261227591": "2026-12-21T16:19:30Z"
+  "261227591": "2026-12-21T16:19:30Z",
+  "261227599": "2026-12-21T16:49:29Z"
  }
 }
