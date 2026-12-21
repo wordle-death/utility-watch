@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004228": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 13.4,
+   "customer_hours_observed": 0.0,
+   "customers": 39,
+   "etr": "2026-12-21T06:30:00Z",
+   "first_seen": "2026-12-21T03:49:44Z",
+   "id": "2600004228",
+   "in_progress_first_seen": "2026-12-21T03:49:44Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-21T03:49:44Z",
+   "lat": 43.87632044,
+   "lon": -116.44811306,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 39,
+   "pending": false,
+   "places": [
+    "EMMETT"
+   ],
+   "planned": false,
+   "start": "2026-12-21T03:29:10Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83617"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003002": "2026-12-14T18:34:26Z",
   "2600003011": "2026-12-15T23:49:24Z",
