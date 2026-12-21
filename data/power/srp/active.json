@@ -4,14 +4,14 @@
   "261227566": {
    "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 42.8,
-   "customer_hours_observed": 2563.4275000000007,
+   "customer_hours_observed": 2590.4875000000006,
    "customers": 108,
    "etr": null,
    "first_seen": "2026-12-21T02:49:30Z",
    "id": "261227566",
    "in_progress_first_seen": "2026-12-21T02:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T16:04:28Z",
+   "last_seen": "2026-12-21T16:19:30Z",
    "lat": 33.501928898087,
    "lon": -111.936411481323,
    "max_gap_minutes": 15,
@@ -27,43 +27,17 @@
    "status": null,
    "zips": []
   },
-  "261227591": {
-   "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 2.1,
-   "customer_hours_observed": 44.91111111111111,
-   "customers": 20,
-   "etr": null,
-   "first_seen": "2026-12-21T13:49:44Z",
-   "id": "261227591",
-   "in_progress_first_seen": "2026-12-21T13:49:44Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-21T16:04:28Z",
-   "lat": 33.497743428963446,
-   "lon": -112.01359704225601,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 20,
-   "pending": false,
-   "places": [
-    "N 28TH  ST TO N 36TH  ST AND E CAMPBELL  AVE TO E INDIAN SCHOOL  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-21T13:43:31Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261227599": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 2.7,
-   "customer_hours_observed": 3.25,
+   "customer_hours_observed": 6.507222222222222,
    "customers": 13,
    "etr": null,
    "first_seen": "2026-12-21T15:49:28Z",
    "id": "261227599",
    "in_progress_first_seen": "2026-12-21T15:49:28Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-21T16:04:28Z",
+   "last_seen": "2026-12-21T16:19:30Z",
    "lat": 33.402848627540294,
    "lon": -112.27874177771949,
    "max_gap_minutes": 15,
@@ -203,6 +177,7 @@
   "261227557": "2026-12-20T22:49:31Z",
   "261227575": "2026-12-21T13:49:44Z",
   "261227583": "2026-12-21T11:34:46Z",
-  "261227588": "2026-12-21T13:34:28Z"
+  "261227588": "2026-12-21T13:34:28Z",
+  "261227591": "2026-12-21T16:19:30Z"
  }
 }
