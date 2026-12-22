@@ -4,14 +4,14 @@
   "2600003895": {
    "cause": "Equipment Upgrade",
    "customer_hours_before_first_seen": 2.5,
-   "customer_hours_observed": 14.975000000000001,
+   "customer_hours_observed": 18.733333333333334,
    "customers": 15,
    "etr": "2026-12-22T20:00:00Z",
    "first_seen": "2026-12-22T16:49:33Z",
    "id": "2600003895",
    "in_progress_first_seen": "2026-12-22T16:49:33Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-22T17:49:27Z",
+   "last_seen": "2026-12-22T18:04:29Z",
    "lat": 43.73007194,
    "lon": -116.65700303,
    "max_gap_minutes": 15,
@@ -29,45 +29,17 @@
     "83607"
    ]
   },
-  "2600004662": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 2.5,
-   "customer_hours_observed": 16.496944444444445,
-   "customers": 11,
-   "etr": "2026-12-22T20:00:00Z",
-   "first_seen": "2026-12-22T16:19:28Z",
-   "id": "2600004662",
-   "in_progress_first_seen": "2026-12-22T16:19:28Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T17:49:27Z",
-   "lat": 42.79747648,
-   "lon": -112.38851688,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 11,
-   "pending": false,
-   "places": [
-    "POCATELLO"
-   ],
-   "planned": false,
-   "start": "2026-12-22T16:05:39Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83204"
-   ]
-  },
   "2600004672": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 50.6,
-   "customer_hours_observed": 37.08444444444444,
+   "customer_hours_observed": 74.41722222222222,
    "customers": 149,
    "etr": "2026-12-22T19:00:00Z",
    "first_seen": "2026-12-22T17:34:31Z",
    "id": "2600004672",
    "in_progress_first_seen": "2026-12-22T17:34:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T17:49:27Z",
+   "last_seen": "2026-12-22T18:04:29Z",
    "lat": 43.67852308,
    "lon": -116.33666086,
    "max_gap_minutes": 15,
@@ -221,6 +193,7 @@
   "2600004633": "2026-12-22T03:04:48Z",
   "2600004639": "2026-12-22T04:49:30Z",
   "2600004640": "2026-12-22T05:34:30Z",
-  "2600004649": "2026-12-22T15:04:31Z"
+  "2600004649": "2026-12-22T15:04:31Z",
+  "2600004662": "2026-12-22T18:04:29Z"
  }
 }
