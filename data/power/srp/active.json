@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261227797": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.7497222222222222,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-22T19:04:30Z",
-   "id": "261227797",
-   "in_progress_first_seen": "2026-12-22T19:04:30Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-22T19:49:29Z",
-   "lat": 33.4889738323747,
-   "lon": -112.292635332917,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N 111TH  AVE TO N 107TH  AVE AND W INDIAN SCHOOL  RD TO W THOMAS  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-22T18:49:44Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261227807": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 211.2,
-   "customer_hours_observed": 496.1716666666667,
+   "customer_hours_observed": 744.9477777777778,
    "customers": 994,
    "etr": null,
    "first_seen": "2026-12-22T19:19:32Z",
    "id": "261227807",
    "in_progress_first_seen": "2026-12-22T19:19:32Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T19:49:29Z",
+   "last_seen": "2026-12-22T20:04:30Z",
    "lat": 33.485195423302144,
    "lon": -112.23092655615349,
    "max_gap_minutes": 15,
@@ -60,7 +34,6 @@
   "261226812": "2026-12-15T22:04:25Z",
   "261226812#2": "2026-12-15T22:04:25Z",
   "261226815": "2026-12-15T21:19:24Z",
-  "261226818": "2026-12-15T20:04:25Z",
   "261226881": "2026-12-16T01:19:24Z",
   "261226883": "2026-12-15T22:04:25Z",
   "261226915": "2026-12-16T02:49:24Z",
@@ -164,6 +137,7 @@
   "261227758": "2026-12-22T19:19:32Z",
   "261227762": "2026-12-22T18:04:29Z",
   "261227766": "2026-12-22T16:19:28Z",
-  "261227767": "2026-12-22T18:19:33Z"
+  "261227767": "2026-12-22T18:19:33Z",
+  "261227797": "2026-12-22T20:04:30Z"
  }
 }
