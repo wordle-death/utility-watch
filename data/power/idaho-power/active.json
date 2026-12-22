@@ -4,14 +4,14 @@
   "2600003895": {
    "cause": "Equipment Upgrade",
    "customer_hours_before_first_seen": 2.5,
-   "customer_hours_observed": 22.616666666666667,
+   "customer_hours_observed": 26.229166666666668,
    "customers": 15,
    "etr": "2026-12-22T20:00:00Z",
    "first_seen": "2026-12-22T16:49:33Z",
    "id": "2600003895",
    "in_progress_first_seen": "2026-12-22T16:49:33Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-22T18:20:01Z",
+   "last_seen": "2026-12-22T18:34:28Z",
    "lat": 43.73007194,
    "lon": -116.65700303,
    "max_gap_minutes": 15,
@@ -27,34 +27,6 @@
    "status": "On-site",
    "zips": [
     "83607"
-   ]
-  },
-  "2600004672": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 50.6,
-   "customer_hours_observed": 112.99166666666667,
-   "customers": 149,
-   "etr": "2026-12-22T19:00:00Z",
-   "first_seen": "2026-12-22T17:34:31Z",
-   "id": "2600004672",
-   "in_progress_first_seen": "2026-12-22T17:34:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T18:20:01Z",
-   "lat": 43.67852308,
-   "lon": -116.33666086,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 149,
-   "pending": false,
-   "places": [
-    "EAGLE"
-   ],
-   "planned": false,
-   "start": "2026-12-22T17:14:08Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83616"
    ]
   }
  },
@@ -75,7 +47,6 @@
   "2600003803": "2026-12-18T19:34:29Z",
   "2600003824": "2026-12-18T18:49:28Z",
   "2600003827": "2026-12-21T18:04:46Z",
-  "2600003908": "2026-12-15T18:34:24Z",
   "2600003911": "2026-12-15T19:34:24Z",
   "2600003913": "2026-12-15T19:19:25Z",
   "2600003917": "2026-12-15T19:49:24Z",
@@ -193,6 +164,7 @@
   "2600004639": "2026-12-22T04:49:30Z",
   "2600004640": "2026-12-22T05:34:30Z",
   "2600004649": "2026-12-22T15:04:31Z",
-  "2600004662": "2026-12-22T18:04:29Z"
+  "2600004662": "2026-12-22T18:04:29Z",
+  "2600004672": "2026-12-22T18:34:28Z"
  }
 }
