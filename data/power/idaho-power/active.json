@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004700": {
+   "cause": "Not Found",
+   "customer_hours_before_first_seen": 4.2,
+   "customer_hours_observed": 0.0,
+   "customers": 11,
+   "etr": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-22T22:49:31Z",
+   "id": "2600004700",
+   "in_progress_first_seen": "2026-12-22T22:49:31Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-22T22:49:31Z",
+   "lat": 43.58154378,
+   "lon": -116.55135353,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 11,
+   "pending": false,
+   "places": [
+    "NAMPA"
+   ],
+   "planned": false,
+   "start": "2026-12-22T22:26:45Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83687"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003011": "2026-12-15T23:49:24Z",
   "2600003013": "2026-12-16T20:19:26Z",
