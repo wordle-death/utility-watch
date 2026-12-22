@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261227847": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 24.8,
+   "customer_hours_observed": 0.0,
+   "customers": 1104,
+   "etr": null,
+   "first_seen": "2026-12-22T21:49:30Z",
+   "id": "261227847",
+   "in_progress_first_seen": "2026-12-22T21:49:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-22T21:49:30Z",
+   "lat": 33.49706942308255,
+   "lon": -112.2086711052795,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1104,
+   "pending": false,
+   "places": [
+    "N 75TH  AVE TO N 63RD  AVE AND W CAMELBACK  RD TO W OSBORN  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-22T21:48:09Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261226791": "2026-12-15T23:34:50Z",
   "261226812": "2026-12-15T22:04:25Z",
