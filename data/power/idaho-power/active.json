@@ -1,17 +1,45 @@
 {
  "empty_streak": 0,
  "events": {
+  "2600003895": {
+   "cause": "Equipment Upgrade",
+   "customer_hours_before_first_seen": 2.5,
+   "customer_hours_observed": 0.0,
+   "customers": 15,
+   "etr": "2026-12-22T20:00:00Z",
+   "first_seen": "2026-12-22T16:49:33Z",
+   "id": "2600003895",
+   "in_progress_first_seen": "2026-12-22T16:49:33Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-22T16:49:33Z",
+   "lat": 43.73007194,
+   "lon": -116.65700303,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 15,
+   "pending": false,
+   "places": [
+    "CALDWELL"
+   ],
+   "planned": true,
+   "start": "2026-12-22T16:39:23Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83607"
+   ]
+  },
   "2600004662": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 2.5,
-   "customer_hours_observed": 2.7591666666666668,
+   "customer_hours_observed": 5.5152777777777775,
    "customers": 11,
    "etr": "2026-12-22T20:00:00Z",
    "first_seen": "2026-12-22T16:19:28Z",
    "id": "2600004662",
    "in_progress_first_seen": "2026-12-22T16:19:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T16:34:31Z",
+   "last_seen": "2026-12-22T16:49:33Z",
    "lat": 42.79747648,
    "lon": -112.38851688,
    "max_gap_minutes": 15,
