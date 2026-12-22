@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600004649": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 2.5,
-   "customer_hours_observed": 0.0,
-   "customers": 10,
-   "etr": null,
-   "first_seen": "2026-12-22T14:49:31Z",
-   "id": "2600004649",
-   "in_progress_first_seen": "2026-12-22T14:49:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T14:49:31Z",
-   "lat": 44.91113243,
-   "lon": -116.11744431,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 10,
-   "pending": false,
-   "places": [
-    "MCCALL"
-   ],
-   "planned": false,
-   "start": "2026-12-22T14:34:30Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83638"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003011": "2026-12-15T23:49:24Z",
   "2600003013": "2026-12-16T20:19:26Z",
@@ -164,6 +135,7 @@
   "2600004613": "2026-12-22T02:34:29Z",
   "2600004633": "2026-12-22T03:04:48Z",
   "2600004639": "2026-12-22T04:49:30Z",
-  "2600004640": "2026-12-22T05:34:30Z"
+  "2600004640": "2026-12-22T05:34:30Z",
+  "2600004649": "2026-12-22T15:04:31Z"
  }
 }
