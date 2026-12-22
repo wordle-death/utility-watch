@@ -4,14 +4,14 @@
   "261227758": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 7.1,
-   "customer_hours_observed": 87.98777777777775,
+   "customer_hours_observed": 99.03666666666663,
    "customers": 44,
    "etr": null,
    "first_seen": "2026-12-22T16:04:30Z",
    "id": "261227758",
    "in_progress_first_seen": "2026-12-22T16:04:30Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-22T18:04:29Z",
+   "last_seen": "2026-12-22T18:19:33Z",
    "lat": 33.55753584831585,
    "lon": -112.17097785901299,
    "max_gap_minutes": 15,
@@ -26,32 +26,6 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
-  },
-  "261227767": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 2.499722222222222,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-22T15:34:30Z",
-   "id": "261227767",
-   "in_progress_first_seen": "2026-12-22T15:34:30Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-22T18:04:29Z",
-   "lat": 33.2957916174121,
-   "lon": -112.016634271523,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "S 24TH  ST TO S 40TH  ST AND E FRYE  RD TO E SOUTH MOUNTAIN  FWY"
-   ],
-   "planned": true,
-   "start": "2026-12-22T15:33:14Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
   }
  },
  "logged_recent": {
@@ -59,7 +33,6 @@
   "261226803": "2026-12-15T18:34:24Z",
   "261226805": "2026-12-15T21:19:24Z",
   "261226808": "2026-12-15T19:04:25Z",
-  "261226810": "2026-12-15T18:19:31Z",
   "261226811": "2026-12-15T19:19:25Z",
   "261226812": "2026-12-15T22:04:25Z",
   "261226812#2": "2026-12-15T22:04:25Z",
@@ -68,7 +41,6 @@
   "261226820": "2026-12-15T18:34:24Z",
   "261226829": "2026-12-15T18:34:24Z",
   "261226831": "2026-12-15T19:04:25Z",
-  "261226848": "2026-12-15T18:19:31Z",
   "261226852": "2026-12-15T19:19:25Z",
   "261226881": "2026-12-16T01:19:24Z",
   "261226883": "2026-12-15T22:04:25Z",
@@ -171,6 +143,7 @@
   "261227754": "2026-12-22T16:49:33Z",
   "261227756": "2026-12-22T17:34:31Z",
   "261227762": "2026-12-22T18:04:29Z",
-  "261227766": "2026-12-22T16:19:28Z"
+  "261227766": "2026-12-22T16:19:28Z",
+  "261227767": "2026-12-22T18:19:33Z"
  }
 }
