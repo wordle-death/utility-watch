@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261227725": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.4,
+   "customer_hours_observed": 0.0,
+   "customers": 9,
+   "etr": null,
+   "first_seen": "2026-12-22T02:34:29Z",
+   "id": "261227725",
+   "in_progress_first_seen": "2026-12-22T02:34:29Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-22T02:34:29Z",
+   "lat": 33.2211888746181,
+   "lon": -111.84269041735851,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 9,
+   "pending": false,
+   "places": [
+    "S ALMA SCHOOL  RD TO S MCQUEEN  RD AND W CHANDLER HEIGHTS  RD TO E RIGGS  RD"
+   ],
+   "planned": true,
+   "start": "2026-12-22T02:31:56Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261226769": "2026-12-15T02:49:24Z",
   "261226784": "2026-12-15T13:19:24Z",
