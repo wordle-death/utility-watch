@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004695": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 5.7,
+   "customer_hours_observed": 0.0,
+   "customers": 19,
+   "etr": "2026-12-22T22:30:00Z",
+   "first_seen": "2026-12-22T21:19:30Z",
+   "id": "2600004695",
+   "in_progress_first_seen": "2026-12-22T21:19:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-22T21:19:30Z",
+   "lat": 43.61324594,
+   "lon": -116.26576001,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 19,
+   "pending": false,
+   "places": [
+    "BOISE"
+   ],
+   "planned": false,
+   "start": "2026-12-22T21:01:24Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83704"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003011": "2026-12-15T23:49:24Z",
   "2600003013": "2026-12-16T20:19:26Z",
