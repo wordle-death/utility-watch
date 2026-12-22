@@ -4,14 +4,14 @@
   "2600004239": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 319.2,
-   "customer_hours_observed": 8810.21416666667,
+   "customer_hours_observed": 8841.823055555558,
    "customers": 128,
    "etr": "2026-12-22T05:00:00Z",
    "first_seen": "2026-12-21T05:04:45Z",
    "id": "2600004239",
    "in_progress_first_seen": "2026-12-21T05:04:45Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T04:34:41Z",
+   "last_seen": "2026-12-22T04:49:30Z",
    "lat": 44.94141627,
    "lon": -116.11143795,
    "max_gap_minutes": 15,
@@ -29,48 +29,20 @@
     "83638"
    ]
   },
-  "2600004639": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 6.9,
-   "customer_hours_observed": 14.302777777777777,
-   "customers": 19,
-   "etr": "2026-12-22T05:30:00Z",
-   "first_seen": "2026-12-22T03:49:31Z",
-   "id": "2600004639",
-   "in_progress_first_seen": "2026-12-22T03:49:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T04:34:41Z",
-   "lat": 43.46978559,
-   "lon": -116.47350175,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 19,
-   "pending": false,
-   "places": [
-    "KUNA"
-   ],
-   "planned": false,
-   "start": "2026-12-22T03:27:46Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83634"
-   ]
-  },
   "2600004640": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 23.1,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 19.261666666666667,
    "customers": 78,
    "etr": "2026-12-22T06:00:00Z",
    "first_seen": "2026-12-22T04:34:41Z",
    "id": "2600004640",
    "in_progress_first_seen": "2026-12-22T04:34:41Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T04:34:41Z",
+   "last_seen": "2026-12-22T04:49:30Z",
    "lat": 43.61275816,
    "lon": -116.29553719,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 78,
    "pending": false,
@@ -80,7 +52,7 @@
    "planned": false,
    "start": "2026-12-22T04:16:54Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83704"
    ]
@@ -219,6 +191,7 @@
   "2600004583": "2026-12-22T01:34:28Z",
   "2600004601": "2026-12-21T23:34:30Z",
   "2600004613": "2026-12-22T02:34:29Z",
-  "2600004633": "2026-12-22T03:04:48Z"
+  "2600004633": "2026-12-22T03:04:48Z",
+  "2600004639": "2026-12-22T04:49:30Z"
  }
 }
