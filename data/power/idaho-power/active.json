@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004689": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 9.9,
+   "customer_hours_observed": 0.0,
+   "customers": 27,
+   "etr": "2026-12-22T23:00:00Z",
+   "first_seen": "2026-12-22T19:34:30Z",
+   "id": "2600004689",
+   "in_progress_first_seen": "2026-12-22T19:34:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-22T19:34:30Z",
+   "lat": 43.86744022,
+   "lon": -116.51047433,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 27,
+   "pending": false,
+   "places": [
+    "EMMETT"
+   ],
+   "planned": false,
+   "start": "2026-12-22T19:12:34Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83617"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003011": "2026-12-15T23:49:24Z",
   "2600003013": "2026-12-16T20:19:26Z",
@@ -18,7 +47,6 @@
   "2600003824": "2026-12-18T18:49:28Z",
   "2600003827": "2026-12-21T18:04:46Z",
   "2600003895": "2026-12-22T19:04:30Z",
-  "2600003911": "2026-12-15T19:34:24Z",
   "2600003917": "2026-12-15T19:49:24Z",
   "2600003923": "2026-12-15T22:19:25Z",
   "2600003925": "2026-12-15T20:04:25Z",
