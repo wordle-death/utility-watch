@@ -4,14 +4,14 @@
   "2600004239": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 319.2,
-   "customer_hours_observed": 8333.290833333333,
+   "customer_hours_observed": 8379.001944444444,
    "customers": 187,
    "etr": "2026-12-22T05:00:00Z",
    "first_seen": "2026-12-21T05:04:45Z",
    "id": "2600004239",
    "in_progress_first_seen": "2026-12-21T05:04:45Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T01:04:48Z",
+   "last_seen": "2026-12-22T01:19:28Z",
    "lat": 44.94141627,
    "lon": -116.11143795,
    "max_gap_minutes": 15,
@@ -29,45 +29,17 @@
     "83638"
    ]
   },
-  "2600004422": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 3.0,
-   "customer_hours_observed": 130.7972222222222,
-   "customers": 10,
-   "etr": "2026-12-22T01:00:00Z",
-   "first_seen": "2026-12-21T15:19:31Z",
-   "id": "2600004422",
-   "in_progress_first_seen": "2026-12-21T15:19:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T01:04:48Z",
-   "lat": 44.91113243,
-   "lon": -116.11744431,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 17,
-   "pending": false,
-   "places": [
-    "MCCALL"
-   ],
-   "planned": false,
-   "start": "2026-12-21T15:01:41Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83638"
-   ]
-  },
   "2600004557": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 80.9,
-   "customer_hours_observed": 104.61611111111111,
+   "customer_hours_observed": 109.99388888888889,
    "customers": 22,
    "etr": "2026-12-22T00:00:00Z",
    "first_seen": "2026-12-21T20:19:29Z",
    "id": "2600004557",
    "in_progress_first_seen": "2026-12-21T20:19:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T01:04:48Z",
+   "last_seen": "2026-12-22T01:19:28Z",
    "lat": 44.93299235,
    "lon": -116.13008945,
    "max_gap_minutes": 15,
@@ -88,14 +60,14 @@
   "2600004583": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 93.1,
-   "customer_hours_observed": 115.86666666666667,
+   "customer_hours_observed": 132.0,
    "customers": 66,
    "etr": null,
    "first_seen": "2026-12-21T23:19:28Z",
    "id": "2600004583",
    "in_progress_first_seen": "2026-12-21T23:19:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T01:04:48Z",
+   "last_seen": "2026-12-22T01:19:28Z",
    "lat": 44.94681838,
    "lon": -116.10406022,
    "max_gap_minutes": 15,
@@ -111,6 +83,36 @@
    "status": "Assigned",
    "zips": [
     "83638"
+   ]
+  },
+  "2600004613": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 220.9,
+   "customer_hours_observed": 0.0,
+   "customers": 139,
+   "etr": null,
+   "first_seen": "2026-12-22T01:19:28Z",
+   "id": "2600004613",
+   "in_progress_first_seen": "2026-12-22T01:19:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-22T01:19:28Z",
+   "lat": 44.91701178,
+   "lon": -115.49544238,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 139,
+   "pending": false,
+   "places": [
+    "MCCALL",
+    "YELLOW PINE"
+   ],
+   "planned": false,
+   "start": "2026-12-21T23:44:07Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83638",
+    "83677"
    ]
   }
  },
@@ -228,6 +230,7 @@
   "2600004403": "2026-12-21T16:49:29Z",
   "2600004415": "2026-12-21T16:19:30Z",
   "2600004420": "2026-12-21T17:34:29Z",
+  "2600004422": "2026-12-22T01:19:28Z",
   "2600004447": "2026-12-21T17:34:29Z",
   "2600004452": "2026-12-21T16:49:29Z",
   "2600004454": "2026-12-21T16:49:29Z",
