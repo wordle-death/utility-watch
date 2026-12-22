@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261227807": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 211.2,
-   "customer_hours_observed": 993.1716666666666,
-   "customers": 994,
-   "etr": null,
-   "first_seen": "2026-12-22T19:19:32Z",
-   "id": "261227807",
-   "in_progress_first_seen": "2026-12-22T19:19:32Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-22T20:19:29Z",
-   "lat": 33.485195423302144,
-   "lon": -112.23092655615349,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 994,
-   "pending": false,
-   "places": [
-    "N 87TH  AVE TO N 71ST  AVE AND W INDIAN SCHOOL  RD TO W ENCANTO  BLVD"
-   ],
-   "planned": false,
-   "start": "2026-12-22T19:06:47Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261226791": "2026-12-15T23:34:50Z",
   "261226805": "2026-12-15T21:19:24Z",
@@ -138,6 +111,7 @@
   "261227762": "2026-12-22T18:04:29Z",
   "261227766": "2026-12-22T16:19:28Z",
   "261227767": "2026-12-22T18:19:33Z",
-  "261227797": "2026-12-22T20:04:30Z"
+  "261227797": "2026-12-22T20:04:30Z",
+  "261227807": "2026-12-22T20:34:30Z"
  }
 }
