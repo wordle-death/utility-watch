@@ -4,19 +4,19 @@
   "2600004733": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 18.2,
-   "customer_hours_observed": 0.0,
-   "customers": 61,
+   "customer_hours_observed": 15.25,
+   "customers": 200,
    "etr": "2026-12-23T16:30:00Z",
    "first_seen": "2026-12-23T14:04:31Z",
    "id": "2600004733",
    "in_progress_first_seen": "2026-12-23T14:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T14:04:31Z",
+   "last_seen": "2026-12-23T14:19:31Z",
    "lat": 42.63938494,
    "lon": -113.02548333,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 61,
+   "peak_customers": 200,
    "pending": false,
    "places": [
     "AMERICAN FALLS"
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-23T13:46:34Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "Assigned",
    "zips": [
     "83211"
    ]
