@@ -4,14 +4,14 @@
   "2600004733": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 18.2,
-   "customer_hours_observed": 88.3975,
-   "customers": 31,
-   "etr": "2026-12-23T16:30:00Z",
+   "customer_hours_observed": 96.13888888888889,
+   "customers": 30,
+   "etr": "2026-12-23T16:00:00Z",
    "first_seen": "2026-12-23T14:04:31Z",
    "id": "2600004733",
    "in_progress_first_seen": "2026-12-23T14:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T15:19:30Z",
+   "last_seen": "2026-12-23T15:34:29Z",
    "lat": 42.63938494,
    "lon": -113.02548333,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600004737": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 7.4,
-   "customer_hours_observed": 14.255277777777778,
+   "customer_hours_observed": 19.0,
    "customers": 19,
    "etr": "2026-12-23T18:00:00Z",
    "first_seen": "2026-12-23T14:34:29Z",
    "id": "2600004737",
    "in_progress_first_seen": "2026-12-23T14:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T15:19:30Z",
+   "last_seen": "2026-12-23T15:34:29Z",
    "lat": 42.49366344,
    "lon": -114.32404676,
    "max_gap_minutes": 15,
@@ -60,14 +60,14 @@
   "2600004741": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 31.5,
-   "customer_hours_observed": 61.5,
+   "customer_hours_observed": 92.21583333333334,
    "customers": 123,
    "etr": "2026-12-23T16:30:00Z",
    "first_seen": "2026-12-23T14:49:30Z",
    "id": "2600004741",
    "in_progress_first_seen": "2026-12-23T14:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T15:19:30Z",
+   "last_seen": "2026-12-23T15:34:29Z",
    "lat": 43.63170418,
    "lon": -116.31117747,
    "max_gap_minutes": 15,
@@ -84,6 +84,34 @@
    "zips": [
     "83704",
     "83713"
+   ]
+  },
+  "2600004762": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 10.9,
+   "customer_hours_observed": 0.0,
+   "customers": 21,
+   "etr": "2026-12-23T17:00:00Z",
+   "first_seen": "2026-12-23T15:34:29Z",
+   "id": "2600004762",
+   "in_progress_first_seen": "2026-12-23T15:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-23T15:34:29Z",
+   "lat": 43.64781578,
+   "lon": -116.41208629,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 21,
+   "pending": false,
+   "places": [
+    "MERIDIAN"
+   ],
+   "planned": false,
+   "start": "2026-12-23T15:03:26Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83646"
    ]
   }
  },
