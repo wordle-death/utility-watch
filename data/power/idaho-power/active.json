@@ -4,14 +4,14 @@
   "2600004805": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 4.1,
-   "customer_hours_observed": 27.49722222222222,
+   "customer_hours_observed": 29.994444444444444,
    "customers": 10,
    "etr": "2026-12-24T00:00:00Z",
    "first_seen": "2026-12-23T18:49:29Z",
    "id": "2600004805",
    "in_progress_first_seen": "2026-12-23T18:49:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T21:34:28Z",
+   "last_seen": "2026-12-23T21:49:27Z",
    "lat": 42.67759833,
    "lon": -114.44732065,
    "max_gap_minutes": 15,
@@ -27,34 +27,6 @@
    "status": "On-site",
    "zips": [
     "83338"
-   ]
-  },
-  "2600004824": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 9.3,
-   "customer_hours_observed": 38.76166666666667,
-   "customers": 39,
-   "etr": "2026-12-24T00:00:00Z",
-   "first_seen": "2026-12-23T20:34:50Z",
-   "id": "2600004824",
-   "in_progress_first_seen": "2026-12-23T20:34:50Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T21:34:28Z",
-   "lat": 44.66247192,
-   "lon": -116.09271605,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 39,
-   "pending": false,
-   "places": [
-    "DONNELLY"
-   ],
-   "planned": false,
-   "start": "2026-12-23T20:20:35Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83615"
    ]
   }
  },
@@ -183,6 +155,7 @@
   "2600004741": "2026-12-23T18:19:27Z",
   "2600004762": "2026-12-23T16:49:29Z",
   "2600004788": "2026-12-23T17:04:49Z",
-  "2600004811": "2026-12-23T19:34:36Z"
+  "2600004811": "2026-12-23T19:34:36Z",
+  "2600004824": "2026-12-23T21:49:27Z"
  }
 }
