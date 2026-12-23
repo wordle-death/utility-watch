@@ -1,47 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600004722": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 45.0,
-   "customer_hours_observed": 382.47166666666664,
-   "customers": 102,
-   "etr": "2026-12-23T09:30:00Z",
-   "first_seen": "2026-12-23T05:34:29Z",
-   "id": "2600004722",
-   "in_progress_first_seen": "2026-12-23T05:34:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T09:19:28Z",
-   "lat": 43.00388886,
-   "lon": -114.9989914,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 102,
-   "pending": false,
-   "places": [
-    "BLISS",
-    "KING HILL"
-   ],
-   "planned": false,
-   "start": "2026-12-23T05:08:00Z",
-   "start_basis": "reported",
-   "status": "On the Way",
-   "zips": [
-    "83314",
-    "83633"
-   ]
-  },
   "2600004727": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 3.3,
-   "customer_hours_observed": 5.503055555555555,
+   "customer_hours_observed": 8.301944444444445,
    "customers": 11,
    "etr": "2026-12-23T12:30:00Z",
    "first_seen": "2026-12-23T08:49:27Z",
    "id": "2600004727",
    "in_progress_first_seen": "2026-12-23T08:49:27Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T09:19:28Z",
+   "last_seen": "2026-12-23T09:34:44Z",
    "lat": 43.49780336,
    "lon": -114.36167604,
    "max_gap_minutes": 15,
@@ -183,6 +153,7 @@
   "2600004689": "2026-12-22T20:04:30Z",
   "2600004695": "2026-12-22T21:49:30Z",
   "2600004700": "2026-12-22T23:19:29Z",
+  "2600004722": "2026-12-23T09:34:44Z",
   "2600004724": "2026-12-23T08:34:31Z",
   "2600004725": "2026-12-23T09:19:28Z"
  }
