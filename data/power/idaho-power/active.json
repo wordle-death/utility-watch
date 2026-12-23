@@ -4,14 +4,14 @@
   "2600004722": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 45.0,
-   "customer_hours_observed": 280.5,
+   "customer_hours_observed": 306.0566666666667,
    "customers": 102,
    "etr": "2026-12-23T09:30:00Z",
    "first_seen": "2026-12-23T05:34:29Z",
    "id": "2600004722",
    "in_progress_first_seen": "2026-12-23T05:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T08:19:29Z",
+   "last_seen": "2026-12-23T08:34:31Z",
    "lat": 43.00388886,
    "lon": -114.9989914,
    "max_gap_minutes": 15,
@@ -31,45 +31,17 @@
     "83633"
    ]
   },
-  "2600004724": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 25.7,
-   "customer_hours_observed": 155.97111111111113,
-   "customers": 104,
-   "etr": "2026-12-23T08:30:00Z",
-   "first_seen": "2026-12-23T06:49:30Z",
-   "id": "2600004724",
-   "in_progress_first_seen": "2026-12-23T06:49:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T08:19:29Z",
-   "lat": 43.6094339,
-   "lon": -116.23556371,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 104,
-   "pending": false,
-   "places": [
-    "BOISE"
-   ],
-   "planned": false,
-   "start": "2026-12-23T06:34:39Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83706"
-   ]
-  },
   "2600004725": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 10.6,
-   "customer_hours_observed": 35.0,
+   "customer_hours_observed": 42.01555555555555,
    "customers": 28,
    "etr": "2026-12-23T10:00:00Z",
    "first_seen": "2026-12-23T07:04:29Z",
    "id": "2600004725",
    "in_progress_first_seen": "2026-12-23T07:04:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T08:19:29Z",
+   "last_seen": "2026-12-23T08:34:31Z",
    "lat": 42.92729551,
    "lon": -115.05286092,
    "max_gap_minutes": 15,
@@ -212,6 +184,7 @@
   "2600004672": "2026-12-22T18:34:28Z",
   "2600004689": "2026-12-22T20:04:30Z",
   "2600004695": "2026-12-22T21:49:30Z",
-  "2600004700": "2026-12-22T23:19:29Z"
+  "2600004700": "2026-12-22T23:19:29Z",
+  "2600004724": "2026-12-23T08:34:31Z"
  }
 }
