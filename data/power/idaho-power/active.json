@@ -4,14 +4,14 @@
   "2600004722": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 45.0,
-   "customer_hours_observed": 357.0283333333333,
+   "customer_hours_observed": 382.47166666666664,
    "customers": 102,
    "etr": "2026-12-23T09:30:00Z",
    "first_seen": "2026-12-23T05:34:29Z",
    "id": "2600004722",
    "in_progress_first_seen": "2026-12-23T05:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T09:04:30Z",
+   "last_seen": "2026-12-23T09:19:28Z",
    "lat": 43.00388886,
    "lon": -114.9989914,
    "max_gap_minutes": 15,
@@ -31,47 +31,17 @@
     "83633"
    ]
   },
-  "2600004725": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 10.6,
-   "customer_hours_observed": 56.007777777777775,
-   "customers": 28,
-   "etr": "2026-12-23T10:00:00Z",
-   "first_seen": "2026-12-23T07:04:29Z",
-   "id": "2600004725",
-   "in_progress_first_seen": "2026-12-23T07:04:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T09:04:30Z",
-   "lat": 42.92729551,
-   "lon": -115.05286092,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 28,
-   "pending": false,
-   "places": [
-    "BLISS",
-    "KING HILL"
-   ],
-   "planned": false,
-   "start": "2026-12-23T06:41:48Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83314",
-    "83633"
-   ]
-  },
   "2600004727": {
-   "cause": "Under Investigation",
+   "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 3.3,
-   "customer_hours_observed": 2.7591666666666668,
+   "customer_hours_observed": 5.503055555555555,
    "customers": 11,
    "etr": "2026-12-23T12:30:00Z",
    "first_seen": "2026-12-23T08:49:27Z",
    "id": "2600004727",
    "in_progress_first_seen": "2026-12-23T08:49:27Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T09:04:30Z",
+   "last_seen": "2026-12-23T09:19:28Z",
    "lat": 43.49780336,
    "lon": -114.36167604,
    "max_gap_minutes": 15,
@@ -84,7 +54,7 @@
    "planned": false,
    "start": "2026-12-23T08:31:11Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83333"
    ]
@@ -213,6 +183,7 @@
   "2600004689": "2026-12-22T20:04:30Z",
   "2600004695": "2026-12-22T21:49:30Z",
   "2600004700": "2026-12-22T23:19:29Z",
-  "2600004724": "2026-12-23T08:34:31Z"
+  "2600004724": "2026-12-23T08:34:31Z",
+  "2600004725": "2026-12-23T09:19:28Z"
  }
 }
