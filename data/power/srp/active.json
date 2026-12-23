@@ -4,14 +4,14 @@
   "261227937": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 118.2,
-   "customer_hours_observed": 462.51138888888886,
+   "customer_hours_observed": 462.7558333333333,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-23T15:19:30Z",
    "id": "261227937",
    "in_progress_first_seen": "2026-12-23T15:19:30Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-23T16:34:49Z",
+   "last_seen": "2026-12-23T16:49:29Z",
    "lat": 33.471919417978796,
    "lon": -112.1600083177045,
    "max_gap_minutes": 15,
@@ -23,32 +23,6 @@
    ],
    "planned": true,
    "start": "2026-12-23T15:11:49Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261227943": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.9,
-   "customer_hours_observed": 6.795,
-   "customers": 9,
-   "etr": null,
-   "first_seen": "2026-12-23T15:49:31Z",
-   "id": "261227943",
-   "in_progress_first_seen": "2026-12-23T15:49:31Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-23T16:34:49Z",
-   "lat": 33.45642263420735,
-   "lon": -111.704141786433,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 9,
-   "pending": false,
-   "places": [
-    "N 56TH  ST TO N RECKER  RD AND E HERMOSA VISTA  DR TO E MCKELLIPS  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-23T15:43:48Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -166,6 +140,7 @@
   "261227915": "2026-12-23T10:04:28Z",
   "261227921": "2026-12-23T15:19:30Z",
   "261227921#2": "2026-12-23T14:34:29Z",
-  "261227923": "2026-12-23T12:34:28Z"
+  "261227923": "2026-12-23T12:34:28Z",
+  "261227943": "2026-12-23T16:49:29Z"
  }
 }
