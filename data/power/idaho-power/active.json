@@ -4,14 +4,14 @@
   "2600004722": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 45.0,
-   "customer_hours_observed": 127.52833333333334,
+   "customer_hours_observed": 153.0,
    "customers": 102,
    "etr": "2026-12-23T08:30:00Z",
    "first_seen": "2026-12-23T05:34:29Z",
    "id": "2600004722",
    "in_progress_first_seen": "2026-12-23T05:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T06:49:30Z",
+   "last_seen": "2026-12-23T07:04:29Z",
    "lat": 43.00388886,
    "lon": -114.9989914,
    "max_gap_minutes": 15,
@@ -34,17 +34,17 @@
   "2600004724": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 25.7,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 25.971111111111114,
    "customers": 104,
    "etr": "2026-12-23T08:30:00Z",
    "first_seen": "2026-12-23T06:49:30Z",
    "id": "2600004724",
    "in_progress_first_seen": "2026-12-23T06:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T06:49:30Z",
+   "last_seen": "2026-12-23T07:04:29Z",
    "lat": 43.6094339,
    "lon": -116.23556371,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 104,
    "pending": false,
@@ -57,6 +57,36 @@
    "status": "Assigned",
    "zips": [
     "83706"
+   ]
+  },
+  "2600004725": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 10.6,
+   "customer_hours_observed": 0.0,
+   "customers": 28,
+   "etr": "2026-12-23T10:00:00Z",
+   "first_seen": "2026-12-23T07:04:29Z",
+   "id": "2600004725",
+   "in_progress_first_seen": "2026-12-23T07:04:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-23T07:04:29Z",
+   "lat": 42.92729551,
+   "lon": -115.05286092,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 28,
+   "pending": false,
+   "places": [
+    "BLISS",
+    "KING HILL"
+   ],
+   "planned": false,
+   "start": "2026-12-23T06:41:48Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83314",
+    "83633"
    ]
   }
  },
