@@ -4,14 +4,14 @@
   "261227921": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 56.224999999999994,
+   "customer_hours_observed": 67.4125,
    "customers": 45,
    "etr": null,
    "first_seen": "2026-12-23T11:04:35Z",
    "id": "261227921",
    "in_progress_first_seen": "2026-12-23T11:04:35Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T12:19:33Z",
+   "last_seen": "2026-12-23T12:34:28Z",
    "lat": 33.37235564142545,
    "lon": -112.1535845312095,
    "max_gap_minutes": 15,
@@ -26,37 +26,10 @@
    "start_basis": "reported",
    "status": null,
    "zips": []
-  },
-  "261227923": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.7,
-   "customer_hours_observed": 1.0022222222222221,
-   "customers": 4,
-   "etr": null,
-   "first_seen": "2026-12-23T12:04:31Z",
-   "id": "261227923",
-   "in_progress_first_seen": "2026-12-23T12:04:31Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-23T12:19:33Z",
-   "lat": 33.40888838348205,
-   "lon": -112.0962925913505,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 4,
-   "pending": false,
-   "places": [
-    "S 19TH  AVE TO S 15TH  AVE AND W LOWER BUCKEYE  RD TO W ROESER  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-23T11:54:32Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
   }
  },
  "logged_recent": {
   "261226938": "2026-12-16T19:34:25Z",
-  "261226946": "2026-12-16T12:19:45Z",
   "261226950": "2026-12-16T14:04:25Z",
   "261226955": "2026-12-16T17:34:24Z",
   "261226957": "2026-12-16T14:49:26Z",
@@ -167,6 +140,7 @@
   "261227890#2": "2026-12-23T07:19:28Z",
   "261227891": "2026-12-23T03:32:31Z",
   "261227897": "2026-12-23T05:49:29Z",
-  "261227915": "2026-12-23T10:04:28Z"
+  "261227915": "2026-12-23T10:04:28Z",
+  "261227923": "2026-12-23T12:34:28Z"
  }
 }
