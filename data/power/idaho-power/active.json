@@ -4,14 +4,14 @@
   "2600004733": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 18.2,
-   "customer_hours_observed": 65.13888888888889,
+   "customer_hours_observed": 72.8975,
    "customers": 31,
    "etr": "2026-12-23T16:30:00Z",
    "first_seen": "2026-12-23T14:04:31Z",
    "id": "2600004733",
    "in_progress_first_seen": "2026-12-23T14:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T14:34:29Z",
+   "last_seen": "2026-12-23T14:49:30Z",
    "lat": 42.63938494,
    "lon": -113.02548333,
    "max_gap_minutes": 15,
@@ -32,17 +32,17 @@
   "2600004737": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 7.4,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 4.755277777777778,
    "customers": 19,
    "etr": "2026-12-23T18:00:00Z",
    "first_seen": "2026-12-23T14:34:29Z",
    "id": "2600004737",
    "in_progress_first_seen": "2026-12-23T14:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-23T14:34:29Z",
+   "last_seen": "2026-12-23T14:49:30Z",
    "lat": 42.49366344,
    "lon": -114.32404676,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 19,
    "pending": false,
@@ -52,9 +52,38 @@
    "planned": false,
    "start": "2026-12-23T14:10:58Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83334"
+   ]
+  },
+  "2600004741": {
+   "cause": "Not Found",
+   "customer_hours_before_first_seen": 31.5,
+   "customer_hours_observed": 0.0,
+   "customers": 123,
+   "etr": "2026-12-23T16:30:00Z",
+   "first_seen": "2026-12-23T14:49:30Z",
+   "id": "2600004741",
+   "in_progress_first_seen": "2026-12-23T14:49:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-23T14:49:30Z",
+   "lat": 43.63170418,
+   "lon": -116.31117747,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 123,
+   "pending": false,
+   "places": [
+    "BOISE"
+   ],
+   "planned": false,
+   "start": "2026-12-23T14:34:09Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83704",
+    "83713"
    ]
   }
  },
