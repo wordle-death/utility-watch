@@ -1,37 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600004880": {
-   "cause": "Vehicle Accident",
-   "customer_hours_before_first_seen": 688.3,
-   "customer_hours_observed": 3824.3569444444443,
-   "customers": 597,
-   "etr": "2026-12-25T00:00:00Z",
-   "first_seen": "2026-12-24T19:04:34Z",
-   "id": "2600004880",
-   "in_progress_first_seen": "2026-12-24T19:04:34Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-24T23:19:31Z",
-   "lat": 43.57678071,
-   "lon": -116.45626757,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1628,
-   "pending": false,
-   "places": [
-    "MERIDIAN",
-    "NAMPA"
-   ],
-   "planned": false,
-   "start": "2026-12-24T18:39:12Z",
-   "start_basis": "reported",
-   "status": "On the Way",
-   "zips": [
-    "83642",
-    "83687"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003526": "2026-12-21T22:19:39Z",
   "2600003632": "2026-12-18T08:19:29Z",
@@ -148,6 +117,7 @@
   "2600004811": "2026-12-23T19:34:36Z",
   "2600004824": "2026-12-23T21:49:27Z",
   "2600004851": "2026-12-24T01:49:28Z",
-  "2600004866": "2026-12-24T15:34:45Z"
+  "2600004866": "2026-12-24T15:34:45Z",
+  "2600004880": "2026-12-24T23:34:30Z"
  }
 }
