@@ -1,38 +1,10 @@
 {
  "empty_streak": 0,
- "events": {
-  "261228037": {
-   "cause": "A transformer has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 3.2536111111111117,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-24T14:19:31Z",
-   "id": "261228037",
-   "in_progress_first_seen": "2026-12-24T14:19:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-24T17:34:44Z",
-   "lat": 33.218787468479,
-   "lon": -111.789824015799,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "S RIGGS RANCH  RD TO S 140TH  ST AND E CLOUD  RD TO E HUNT  HWY"
-   ],
-   "planned": false,
-   "start": "2026-12-24T14:19:09Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261227094": "2026-12-17T22:19:29Z",
   "261227107": "2026-12-17T22:04:32Z",
   "261227114": "2026-12-17T18:49:28Z",
-  "261227124": "2026-12-17T17:49:25Z",
   "261227128": "2026-12-17T19:34:24Z",
   "261227128#2": "2026-12-17T19:34:24Z",
   "261227129": "2026-12-17T21:49:25Z",
@@ -126,6 +98,7 @@
   "261227923": "2026-12-23T12:34:28Z",
   "261227937": "2026-12-23T21:04:29Z",
   "261227943": "2026-12-23T16:49:29Z",
-  "261227987": "2026-12-23T20:19:28Z"
+  "261227987": "2026-12-23T20:19:28Z",
+  "261228037": "2026-12-24T17:49:40Z"
  }
 }
