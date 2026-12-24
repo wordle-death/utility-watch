@@ -1,8 +1,34 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228080": {
+   "cause": "A transformer has failed. SRP crews are working to restore power.",
+   "customer_hours_before_first_seen": 0.5,
+   "customer_hours_observed": 0.0,
+   "customers": 6,
+   "etr": null,
+   "first_seen": "2026-12-24T22:34:29Z",
+   "id": "261228080",
+   "in_progress_first_seen": "2026-12-24T22:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-24T22:34:29Z",
+   "lat": 33.5603665663196,
+   "lon": -112.20065009699749,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 6,
+   "pending": false,
+   "places": [
+    "N 67TH  AVE TO N 63RD  AVE AND W OLIVE  AVE TO W NORTHERN  AVE"
+   ],
+   "planned": false,
+   "start": "2026-12-24T22:29:19Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
-  "261227094": "2026-12-17T22:19:29Z",
   "261227244": "2026-12-18T02:34:47Z",
   "261227248": "2026-12-18T02:34:47Z",
   "261227304": "2026-12-18T09:49:29Z",
