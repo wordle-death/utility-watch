@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004851": {
+   "cause": "Vehicle Accident",
+   "customer_hours_before_first_seen": 13.7,
+   "customer_hours_observed": 0.0,
+   "customers": 19,
+   "etr": "2026-12-24T03:00:00Z",
+   "first_seen": "2026-12-24T00:49:28Z",
+   "id": "2600004851",
+   "in_progress_first_seen": "2026-12-24T00:49:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-24T00:49:28Z",
+   "lat": 43.94870828,
+   "lon": -116.77181123,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 19,
+   "pending": false,
+   "places": [
+    "NEW PLYMOUTH"
+   ],
+   "planned": false,
+   "start": "2026-12-24T00:06:08Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83655"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003014": "2026-12-17T22:04:32Z",
   "2600003176": "2026-12-17T22:34:30Z",
