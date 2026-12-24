@@ -4,14 +4,14 @@
   "2600004880": {
    "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 688.3,
-   "customer_hours_observed": 3077.6094444444443,
+   "customer_hours_observed": 3227.025277777778,
    "customers": 597,
    "etr": "2026-12-25T00:00:00Z",
    "first_seen": "2026-12-24T19:04:34Z",
    "id": "2600004880",
    "in_progress_first_seen": "2026-12-24T19:04:34Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-24T22:04:28Z",
+   "last_seen": "2026-12-24T22:19:29Z",
    "lat": 43.57678071,
    "lon": -116.45626757,
    "max_gap_minutes": 15,
@@ -33,7 +33,6 @@
   }
  },
  "logged_recent": {
-  "2600003014": "2026-12-17T22:04:32Z",
   "2600003176": "2026-12-17T22:34:30Z",
   "2600003526": "2026-12-21T22:19:39Z",
   "2600003632": "2026-12-18T08:19:29Z",
