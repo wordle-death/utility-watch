@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228123": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 132.6,
+   "customer_hours_observed": 0.0,
+   "customers": 1326,
+   "etr": null,
+   "first_seen": "2026-12-25T16:34:31Z",
+   "id": "261228123",
+   "in_progress_first_seen": "2026-12-25T16:34:31Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-25T16:34:31Z",
+   "lat": 33.38633545681495,
+   "lon": -111.79328815385449,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1326,
+   "pending": false,
+   "places": [
+    "S STAPLEY  DR TO S 24TH  ST AND E 8TH  AVE TO W HOUSTON  AVE"
+   ],
+   "planned": false,
+   "start": "2026-12-25T16:28:31Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261227315": "2026-12-18T18:34:29Z",
   "261227328": "2026-12-18T20:04:28Z",
