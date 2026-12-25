@@ -1,37 +1,9 @@
 {
  "empty_streak": 0,
- "events": {
-  "261228115": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 0.5,
-   "customer_hours_observed": 17.497222222222224,
-   "customers": 10,
-   "etr": null,
-   "first_seen": "2026-12-25T14:04:29Z",
-   "id": "261228115",
-   "in_progress_first_seen": "2026-12-25T14:04:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-25T15:49:28Z",
-   "lat": 33.4790603862605,
-   "lon": -112.17362630294551,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 10,
-   "pending": false,
-   "places": [
-    "N 55TH  AVE TO N 51ST  AVE AND W OSBORN  RD TO W ENCANTO  BLVD"
-   ],
-   "planned": false,
-   "start": "2026-12-25T14:01:21Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261227315": "2026-12-18T18:34:29Z",
   "261227328": "2026-12-18T20:04:28Z",
-  "261227338": "2026-12-18T15:49:30Z",
   "261227342": "2026-12-18T17:49:45Z",
   "261227346": "2026-12-18T17:34:31Z",
   "261227349": "2026-12-18T17:04:30Z",
@@ -110,6 +82,7 @@
   "261228080": "2026-12-25T01:49:30Z",
   "261228090": "2026-12-25T09:49:31Z",
   "261228091": "2026-12-25T04:04:28Z",
-  "261228095": "2026-12-25T10:04:29Z"
+  "261228095": "2026-12-25T10:04:29Z",
+  "261228115": "2026-12-25T16:04:42Z"
  }
 }
