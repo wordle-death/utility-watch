@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "1549923": {
+  "1549924": {
    "cause": null,
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 0.49944444444444447,
+   "customer_hours_before_first_seen": 0.3,
+   "customer_hours_observed": 0.0,
    "customers": 1,
    "etr": null,
-   "first_seen": "2026-12-25T05:04:30Z",
-   "id": "1549923",
-   "in_progress_first_seen": "2026-12-25T05:04:30Z",
+   "first_seen": "2026-12-25T05:49:28Z",
+   "id": "1549924",
+   "in_progress_first_seen": "2026-12-25T05:49:28Z",
    "kind": null,
-   "last_seen": "2026-12-25T05:34:28Z",
-   "lat": 35.05935,
-   "lon": -89.86211,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-25T05:49:28Z",
+   "lat": 35.053,
+   "lon": -90.00208,
+   "max_gap_minutes": 0,
    "opened_pending": false,
    "peak_customers": 1,
    "pending": false,
    "places": [],
    "planned": null,
-   "start": "2026-12-25T04:59:33Z",
+   "start": "2026-12-25T05:31:06Z",
    "start_basis": "reported",
-   "status": "Customer Svc is working this single customer outage",
+   "status": "Waiting to be analyzed",
    "zips": []
   }
  },
@@ -643,6 +643,7 @@
   "1549919": "2026-12-25T01:49:30Z",
   "1549920": "2026-12-25T02:49:30Z",
   "1549921": "2026-12-25T02:49:30Z",
-  "1549922": "2026-12-25T03:34:39Z"
+  "1549922": "2026-12-25T03:34:39Z",
+  "1549923": "2026-12-25T05:49:28Z"
  }
 }
