@@ -1,32 +1,32 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600004908": {
+  "2600004909": {
    "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 15.4,
-   "customer_hours_observed": 7.566666666666666,
-   "customers": 15,
-   "etr": "2026-12-25T17:30:00Z",
-   "first_seen": "2026-12-25T14:49:27Z",
-   "id": "2600004908",
-   "in_progress_first_seen": "2026-12-25T14:49:27Z",
+   "customer_hours_before_first_seen": 545.3,
+   "customer_hours_observed": 0.0,
+   "customers": 1716,
+   "etr": "2026-12-25T17:00:00Z",
+   "first_seen": "2026-12-25T15:34:30Z",
+   "id": "2600004909",
+   "in_progress_first_seen": "2026-12-25T15:34:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-25T15:19:43Z",
-   "lat": 42.55748097,
-   "lon": -114.43344224,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-25T15:34:30Z",
+   "lat": 43.54235205,
+   "lon": -116.59210639,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 15,
+   "peak_customers": 1716,
    "pending": false,
    "places": [
-    "TWIN FALLS"
+    "NAMPA"
    ],
    "planned": false,
-   "start": "2026-12-25T13:48:01Z",
+   "start": "2026-12-25T15:15:26Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "On the Way",
    "zips": [
-    "83301"
+    "83686"
    ]
   }
  },
@@ -146,6 +146,7 @@
   "2600004880": "2026-12-24T23:34:30Z",
   "2600004903": "2026-12-25T13:19:29Z",
   "2600004906": "2026-12-25T15:04:30Z",
-  "2600004907": "2026-12-25T14:34:29Z"
+  "2600004907": "2026-12-25T14:34:29Z",
+  "2600004908": "2026-12-25T15:34:30Z"
  }
 }
