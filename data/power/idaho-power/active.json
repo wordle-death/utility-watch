@@ -4,19 +4,19 @@
   "2600004913": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 10.4,
-   "customer_hours_observed": 101.275,
-   "customers": 45,
+   "customer_hours_observed": 112.65,
+   "customers": 115,
    "etr": "2026-12-25T20:30:00Z",
    "first_seen": "2026-12-25T16:49:28Z",
    "id": "2600004913",
    "in_progress_first_seen": "2026-12-25T16:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-25T19:04:30Z",
+   "last_seen": "2026-12-25T19:19:40Z",
    "lat": 43.65722688,
    "lon": -116.61062697,
    "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 45,
+   "peak_customers": 115,
    "pending": false,
    "places": [
     "CALDWELL"
