@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228090": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.4,
-   "customer_hours_observed": 25.00138888888889,
-   "customers": 5,
-   "etr": null,
-   "first_seen": "2026-12-25T04:34:29Z",
-   "id": "261228090",
-   "in_progress_first_seen": "2026-12-25T04:34:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-25T09:34:30Z",
-   "lat": 33.525478261111104,
-   "lon": -112.1523585924615,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 5,
-   "pending": false,
-   "places": [
-    "N 47TH  AVE TO N 39TH  AVE AND W MARYLAND  AVE TO W MISSOURI  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-25T04:30:12Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261228095": {
    "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 281.2,
-   "customer_hours_observed": 2155.9908333333333,
+   "customer_hours_observed": 2324.9283333333333,
    "customers": 675,
    "etr": null,
    "first_seen": "2026-12-25T07:34:32Z",
    "id": "261228095",
    "in_progress_first_seen": "2026-12-25T07:34:32Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-25T09:34:30Z",
+   "last_seen": "2026-12-25T09:49:31Z",
    "lat": 33.5262868061027,
    "lon": -112.173878215509,
    "max_gap_minutes": 15,
@@ -55,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261227304": "2026-12-18T09:49:29Z",
   "261227307": "2026-12-18T11:04:40Z",
   "261227308": "2026-12-18T10:34:31Z",
   "261227311": "2026-12-18T12:49:30Z",
@@ -138,6 +111,7 @@
   "261227987": "2026-12-23T20:19:28Z",
   "261228037": "2026-12-24T17:49:40Z",
   "261228080": "2026-12-25T01:49:30Z",
+  "261228090": "2026-12-25T09:49:31Z",
   "261228091": "2026-12-25T04:04:28Z"
  }
 }
