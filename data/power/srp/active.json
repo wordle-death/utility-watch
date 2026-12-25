@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228091": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 0.5,
+   "customer_hours_observed": 0.0,
+   "customers": 38,
+   "etr": null,
+   "first_seen": "2026-12-25T02:34:27Z",
+   "id": "261228091",
+   "in_progress_first_seen": "2026-12-25T02:34:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-25T02:34:27Z",
+   "lat": 33.389882462300605,
+   "lon": -112.0957290492565,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 38,
+   "pending": false,
+   "places": [
+    "S 19TH  AVE TO S 15TH  AVE AND W ROESER  RD TO W VINEYARD  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-25T02:33:43Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261227244": "2026-12-18T02:34:47Z",
   "261227248": "2026-12-18T02:34:47Z",
