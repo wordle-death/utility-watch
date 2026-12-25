@@ -4,14 +4,14 @@
   "1549925": {
    "cause": null,
    "customer_hours_before_first_seen": 13.1,
-   "customer_hours_observed": 59.77333333333333,
+   "customer_hours_observed": 71.77333333333334,
    "customers": 48,
    "etr": null,
    "first_seen": "2026-12-25T10:49:46Z",
    "id": "1549925",
    "in_progress_first_seen": "2026-12-25T10:49:46Z",
    "kind": null,
-   "last_seen": "2026-12-25T12:04:29Z",
+   "last_seen": "2026-12-25T12:19:29Z",
    "lat": 35.06791,
    "lon": -89.90792,
    "max_gap_minutes": 15,
@@ -22,7 +22,7 @@
    "planned": null,
    "start": "2026-12-25T10:33:25Z",
    "start_basis": "reported",
-   "status": "Waiting for an available crew to perform repairs",
+   "status": "A crew is currently working on the problem",
    "zips": []
   }
  },
