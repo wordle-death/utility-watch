@@ -1,59 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261228170": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 39.9986111111111,
-   "customers": 5,
-   "etr": null,
-   "first_seen": "2026-12-26T05:04:29Z",
-   "id": "261228170",
-   "in_progress_first_seen": "2026-12-26T05:04:29Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-26T13:04:28Z",
-   "lat": 33.493632041745954,
-   "lon": -112.238224864996,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 5,
-   "pending": false,
-   "places": [
-    "N 87TH  AVE TO N 79TH  AVE AND W CAMPBELL  AVE TO W OSBORN  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-26T05:03:51Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261228170#2": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 33.8,
-   "customer_hours_observed": 6.247222222222222,
-   "customers": 5,
-   "etr": null,
-   "first_seen": "2026-12-26T11:49:30Z",
-   "id": "261228170#2",
-   "in_progress_first_seen": "2026-12-26T11:49:30Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-26T13:04:28Z",
-   "lat": 33.493632041745954,
-   "lon": -112.238224864996,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 5,
-   "pending": false,
-   "places": [
-    "N 87TH  AVE TO N 79TH  AVE AND W CAMPBELL  AVE TO W OSBORN  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-26T05:03:51Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261227463": "2026-12-19T14:04:28Z",
   "261227465": "2026-12-19T19:49:28Z",
@@ -128,7 +75,8 @@
   "261228136": "2026-12-25T19:04:30Z",
   "261228155": "2026-12-25T22:19:46Z",
   "261228166": "2026-12-26T04:19:29Z",
-  "261228170#2": "2026-12-26T11:04:45Z",
+  "261228170": "2026-12-26T13:19:39Z",
+  "261228170#2": "2026-12-26T13:19:39Z",
   "261228177": "2026-12-26T12:19:44Z",
   "261228179": "2026-12-26T12:04:28Z"
  }
