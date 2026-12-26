@@ -4,14 +4,14 @@
   "2600004942": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 300.5,
-   "customer_hours_observed": 909.1130555555555,
+   "customer_hours_observed": 963.8105555555555,
    "customers": 221,
    "etr": "2026-12-26T18:00:00Z",
    "first_seen": "2026-12-26T15:19:30Z",
    "id": "2600004942",
    "in_progress_first_seen": "2026-12-26T15:19:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-26T16:19:36Z",
+   "last_seen": "2026-12-26T16:34:27Z",
    "lat": 44.02559672,
    "lon": -115.82039822,
    "max_gap_minutes": 15,
@@ -28,13 +28,41 @@
    "planned": false,
    "start": "2026-12-26T15:03:37Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On-site",
    "zips": [
     "83622",
     "83629",
     "83631",
     "83637",
     "83666"
+   ]
+  },
+  "2600004946": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 37.1,
+   "customer_hours_observed": 0.0,
+   "customers": 26,
+   "etr": "2026-12-26T19:00:00Z",
+   "first_seen": "2026-12-26T16:34:27Z",
+   "id": "2600004946",
+   "in_progress_first_seen": "2026-12-26T16:34:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-26T16:34:27Z",
+   "lat": 42.578999,
+   "lon": -114.48044737,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 26,
+   "pending": false,
+   "places": [
+    "TWIN FALLS"
+   ],
+   "planned": false,
+   "start": "2026-12-26T15:08:57Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83301"
    ]
   }
  },
