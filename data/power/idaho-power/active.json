@@ -4,14 +4,14 @@
   "2600004942": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 300.5,
-   "customer_hours_observed": 1074.4947222222222,
+   "customer_hours_observed": 1123.8297222222222,
    "customers": 198,
    "etr": "2026-12-26T18:00:00Z",
    "first_seen": "2026-12-26T15:19:30Z",
    "id": "2600004942",
    "in_progress_first_seen": "2026-12-26T15:19:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-26T17:04:30Z",
+   "last_seen": "2026-12-26T17:19:27Z",
    "lat": 44.02559672,
    "lon": -115.82039822,
    "max_gap_minutes": 15,
@@ -40,17 +40,17 @@
   "2600004961": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 16.6,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 9.966666666666667,
    "customers": 40,
    "etr": "2026-12-26T18:30:00Z",
    "first_seen": "2026-12-26T17:04:30Z",
    "id": "2600004961",
    "in_progress_first_seen": "2026-12-26T17:04:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-26T17:04:30Z",
+   "last_seen": "2026-12-26T17:19:27Z",
    "lat": 43.57313301,
    "lon": -116.35254919,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 40,
    "pending": false,
@@ -63,6 +63,34 @@
    "status": "Pending",
    "zips": [
     "83642"
+   ]
+  },
+  "2600004964": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 8.9,
+   "customer_hours_observed": 0.0,
+   "customers": 26,
+   "etr": "2026-12-26T19:00:00Z",
+   "first_seen": "2026-12-26T17:19:27Z",
+   "id": "2600004964",
+   "in_progress_first_seen": "2026-12-26T17:19:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-26T17:19:27Z",
+   "lat": 42.578999,
+   "lon": -114.48044737,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 26,
+   "pending": false,
+   "places": [
+    "TWIN FALLS"
+   ],
+   "planned": false,
+   "start": "2026-12-26T16:58:59Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83301"
    ]
   }
  },
