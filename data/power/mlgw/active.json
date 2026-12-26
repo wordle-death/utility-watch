@@ -1,31 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "1549966": {
-   "cause": null,
-   "customer_hours_before_first_seen": 1.0,
-   "customer_hours_observed": 2.4972222222222222,
-   "customers": 5,
-   "etr": null,
-   "first_seen": "2026-12-26T11:04:45Z",
-   "id": "1549966",
-   "in_progress_first_seen": "2026-12-26T11:04:45Z",
-   "kind": null,
-   "last_seen": "2026-12-26T11:34:43Z",
-   "lat": 35.02925,
-   "lon": -89.79594,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 5,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-26T10:52:57Z",
-   "start_basis": "reported",
-   "status": "Trouble Shooter is determining repairs required",
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "1549008": "2026-12-19T12:34:47Z",
   "1549009": "2026-12-19T12:34:47Z",
@@ -620,6 +595,7 @@
   "1549963": "2026-12-26T04:34:28Z",
   "1549964": "2026-12-26T05:04:29Z",
   "1549965": "2026-12-26T08:04:27Z",
+  "1549966": "2026-12-26T11:49:30Z",
   "1549967": "2026-12-26T11:19:28Z"
  }
 }
