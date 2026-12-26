@@ -4,14 +4,14 @@
   "2600004979": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 22.8,
-   "customer_hours_observed": 48.49722222222222,
+   "customer_hours_observed": 64.81944444444444,
    "customers": 65,
    "etr": "2026-12-26T23:30:00Z",
    "first_seen": "2026-12-26T22:04:41Z",
    "id": "2600004979",
    "in_progress_first_seen": "2026-12-26T22:04:41Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-26T22:49:27Z",
+   "last_seen": "2026-12-26T23:04:31Z",
    "lat": 43.59987219,
    "lon": -116.2051576,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-26T21:43:38Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83706"
    ]
