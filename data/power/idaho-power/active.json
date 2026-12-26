@@ -1,6 +1,43 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004942": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 300.5,
+   "customer_hours_observed": 0.0,
+   "customers": 1135,
+   "etr": "2026-12-26T18:00:00Z",
+   "first_seen": "2026-12-26T15:19:30Z",
+   "id": "2600004942",
+   "in_progress_first_seen": "2026-12-26T15:19:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-26T15:19:30Z",
+   "lat": 44.02559672,
+   "lon": -115.82039822,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1135,
+   "pending": false,
+   "places": [
+    "GARDEN VALLEY",
+    "HORSESHOE BEND",
+    "IDAHO CITY",
+    "LOWMAN",
+    "PLACERVILLE"
+   ],
+   "planned": false,
+   "start": "2026-12-26T15:03:37Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83622",
+    "83629",
+    "83631",
+    "83637",
+    "83666"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003526": "2026-12-21T22:19:39Z",
   "2600003827": "2026-12-21T18:04:46Z",
