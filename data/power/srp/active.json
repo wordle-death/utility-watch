@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228231": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 2.2,
-   "customer_hours_observed": 5.986666666666667,
-   "customers": 12,
+  "261228189": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 0.8,
+   "customer_hours_observed": 0.0,
+   "customers": 5,
    "etr": null,
-   "first_seen": "2026-12-26T22:34:35Z",
-   "id": "261228231",
-   "in_progress_first_seen": "2026-12-26T22:34:35Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-26T23:04:31Z",
-   "lat": 33.46110165834625,
-   "lon": -112.3164529128495,
-   "max_gap_minutes": 15,
+   "first_seen": "2026-12-26T23:19:38Z",
+   "id": "261228189",
+   "in_progress_first_seen": "2026-12-26T23:19:38Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-26T23:19:38Z",
+   "lat": 33.3096365035071,
+   "lon": -112.06547919174,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 12,
+   "peak_customers": 5,
    "pending": false,
    "places": [
-    "N EL MIRAGE  RD TO N AVONDALE  BLVD AND W MCDOWELL  RD TO W PAPAGO  FWY"
+    "S 19TH  AVE TO S 24TH  ST AND E MINERAL  RD TO E CHANDLER  BLVD"
    ],
-   "planned": true,
-   "start": "2026-12-26T22:23:32Z",
+   "planned": false,
+   "start": "2026-12-26T23:10:14Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -30,17 +30,17 @@
   "261228233": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 2.0155555555555558,
    "customers": 8,
    "etr": null,
    "first_seen": "2026-12-26T23:04:31Z",
    "id": "261228233",
    "in_progress_first_seen": "2026-12-26T23:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-26T23:04:31Z",
+   "last_seen": "2026-12-26T23:19:38Z",
    "lat": 33.609462120400295,
    "lon": -111.704464468874,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 8,
    "pending": false,
@@ -127,6 +127,7 @@
   "261228170": "2026-12-26T13:19:39Z",
   "261228170#2": "2026-12-26T13:19:39Z",
   "261228177": "2026-12-26T12:19:44Z",
-  "261228179": "2026-12-26T12:04:28Z"
+  "261228179": "2026-12-26T12:04:28Z",
+  "261228231": "2026-12-26T23:19:38Z"
  }
 }
