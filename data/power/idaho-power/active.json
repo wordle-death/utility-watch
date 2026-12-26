@@ -1,37 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600004920": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 72.8,
-   "customer_hours_observed": 150.45222222222222,
-   "customers": 43,
-   "etr": "2026-12-26T03:30:00Z",
-   "first_seen": "2026-12-26T00:19:33Z",
-   "id": "2600004920",
-   "in_progress_first_seen": "2026-12-26T00:19:33Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-26T03:49:29Z",
-   "lat": 42.62424787,
-   "lon": -115.02578653,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 43,
-   "pending": false,
-   "places": [
-    "BRUNEAU",
-    "BUHL"
-   ],
-   "planned": false,
-   "start": "2026-12-25T22:37:54Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83316",
-    "83604"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003526": "2026-12-21T22:19:39Z",
   "2600003827": "2026-12-21T18:04:46Z",
@@ -145,6 +114,7 @@
   "2600004909": "2026-12-25T16:19:28Z",
   "2600004911": "2026-12-25T16:19:28Z",
   "2600004913": "2026-12-25T21:49:27Z",
-  "2600004917": "2026-12-25T23:04:30Z"
+  "2600004917": "2026-12-25T23:04:30Z",
+  "2600004920": "2026-12-26T04:04:34Z"
  }
 }
