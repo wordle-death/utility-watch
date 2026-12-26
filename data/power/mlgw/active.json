@@ -1,34 +1,8 @@
 {
  "empty_streak": 0,
- "events": {
-  "1549960": {
-   "cause": null,
-   "customer_hours_before_first_seen": 2.5,
-   "customer_hours_observed": 52.5,
-   "customers": 10,
-   "etr": null,
-   "first_seen": "2026-12-26T02:04:28Z",
-   "id": "1549960",
-   "in_progress_first_seen": "2026-12-26T02:04:28Z",
-   "kind": null,
-   "last_seen": "2026-12-26T07:19:28Z",
-   "lat": 35.05225,
-   "lon": -90.01089,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 10,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-26T01:49:27Z",
-   "start_basis": "reported",
-   "status": "A crew is currently working on the problem",
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "1548997": "2026-12-19T08:19:29Z",
-  "1548999": "2026-12-19T07:19:29Z",
   "1549000": "2026-12-19T09:04:27Z",
   "1549001": "2026-12-19T09:04:27Z",
   "1549003": "2026-12-19T10:34:29Z",
@@ -620,6 +594,7 @@
   "1549957": "2026-12-26T03:04:31Z",
   "1549958": "2026-12-26T03:19:28Z",
   "1549959": "2026-12-26T01:49:40Z",
+  "1549960": "2026-12-26T07:34:28Z",
   "1549961": "2026-12-26T04:19:29Z",
   "1549962": "2026-12-26T05:04:29Z",
   "1549963": "2026-12-26T04:34:28Z",
