@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228133": {
-   "cause": "A transformer has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 1.1,
-   "customer_hours_observed": 31.249999999999993,
-   "customers": 5,
-   "etr": null,
-   "first_seen": "2026-12-25T17:49:30Z",
-   "id": "261228133",
-   "in_progress_first_seen": "2026-12-25T17:49:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-26T00:04:30Z",
-   "lat": 33.63661444333355,
-   "lon": -111.73849161866801,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 5,
-   "pending": false,
-   "places": [
-    "UNKNOWN TO N BEELINE  HWY AND E JOMAX  RD TO E SHEA  BLVD"
-   ],
-   "planned": false,
-   "start": "2026-12-25T17:35:49Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261228135": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 5.8,
-   "customer_hours_observed": 241.50166666666672,
+   "customer_hours_observed": 250.53166666666672,
    "customers": 36,
    "etr": null,
    "first_seen": "2026-12-25T17:49:30Z",
    "id": "261228135",
    "in_progress_first_seen": "2026-12-25T17:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-26T00:04:30Z",
+   "last_seen": "2026-12-26T00:19:33Z",
    "lat": 33.48063948825805,
    "lon": -111.97378719232,
    "max_gap_minutes": 15,
@@ -125,6 +99,7 @@
   "261228095": "2026-12-25T10:04:29Z",
   "261228115": "2026-12-25T16:04:42Z",
   "261228123": "2026-12-25T19:04:30Z",
+  "261228133": "2026-12-26T00:19:33Z",
   "261228136": "2026-12-25T19:04:30Z",
   "261228155": "2026-12-25T22:19:46Z"
  }
