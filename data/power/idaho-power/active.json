@@ -2,21 +2,21 @@
  "empty_streak": 0,
  "events": {
   "2600004996": {
-   "cause": "Under Investigation",
+   "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 24.9,
-   "customer_hours_observed": 0.0,
-   "customers": 92,
-   "etr": "2026-12-27T09:00:00Z",
+   "customer_hours_observed": 23.025555555555556,
+   "customers": 750,
+   "etr": "2026-12-27T08:30:00Z",
    "first_seen": "2026-12-27T07:04:29Z",
    "id": "2600004996",
    "in_progress_first_seen": "2026-12-27T07:04:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T07:04:29Z",
+   "last_seen": "2026-12-27T07:19:30Z",
    "lat": 43.63130057,
    "lon": -116.35723671,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 92,
+   "peak_customers": 750,
    "pending": false,
    "places": [
     "MERIDIAN"
@@ -25,34 +25,6 @@
    "start": "2026-12-27T06:48:13Z",
    "start_basis": "reported",
    "status": "Pending",
-   "zips": [
-    "83646"
-   ]
-  },
-  "2600004997": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 44.1,
-   "customer_hours_observed": 0.0,
-   "customers": 217,
-   "etr": "2026-12-27T09:00:00Z",
-   "first_seen": "2026-12-27T07:04:29Z",
-   "id": "2600004997",
-   "in_progress_first_seen": "2026-12-27T07:04:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T07:04:29Z",
-   "lat": 43.62749623,
-   "lon": -116.35194211,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 217,
-   "pending": false,
-   "places": [
-    "MERIDIAN"
-   ],
-   "planned": false,
-   "start": "2026-12-27T06:52:17Z",
-   "start_basis": "reported",
-   "status": "On the Way",
    "zips": [
     "83646"
    ]
@@ -177,6 +149,7 @@
   "2600004961": "2026-12-26T19:01:03Z",
   "2600004964": "2026-12-26T19:19:31Z",
   "2600004979": "2026-12-27T05:34:34Z",
-  "2600004988": "2026-12-27T01:56:37Z"
+  "2600004988": "2026-12-27T01:56:37Z",
+  "2600004997": "2026-12-27T07:19:30Z"
  }
 }
