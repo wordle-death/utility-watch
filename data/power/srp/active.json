@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228189": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 0.8,
-   "customer_hours_observed": 6.2347222222222225,
-   "customers": 5,
-   "etr": null,
-   "first_seen": "2026-12-26T23:19:38Z",
-   "id": "261228189",
-   "in_progress_first_seen": "2026-12-26T23:19:38Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T00:34:27Z",
-   "lat": 33.3096365035071,
-   "lon": -112.06547919174,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 5,
-   "pending": false,
-   "places": [
-    "S 19TH  AVE TO S 24TH  ST AND E MINERAL  RD TO E CHANDLER  BLVD"
-   ],
-   "planned": false,
-   "start": "2026-12-26T23:10:14Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261228233": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 11.991111111111111,
+   "customer_hours_observed": 14.033333333333333,
    "customers": 8,
    "etr": null,
    "first_seen": "2026-12-26T23:04:31Z",
    "id": "261228233",
    "in_progress_first_seen": "2026-12-26T23:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T00:34:27Z",
+   "last_seen": "2026-12-27T00:49:46Z",
    "lat": 33.609462120400295,
    "lon": -111.704464468874,
    "max_gap_minutes": 15,
@@ -128,6 +102,7 @@
   "261228170#2": "2026-12-26T13:19:39Z",
   "261228177": "2026-12-26T12:19:44Z",
   "261228179": "2026-12-26T12:04:28Z",
+  "261228189": "2026-12-27T00:49:46Z",
   "261228231": "2026-12-26T23:19:38Z"
  }
 }
