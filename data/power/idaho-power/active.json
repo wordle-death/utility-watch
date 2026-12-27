@@ -1,41 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600005014": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 225.9,
-   "customer_hours_observed": 2732.782777777778,
-   "customers": 841,
-   "etr": "2026-12-27T22:30:00Z",
-   "first_seen": "2026-12-27T18:49:29Z",
-   "id": "2600005014",
-   "in_progress_first_seen": "2026-12-27T18:49:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T22:04:27Z",
-   "lat": 43.53040956,
-   "lon": -116.84381342,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 841,
-   "pending": false,
-   "places": [
-    "CALDWELL",
-    "HOMEDALE",
-    "MARSING",
-    "MELBA"
-   ],
-   "planned": false,
-   "start": "2026-12-27T18:33:22Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83607",
-    "83628",
-    "83639",
-    "83641"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003526": "2026-12-21T22:19:39Z",
   "2600003827": "2026-12-21T18:04:46Z",
@@ -160,6 +125,7 @@
   "2600005005": "2026-12-27T16:49:30Z",
   "2600005009": "2026-12-27T20:49:29Z",
   "2600005012": "2026-12-27T20:34:30Z",
+  "2600005014": "2026-12-27T22:19:28Z",
   "2600005016": "2026-12-27T20:34:30Z"
  }
 }
