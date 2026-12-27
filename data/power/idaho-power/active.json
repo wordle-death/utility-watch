@@ -4,14 +4,14 @@
   "2600005003": {
    "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 5.9,
-   "customer_hours_observed": 59.50472222222222,
+   "customer_hours_observed": 63.801944444444445,
    "customers": 17,
    "etr": "2026-12-27T17:30:00Z",
    "first_seen": "2026-12-27T12:49:30Z",
    "id": "2600005003",
    "in_progress_first_seen": "2026-12-27T12:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T16:19:31Z",
+   "last_seen": "2026-12-27T16:34:41Z",
    "lat": 43.70072864,
    "lon": -116.7357023,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-27T12:28:48Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "Assigned",
    "zips": [
     "83607"
    ]
@@ -32,14 +32,14 @@
   "2600005005": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 8.1,
-   "customer_hours_observed": 27.0075,
+   "customer_hours_observed": 33.832499999999996,
    "customers": 27,
    "etr": "2026-12-27T16:30:00Z",
    "first_seen": "2026-12-27T15:19:30Z",
    "id": "2600005005",
    "in_progress_first_seen": "2026-12-27T15:19:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T16:19:31Z",
+   "last_seen": "2026-12-27T16:34:41Z",
    "lat": 43.63500498,
    "lon": -116.22638914,
    "max_gap_minutes": 15,
