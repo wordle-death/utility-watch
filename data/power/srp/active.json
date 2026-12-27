@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228288": {
+  "261228291": {
    "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 2.5,
+   "customer_hours_before_first_seen": 0.1,
    "customer_hours_observed": 0.0,
    "customers": 11,
    "etr": null,
-   "first_seen": "2026-12-27T18:19:31Z",
-   "id": "261228288",
-   "in_progress_first_seen": "2026-12-27T18:19:31Z",
+   "first_seen": "2026-12-27T18:34:29Z",
+   "id": "261228291",
+   "in_progress_first_seen": "2026-12-27T18:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T18:19:31Z",
-   "lat": 33.28287471459695,
-   "lon": -111.8465929571005,
+   "last_seen": "2026-12-27T18:34:29Z",
+   "lat": 33.28115556361805,
+   "lon": -111.847862124162,
    "max_gap_minutes": 0,
    "opened_pending": false,
    "peak_customers": 11,
    "pending": false,
    "places": [
-    "S HARTFORD  ST TO S ARIZONA  AVE AND W SANTAN  FWY TO W GERMANN  RD"
+    "S HARTFORD  ST TO S ARIZONA  AVE AND W WILLIS  RD TO W GERMANN  RD"
    ],
    "planned": false,
-   "start": "2026-12-27T18:05:47Z",
+   "start": "2026-12-27T18:33:47Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -97,6 +97,7 @@
   "261228233": "2026-12-27T06:34:29Z",
   "261228269": "2026-12-27T15:04:29Z",
   "261228270": "2026-12-27T15:34:28Z",
-  "261228273": "2026-12-27T16:49:30Z"
+  "261228273": "2026-12-27T16:49:30Z",
+  "261228288": "2026-12-27T18:34:29Z"
  }
 }
