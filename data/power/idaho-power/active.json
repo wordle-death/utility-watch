@@ -1,48 +1,20 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005003": {
-   "cause": "Vehicle Accident",
-   "customer_hours_before_first_seen": 5.9,
-   "customer_hours_observed": 80.74527777777779,
-   "customers": 17,
-   "etr": "2026-12-27T17:30:00Z",
-   "first_seen": "2026-12-27T12:49:30Z",
-   "id": "2600005003",
-   "in_progress_first_seen": "2026-12-27T12:49:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T17:34:29Z",
-   "lat": 43.70072864,
-   "lon": -116.7357023,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 17,
-   "pending": false,
-   "places": [
-    "CALDWELL"
-   ],
-   "planned": false,
-   "start": "2026-12-27T12:28:48Z",
-   "start_basis": "reported",
-   "status": "Assigned",
-   "zips": [
-    "83607"
-   ]
-  },
   "2600005009": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 3.9,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 2.7530555555555556,
    "customers": 11,
    "etr": "2026-12-27T21:00:00Z",
    "first_seen": "2026-12-27T17:34:29Z",
    "id": "2600005009",
    "in_progress_first_seen": "2026-12-27T17:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T17:34:29Z",
+   "last_seen": "2026-12-27T17:49:30Z",
    "lat": 43.49780336,
    "lon": -114.36167604,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 11,
    "pending": false,
@@ -180,6 +152,7 @@
   "2600004996": "2026-12-27T14:49:29Z",
   "2600004997": "2026-12-27T07:19:30Z",
   "2600005000": "2026-12-27T08:19:31Z",
+  "2600005003": "2026-12-27T17:49:30Z",
   "2600005005": "2026-12-27T16:49:30Z"
  }
 }
