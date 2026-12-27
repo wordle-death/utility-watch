@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261228273": {
-   "cause": "Power lines are down in the area. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 14.021388888888888,
-   "customers": 7,
-   "etr": null,
-   "first_seen": "2026-12-27T14:34:30Z",
-   "id": "261228273",
-   "in_progress_first_seen": "2026-12-27T14:34:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T16:34:41Z",
-   "lat": 33.5077434195007,
-   "lon": -111.904067078195,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 7,
-   "pending": false,
-   "places": [
-    "N HAYDEN  RD TO N GRANITE REEF  RD AND E JACKRABBIT  RD TO E CAMELBACK  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-27T14:32:29Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261227536": "2026-12-20T17:04:47Z",
   "261227539": "2026-12-20T18:04:28Z",
@@ -98,6 +71,7 @@
   "261228231": "2026-12-26T23:19:38Z",
   "261228233": "2026-12-27T06:34:29Z",
   "261228269": "2026-12-27T15:04:29Z",
-  "261228270": "2026-12-27T15:34:28Z"
+  "261228270": "2026-12-27T15:34:28Z",
+  "261228273": "2026-12-27T16:49:30Z"
  }
 }
