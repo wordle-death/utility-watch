@@ -1,28 +1,28 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228269": {
+  "261228270": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 1.5,
-   "customer_hours_observed": 5.2538888888888895,
-   "customers": 7,
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
    "etr": null,
-   "first_seen": "2026-12-27T14:04:27Z",
-   "id": "261228269",
-   "in_progress_first_seen": "2026-12-27T14:04:27Z",
+   "first_seen": "2026-12-27T15:04:29Z",
+   "id": "261228270",
+   "in_progress_first_seen": "2026-12-27T15:04:29Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-27T14:49:29Z",
-   "lat": 33.40893599074455,
-   "lon": -111.710426567997,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-27T15:04:29Z",
+   "lat": 33.3718588558232,
+   "lon": -111.58024498012401,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 7,
+   "peak_customers": 1,
    "pending": false,
    "places": [
-    "S HIGLEY  RD TO S RECKER  RD AND E MAIN  ST TO E DELTA  AVE"
+    "S MERIDIAN  RD TO S DELAWARE  DR AND W BASELINE  AVE TO W GUADALUPE  RD"
    ],
    "planned": true,
-   "start": "2026-12-27T13:51:15Z",
+   "start": "2026-12-27T15:01:28Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -30,14 +30,14 @@
   "261228273": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 1.7480555555555557,
+   "customer_hours_observed": 3.4980555555555557,
    "customers": 7,
    "etr": null,
    "first_seen": "2026-12-27T14:34:30Z",
    "id": "261228273",
    "in_progress_first_seen": "2026-12-27T14:34:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T14:49:29Z",
+   "last_seen": "2026-12-27T15:04:29Z",
    "lat": 33.5077434195007,
    "lon": -111.904067078195,
    "max_gap_minutes": 15,
@@ -123,6 +123,7 @@
   "261228179": "2026-12-26T12:04:28Z",
   "261228189": "2026-12-27T00:49:46Z",
   "261228231": "2026-12-26T23:19:38Z",
-  "261228233": "2026-12-27T06:34:29Z"
+  "261228233": "2026-12-27T06:34:29Z",
+  "261228269": "2026-12-27T15:04:29Z"
  }
 }
