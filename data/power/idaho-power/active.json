@@ -4,14 +4,14 @@
   "2600004996": {
    "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 24.9,
-   "customer_hours_observed": 23.025555555555556,
+   "customer_hours_observed": 210.31722222222226,
    "customers": 750,
    "etr": "2026-12-27T08:30:00Z",
    "first_seen": "2026-12-27T07:04:29Z",
    "id": "2600004996",
    "in_progress_first_seen": "2026-12-27T07:04:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T07:19:30Z",
+   "last_seen": "2026-12-27T07:34:29Z",
    "lat": 43.63130057,
    "lon": -116.35723671,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-27T06:48:13Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On-site",
    "zips": [
     "83646"
    ]
