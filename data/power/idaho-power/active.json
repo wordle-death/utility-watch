@@ -4,14 +4,14 @@
   "2600004996": {
    "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 24.9,
-   "customer_hours_observed": 1882.4552777777785,
+   "customer_hours_observed": 1924.3444444444451,
    "customers": 167,
    "etr": "2026-12-27T15:30:00Z",
    "first_seen": "2026-12-27T07:04:29Z",
    "id": "2600004996",
    "in_progress_first_seen": "2026-12-27T07:04:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T14:04:27Z",
+   "last_seen": "2026-12-27T14:19:30Z",
    "lat": 43.63130057,
    "lon": -116.35723671,
    "max_gap_minutes": 16,
@@ -30,16 +30,16 @@
    ]
   },
   "2600005003": {
-   "cause": "Under Investigation",
+   "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 5.9,
-   "customer_hours_observed": 21.235833333333332,
+   "customer_hours_observed": 25.5,
    "customers": 17,
-   "etr": "2026-12-27T14:30:00Z",
+   "etr": "2026-12-27T17:30:00Z",
    "first_seen": "2026-12-27T12:49:30Z",
    "id": "2600005003",
    "in_progress_first_seen": "2026-12-27T12:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T14:04:27Z",
+   "last_seen": "2026-12-27T14:19:30Z",
    "lat": 43.70072864,
    "lon": -116.7357023,
    "max_gap_minutes": 15,
@@ -52,7 +52,7 @@
    "planned": false,
    "start": "2026-12-27T12:28:48Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83607"
    ]
