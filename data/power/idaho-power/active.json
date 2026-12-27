@@ -4,14 +4,14 @@
   "2600005009": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 3.9,
-   "customer_hours_observed": 30.246944444444445,
+   "customer_hours_observed": 33.003055555555555,
    "customers": 11,
    "etr": "2026-12-27T21:00:00Z",
    "first_seen": "2026-12-27T17:34:29Z",
    "id": "2600005009",
    "in_progress_first_seen": "2026-12-27T17:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T20:19:28Z",
+   "last_seen": "2026-12-27T20:34:30Z",
    "lat": 43.49780336,
    "lon": -114.36167604,
    "max_gap_minutes": 15,
@@ -29,45 +29,17 @@
     "83333"
    ]
   },
-  "2600005012": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 13.7,
-   "customer_hours_observed": 61.48861111111111,
-   "customers": 41,
-   "etr": "2026-12-27T20:00:00Z",
-   "first_seen": "2026-12-27T18:49:29Z",
-   "id": "2600005012",
-   "in_progress_first_seen": "2026-12-27T18:49:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T20:19:28Z",
-   "lat": 43.05005764,
-   "lon": -116.43552394,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 41,
-   "pending": false,
-   "places": [
-    "MURPHY"
-   ],
-   "planned": false,
-   "start": "2026-12-27T18:29:28Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83650"
-   ]
-  },
   "2600005014": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 225.9,
-   "customer_hours_observed": 1261.2663888888887,
+   "customer_hours_observed": 1471.983611111111,
    "customers": 841,
    "etr": "2026-12-27T20:30:00Z",
    "first_seen": "2026-12-27T18:49:29Z",
    "id": "2600005014",
    "in_progress_first_seen": "2026-12-27T18:49:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T20:19:28Z",
+   "last_seen": "2026-12-27T20:34:30Z",
    "lat": 43.53040956,
    "lon": -116.84381342,
    "max_gap_minutes": 15,
@@ -90,34 +62,6 @@
     "83639",
     "83641"
    ]
-  },
-  "2600005016": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 58.5,
-   "customer_hours_observed": 124.93055555555557,
-   "customers": 125,
-   "etr": "2026-12-27T20:30:00Z",
-   "first_seen": "2026-12-27T19:19:30Z",
-   "id": "2600005016",
-   "in_progress_first_seen": "2026-12-27T19:19:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T20:19:28Z",
-   "lat": 43.66226838,
-   "lon": -116.24782084,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 125,
-   "pending": false,
-   "places": [
-    "BOISE"
-   ],
-   "planned": false,
-   "start": "2026-12-27T18:51:26Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83703"
-   ]
   }
  },
  "logged_recent": {
@@ -125,7 +69,6 @@
   "2600003827": "2026-12-21T18:04:46Z",
   "2600003895": "2026-12-22T19:04:30Z",
   "2600004211": "2026-12-20T20:34:30Z",
-  "2600004215": "2026-12-20T20:19:28Z",
   "2600004225": "2026-12-21T02:49:30Z",
   "2600004228": "2026-12-21T05:19:41Z",
   "2600004233": "2026-12-21T09:04:30Z",
@@ -243,6 +186,8 @@
   "2600004997": "2026-12-27T07:19:30Z",
   "2600005000": "2026-12-27T08:19:31Z",
   "2600005003": "2026-12-27T17:49:30Z",
-  "2600005005": "2026-12-27T16:49:30Z"
+  "2600005005": "2026-12-27T16:49:30Z",
+  "2600005012": "2026-12-27T20:34:30Z",
+  "2600005016": "2026-12-27T20:34:30Z"
  }
 }
