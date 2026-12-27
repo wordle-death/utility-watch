@@ -4,14 +4,14 @@
   "2600005003": {
    "cause": "Vehicle Accident",
    "customer_hours_before_first_seen": 5.9,
-   "customer_hours_observed": 38.24527777777778,
+   "customer_hours_observed": 42.5,
    "customers": 17,
    "etr": "2026-12-27T17:30:00Z",
    "first_seen": "2026-12-27T12:49:30Z",
    "id": "2600005003",
    "in_progress_first_seen": "2026-12-27T12:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-27T15:04:29Z",
+   "last_seen": "2026-12-27T15:19:30Z",
    "lat": 43.70072864,
    "lon": -116.7357023,
    "max_gap_minutes": 15,
@@ -27,6 +27,34 @@
    "status": "On-site",
    "zips": [
     "83607"
+   ]
+  },
+  "2600005005": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 8.1,
+   "customer_hours_observed": 0.0,
+   "customers": 27,
+   "etr": "2026-12-27T16:30:00Z",
+   "first_seen": "2026-12-27T15:19:30Z",
+   "id": "2600005005",
+   "in_progress_first_seen": "2026-12-27T15:19:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-27T15:19:30Z",
+   "lat": 43.63500498,
+   "lon": -116.22638914,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 27,
+   "pending": false,
+   "places": [
+    "BOISE"
+   ],
+   "planned": false,
+   "start": "2026-12-27T15:01:32Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83703"
    ]
   }
  },
