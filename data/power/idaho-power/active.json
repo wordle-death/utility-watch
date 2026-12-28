@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005060": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 12.0,
-   "customer_hours_observed": 24.619444444444444,
-   "customers": 22,
-   "etr": "2026-12-28T19:30:00Z",
-   "first_seen": "2026-12-28T18:19:30Z",
-   "id": "2600005060",
-   "in_progress_first_seen": "2026-12-28T18:19:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T19:19:50Z",
-   "lat": 43.55856121,
-   "lon": -116.72834321,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 27,
-   "pending": false,
-   "places": [
-    "CALDWELL"
-   ],
-   "planned": false,
-   "start": "2026-12-28T17:52:47Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83607"
-   ]
-  },
   "2600005061": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 7.1,
-   "customer_hours_observed": 18.1,
+   "customer_hours_observed": 22.490000000000002,
    "customers": 18,
    "etr": "2026-12-28T20:00:00Z",
    "first_seen": "2026-12-28T18:19:30Z",
    "id": "2600005061",
    "in_progress_first_seen": "2026-12-28T18:19:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T19:19:50Z",
+   "last_seen": "2026-12-28T19:34:28Z",
    "lat": 43.36874506,
    "lon": -116.61686354,
    "max_gap_minutes": 15,
@@ -52,7 +24,7 @@
    "planned": false,
    "start": "2026-12-28T17:55:51Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83641"
    ]
@@ -60,14 +32,14 @@
   "2600005072": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 19.8,
-   "customer_hours_observed": 23.787222222222223,
+   "customer_hours_observed": 35.25,
    "customers": 47,
    "etr": "2026-12-28T20:00:00Z",
    "first_seen": "2026-12-28T18:49:28Z",
    "id": "2600005072",
    "in_progress_first_seen": "2026-12-28T18:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T19:19:50Z",
+   "last_seen": "2026-12-28T19:34:28Z",
    "lat": 43.54846317,
    "lon": -116.81076246,
    "max_gap_minutes": 15,
@@ -85,20 +57,48 @@
     "83639"
    ]
   },
+  "2600005080": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 13.2,
+   "customer_hours_observed": 0.0,
+   "customers": 10,
+   "etr": "2026-12-28T21:00:00Z",
+   "first_seen": "2026-12-28T19:34:28Z",
+   "id": "2600005080",
+   "in_progress_first_seen": "2026-12-28T19:34:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-28T19:34:28Z",
+   "lat": 43.55949867,
+   "lon": -116.72138356,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 10,
+   "pending": false,
+   "places": [
+    "CALDWELL"
+   ],
+   "planned": false,
+   "start": "2026-12-28T18:15:05Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83607"
+   ]
+  },
   "2600005083": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 337.1,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 192.9161111111111,
    "customers": 791,
    "etr": "2026-12-28T22:30:00Z",
    "first_seen": "2026-12-28T19:19:50Z",
    "id": "2600005083",
    "in_progress_first_seen": "2026-12-28T19:19:50Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T19:19:50Z",
+   "last_seen": "2026-12-28T19:34:28Z",
    "lat": 42.95272291,
    "lon": -114.96527573,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 791,
    "pending": false,
@@ -122,17 +122,17 @@
   "2600005091": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 11.3,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 5.8533333333333335,
    "customers": 24,
    "etr": "2026-12-28T21:00:00Z",
    "first_seen": "2026-12-28T19:19:50Z",
    "id": "2600005091",
    "in_progress_first_seen": "2026-12-28T19:19:50Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T19:19:50Z",
+   "last_seen": "2026-12-28T19:34:28Z",
    "lat": 43.60919928,
    "lon": -116.77920802,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 24,
    "pending": false,
@@ -231,6 +231,7 @@
   "2600005036": "2026-12-28T15:04:34Z",
   "2600005043": "2026-12-28T18:04:31Z",
   "2600005050": "2026-12-28T18:04:31Z",
+  "2600005060": "2026-12-28T19:34:28Z",
   "2600005077": "2026-12-28T19:19:50Z"
  }
 }
