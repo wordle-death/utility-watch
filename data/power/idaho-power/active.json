@@ -4,14 +4,14 @@
   "2600003513": {
    "cause": "Line Maintenance",
    "customer_hours_before_first_seen": 4.0,
-   "customer_hours_observed": 16.432777777777776,
+   "customer_hours_observed": 19.17972222222222,
    "customers": 11,
    "etr": "2026-12-28T18:30:00Z",
    "first_seen": "2026-12-28T16:34:53Z",
    "id": "2600003513",
    "in_progress_first_seen": "2026-12-28T16:34:53Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-28T18:04:31Z",
+   "last_seen": "2026-12-28T18:19:30Z",
    "lat": 42.84162158,
    "lon": -115.79590253,
    "max_gap_minutes": 15,
@@ -28,11 +28,66 @@
    "zips": [
     "83604"
    ]
+  },
+  "2600005060": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 12.0,
+   "customer_hours_observed": 0.0,
+   "customers": 27,
+   "etr": "2026-12-28T19:30:00Z",
+   "first_seen": "2026-12-28T18:19:30Z",
+   "id": "2600005060",
+   "in_progress_first_seen": "2026-12-28T18:19:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-28T18:19:30Z",
+   "lat": 43.55856121,
+   "lon": -116.72834321,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 27,
+   "pending": false,
+   "places": [
+    "CALDWELL"
+   ],
+   "planned": false,
+   "start": "2026-12-28T17:52:47Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83607"
+   ]
+  },
+  "2600005061": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 7.1,
+   "customer_hours_observed": 0.0,
+   "customers": 18,
+   "etr": "2026-12-28T20:00:00Z",
+   "first_seen": "2026-12-28T18:19:30Z",
+   "id": "2600005061",
+   "in_progress_first_seen": "2026-12-28T18:19:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-28T18:19:30Z",
+   "lat": 43.36874506,
+   "lon": -116.61686354,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 18,
+   "pending": false,
+   "places": [
+    "MELBA"
+   ],
+   "planned": false,
+   "start": "2026-12-28T17:55:51Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83641"
+   ]
   }
  },
  "logged_recent": {
   "2600003526": "2026-12-21T22:19:39Z",
-  "2600003827": "2026-12-21T18:04:46Z",
   "2600003895": "2026-12-22T19:04:30Z",
   "2600003988": "2026-12-28T17:19:29Z",
   "2600004239": "2026-12-22T07:49:47Z",
