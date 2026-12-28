@@ -1,6 +1,37 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600005031": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 11.3,
+   "customer_hours_observed": 0.0,
+   "customers": 20,
+   "etr": "2026-12-28T04:00:00Z",
+   "first_seen": "2026-12-28T01:19:30Z",
+   "id": "2600005031",
+   "in_progress_first_seen": "2026-12-28T01:19:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-28T01:19:30Z",
+   "lat": 45.45098128,
+   "lon": -116.33682968,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 20,
+   "pending": false,
+   "places": [
+    "LUCILE",
+    "RIGGINS"
+   ],
+   "planned": false,
+   "start": "2026-12-28T00:45:44Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83542",
+    "83549"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003526": "2026-12-21T22:19:39Z",
   "2600003827": "2026-12-21T18:04:46Z",
