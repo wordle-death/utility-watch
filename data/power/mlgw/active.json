@@ -4,14 +4,14 @@
   "1550119": {
    "cause": null,
    "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 2.9983333333333335,
+   "customer_hours_observed": 3.2533333333333334,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-28T03:34:34Z",
    "id": "1550119",
    "in_progress_first_seen": "2026-12-28T03:34:34Z",
    "kind": null,
-   "last_seen": "2026-12-28T06:34:28Z",
+   "last_seen": "2026-12-28T06:49:46Z",
    "lat": 35.08419,
    "lon": -90.03731,
    "max_gap_minutes": 15,
@@ -24,34 +24,9 @@
    "start_basis": "reported",
    "status": "Trouble Shooter is determining repairs required",
    "zips": []
-  },
-  "1550121": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.0,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-28T06:34:28Z",
-   "id": "1550121",
-   "in_progress_first_seen": "2026-12-28T06:34:28Z",
-   "kind": null,
-   "last_seen": "2026-12-28T06:34:28Z",
-   "lat": 35.1269,
-   "lon": -89.94449,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-28T06:24:41Z",
-   "start_basis": "reported",
-   "status": "The extent of the outage has been determined",
-   "zips": []
   }
  },
  "logged_recent": {
-  "1549225": "2026-12-21T06:49:30Z",
   "1549226": "2026-12-21T13:34:28Z",
   "1549229": "2026-12-21T13:34:28Z",
   "1549230": "2026-12-21T13:34:28Z",
@@ -641,6 +616,7 @@
   "1550116": "2026-12-28T03:04:47Z",
   "1550116#2": "2026-12-28T02:49:27Z",
   "1550117": "2026-12-28T03:04:47Z",
-  "1550120": "2026-12-28T03:49:27Z"
+  "1550120": "2026-12-28T03:49:27Z",
+  "1550121": "2026-12-28T06:49:46Z"
  }
 }
