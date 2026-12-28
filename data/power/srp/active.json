@@ -1,10 +1,36 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228345": {
+   "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
+   "customer_hours_before_first_seen": 200.4,
+   "customer_hours_observed": 0.0,
+   "customers": 1826,
+   "etr": null,
+   "first_seen": "2026-12-28T13:34:29Z",
+   "id": "261228345",
+   "in_progress_first_seen": "2026-12-28T13:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-28T13:34:29Z",
+   "lat": 33.4465350866136,
+   "lon": -111.5453778492725,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1826,
+   "pending": false,
+   "places": [
+    "N MERIDIAN  RD TO N APACHE  TRL AND UNKNOWN TO E JUNCTION  ST"
+   ],
+   "planned": false,
+   "start": "2026-12-28T13:27:54Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261227566": "2026-12-21T16:34:30Z",
   "261227575": "2026-12-21T13:49:44Z",
-  "261227588": "2026-12-21T13:34:28Z",
   "261227591": "2026-12-21T16:19:30Z",
   "261227599": "2026-12-21T16:49:29Z",
   "261227605": "2026-12-21T20:34:37Z",
