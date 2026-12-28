@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228477": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
+   "customers": 3,
+   "etr": null,
+   "first_seen": "2026-12-28T23:49:38Z",
+   "id": "261228477",
+   "in_progress_first_seen": "2026-12-28T23:49:38Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-28T23:49:38Z",
+   "lat": 33.21131569501295,
+   "lon": -111.52448653831101,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 3,
+   "pending": false,
+   "places": [
+    "N SCHNEPF  RD TO N HANGING TREE  ST AND E COMBS  RD TO E HASH KNIFE DRAW  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-28T23:45:11Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261227615": "2026-12-22T00:19:30Z",
   "261227668": "2026-12-22T01:04:48Z",
