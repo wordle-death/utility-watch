@@ -1,28 +1,54 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228345": {
-   "cause": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 200.4,
+  "261228371": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.4,
    "customer_hours_observed": 0.0,
-   "customers": 1826,
+   "customers": 3,
    "etr": null,
-   "first_seen": "2026-12-28T13:34:29Z",
-   "id": "261228345",
-   "in_progress_first_seen": "2026-12-28T13:34:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T13:34:29Z",
-   "lat": 33.4465350866136,
-   "lon": -111.5453778492725,
+   "first_seen": "2026-12-28T13:49:28Z",
+   "id": "261228371",
+   "in_progress_first_seen": "2026-12-28T13:49:28Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-28T13:49:28Z",
+   "lat": 33.362090934879745,
+   "lon": -111.7149058809175,
    "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 1826,
+   "peak_customers": 3,
    "pending": false,
    "places": [
-    "N MERIDIAN  RD TO N APACHE  TRL AND UNKNOWN TO E JUNCTION  ST"
+    "N HIGLEY  RD TO N RECKER  RD AND E GUADALUPE  RD TO E OLNEY  AVE"
    ],
-   "planned": false,
-   "start": "2026-12-28T13:27:54Z",
+   "planned": true,
+   "start": "2026-12-28T13:41:31Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
+  "261228372": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 3,
+   "etr": null,
+   "first_seen": "2026-12-28T13:49:28Z",
+   "id": "261228372",
+   "in_progress_first_seen": "2026-12-28T13:49:28Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-28T13:49:28Z",
+   "lat": 33.362089569164354,
+   "lon": -111.7149127650265,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 3,
+   "pending": false,
+   "places": [
+    "N HIGLEY  RD TO N RECKER  RD AND E GUADALUPE  RD TO E OLNEY  AVE"
+   ],
+   "planned": true,
+   "start": "2026-12-28T13:46:51Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -96,6 +122,7 @@
   "261228273": "2026-12-27T16:49:30Z",
   "261228288": "2026-12-27T18:34:29Z",
   "261228291": "2026-12-27T19:19:30Z",
-  "261228340": "2026-12-28T12:34:28Z"
+  "261228340": "2026-12-28T12:34:28Z",
+  "261228345": "2026-12-28T13:49:28Z"
  }
 }
