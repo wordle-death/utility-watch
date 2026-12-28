@@ -1,26 +1,50 @@
 {
  "empty_streak": 0,
  "events": {
-  "1550115": {
+  "1550116": {
    "cause": null,
-   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_before_first_seen": 0.1,
    "customer_hours_observed": 0.0,
    "customers": 1,
    "etr": null,
-   "first_seen": "2026-12-28T02:19:27Z",
-   "id": "1550115",
-   "in_progress_first_seen": "2026-12-28T02:19:27Z",
+   "first_seen": "2026-12-28T02:34:35Z",
+   "id": "1550116",
+   "in_progress_first_seen": "2026-12-28T02:34:35Z",
    "kind": null,
-   "last_seen": "2026-12-28T02:19:27Z",
-   "lat": 35.1835,
-   "lon": -89.87179,
+   "last_seen": "2026-12-28T02:34:35Z",
+   "lat": 35.19959,
+   "lon": -89.88412,
    "max_gap_minutes": 0,
    "opened_pending": false,
    "peak_customers": 1,
    "pending": false,
    "places": [],
    "planned": null,
-   "start": "2026-12-28T02:08:13Z",
+   "start": "2026-12-28T02:28:09Z",
+   "start_basis": "reported",
+   "status": "The extent of the outage has been determined",
+   "zips": []
+  },
+  "1550116#2": {
+   "cause": null,
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-28T02:34:35Z",
+   "id": "1550116#2",
+   "in_progress_first_seen": "2026-12-28T02:34:35Z",
+   "kind": null,
+   "last_seen": "2026-12-28T02:34:35Z",
+   "lat": 35.19959,
+   "lon": -89.88412,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [],
+   "planned": null,
+   "start": "2026-12-28T02:28:09Z",
    "start_basis": "reported",
    "status": "The extent of the outage has been determined",
    "zips": []
@@ -615,6 +639,7 @@
   "1550111": "2026-12-27T22:49:27Z",
   "1550112": "2026-12-28T00:49:30Z",
   "1550113": "2026-12-28T02:19:27Z",
-  "1550114": "2026-12-28T02:04:26Z"
+  "1550114": "2026-12-28T02:04:26Z",
+  "1550115": "2026-12-28T02:34:35Z"
  }
 }
