@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228340": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 1.2,
+   "customer_hours_observed": 0.0,
+   "customers": 8,
+   "etr": null,
+   "first_seen": "2026-12-28T08:19:27Z",
+   "id": "261228340",
+   "in_progress_first_seen": "2026-12-28T08:19:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-28T08:19:27Z",
+   "lat": 33.30485282485305,
+   "lon": -111.695645119826,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 8,
+   "pending": false,
+   "places": [
+    "S RECKER  RD TO S POWER  RD AND E GALVESTON  RD TO E PECOS  RD"
+   ],
+   "planned": false,
+   "start": "2026-12-28T08:10:09Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261227566": "2026-12-21T16:34:30Z",
   "261227575": "2026-12-21T13:49:44Z",
