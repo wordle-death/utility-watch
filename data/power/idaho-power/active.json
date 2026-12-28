@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600003513": {
-   "cause": "Line Maintenance",
-   "customer_hours_before_first_seen": 4.0,
-   "customer_hours_observed": 24.67361111111111,
-   "customers": 11,
-   "etr": "2026-12-28T18:30:00Z",
-   "first_seen": "2026-12-28T16:34:53Z",
-   "id": "2600003513",
-   "in_progress_first_seen": "2026-12-28T16:34:53Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-28T18:49:28Z",
-   "lat": 42.84162158,
-   "lon": -115.79590253,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 11,
-   "pending": false,
-   "places": [
-    "BRUNEAU"
-   ],
-   "planned": true,
-   "start": "2026-12-28T16:13:18Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83604"
-   ]
-  },
   "2600005060": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 12.0,
-   "customer_hours_observed": 13.485,
+   "customer_hours_observed": 18.99111111111111,
    "customers": 22,
    "etr": "2026-12-28T19:30:00Z",
    "first_seen": "2026-12-28T18:19:30Z",
    "id": "2600005060",
    "in_progress_first_seen": "2026-12-28T18:19:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T18:49:28Z",
+   "last_seen": "2026-12-28T19:04:29Z",
    "lat": 43.55856121,
    "lon": -116.72834321,
    "max_gap_minutes": 15,
@@ -60,14 +32,14 @@
   "2600005061": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 7.1,
-   "customer_hours_observed": 8.99,
+   "customer_hours_observed": 13.495000000000001,
    "customers": 18,
    "etr": "2026-12-28T20:00:00Z",
    "first_seen": "2026-12-28T18:19:30Z",
    "id": "2600005061",
    "in_progress_first_seen": "2026-12-28T18:19:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T18:49:28Z",
+   "last_seen": "2026-12-28T19:04:29Z",
    "lat": 43.36874506,
    "lon": -116.61686354,
    "max_gap_minutes": 15,
@@ -88,17 +60,17 @@
   "2600005072": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 19.8,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 11.763055555555555,
    "customers": 47,
    "etr": "2026-12-28T20:00:00Z",
    "first_seen": "2026-12-28T18:49:28Z",
    "id": "2600005072",
    "in_progress_first_seen": "2026-12-28T18:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T18:49:28Z",
+   "last_seen": "2026-12-28T19:04:29Z",
    "lat": 43.54846317,
    "lon": -116.81076246,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 47,
    "pending": false,
@@ -112,9 +84,40 @@
    "zips": [
     "83639"
    ]
+  },
+  "2600005077": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 15.1,
+   "customer_hours_observed": 0.0,
+   "customers": 32,
+   "etr": "2026-12-28T20:00:00Z",
+   "first_seen": "2026-12-28T19:04:29Z",
+   "id": "2600005077",
+   "in_progress_first_seen": "2026-12-28T19:04:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-28T19:04:29Z",
+   "lat": 43.60935608,
+   "lon": -116.77927292,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 32,
+   "pending": false,
+   "places": [
+    "CALDWELL",
+    "HUSTON"
+   ],
+   "planned": false,
+   "start": "2026-12-28T18:36:09Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83607",
+    "83630"
+   ]
   }
  },
  "logged_recent": {
+  "2600003513": "2026-12-28T19:04:29Z",
   "2600003526": "2026-12-21T22:19:39Z",
   "2600003895": "2026-12-22T19:04:30Z",
   "2600003988": "2026-12-28T17:19:29Z",
