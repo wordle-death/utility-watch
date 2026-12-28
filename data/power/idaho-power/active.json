@@ -4,14 +4,14 @@
   "2600005061": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 7.1,
-   "customer_hours_observed": 36.005,
+   "customer_hours_observed": 40.5,
    "customers": 18,
    "etr": "2026-12-28T20:00:00Z",
    "first_seen": "2026-12-28T18:19:30Z",
    "id": "2600005061",
    "in_progress_first_seen": "2026-12-28T18:19:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T20:19:31Z",
+   "last_seen": "2026-12-28T20:34:30Z",
    "lat": 43.36874506,
    "lon": -116.61686354,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600005072": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 19.8,
-   "customer_hours_observed": 70.53916666666666,
+   "customer_hours_observed": 82.2761111111111,
    "customers": 47,
    "etr": "2026-12-28T20:30:00Z",
    "first_seen": "2026-12-28T18:49:28Z",
    "id": "2600005072",
    "in_progress_first_seen": "2026-12-28T18:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T20:19:31Z",
+   "last_seen": "2026-12-28T20:34:30Z",
    "lat": 43.54846317,
    "lon": -116.81076246,
    "max_gap_minutes": 15,
@@ -60,14 +60,14 @@
   "2600005083": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 337.1,
-   "customer_hours_observed": 786.8252777777777,
+   "customer_hours_observed": 984.3555555555555,
    "customers": 791,
    "etr": "2026-12-28T22:30:00Z",
    "first_seen": "2026-12-28T19:19:50Z",
    "id": "2600005083",
    "in_progress_first_seen": "2026-12-28T19:19:50Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T20:19:31Z",
+   "last_seen": "2026-12-28T20:34:30Z",
    "lat": 42.95272291,
    "lon": -114.96527573,
    "max_gap_minutes": 15,
@@ -89,34 +89,6 @@
     "83330",
     "83332",
     "83633"
-   ]
-  },
-  "2600005094": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 12.6,
-   "customer_hours_observed": 5.011111111111111,
-   "customers": 20,
-   "etr": "2026-12-28T20:30:00Z",
-   "first_seen": "2026-12-28T20:04:29Z",
-   "id": "2600005094",
-   "in_progress_first_seen": "2026-12-28T20:04:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-28T20:19:31Z",
-   "lat": 43.66930536,
-   "lon": -116.87623777,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 20,
-   "pending": false,
-   "places": [
-    "WILDER"
-   ],
-   "planned": false,
-   "start": "2026-12-28T19:26:49Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83676"
    ]
   }
  },
@@ -200,6 +172,7 @@
   "2600005077": "2026-12-28T19:19:50Z",
   "2600005080": "2026-12-28T20:19:31Z",
   "2600005087": "2026-12-28T20:19:31Z",
-  "2600005091": "2026-12-28T19:49:28Z"
+  "2600005091": "2026-12-28T19:49:28Z",
+  "2600005094": "2026-12-28T20:34:30Z"
  }
 }
