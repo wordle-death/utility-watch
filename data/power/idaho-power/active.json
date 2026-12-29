@@ -4,14 +4,14 @@
   "2600005145": {
    "cause": "Third-Party Damage",
    "customer_hours_before_first_seen": 13.6,
-   "customer_hours_observed": 158.00361111111113,
+   "customer_hours_observed": 170.49861111111113,
    "customers": 54,
    "etr": "2026-12-30T00:00:00Z",
    "first_seen": "2026-12-29T17:34:29Z",
    "id": "2600005145",
    "in_progress_first_seen": "2026-12-29T17:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-29T22:05:53Z",
+   "last_seen": "2026-12-29T22:19:46Z",
    "lat": 43.61556697,
    "lon": -116.50141794,
    "max_gap_minutes": 15,
@@ -27,6 +27,34 @@
    "status": "On the Way",
    "zips": [
     "83687"
+   ]
+  },
+  "2600005171": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 57.1,
+   "customer_hours_observed": 0.0,
+   "customers": 26,
+   "etr": "2026-12-30T00:30:00Z",
+   "first_seen": "2026-12-29T22:19:46Z",
+   "id": "2600005171",
+   "in_progress_first_seen": "2026-12-29T22:19:46Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-29T22:19:46Z",
+   "lat": 42.57373225,
+   "lon": -114.60813469,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 26,
+   "pending": false,
+   "places": [
+    "FILER"
+   ],
+   "planned": false,
+   "start": "2026-12-29T20:08:05Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83328"
    ]
   }
  },
