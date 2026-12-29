@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261228477": {
-   "cause": "Electrical equipment has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 2.243333333333333,
-   "customers": 3,
-   "etr": null,
-   "first_seen": "2026-12-28T23:49:38Z",
-   "id": "261228477",
-   "in_progress_first_seen": "2026-12-28T23:49:38Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-29T00:34:30Z",
-   "lat": 33.21131569501295,
-   "lon": -111.52448653831101,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 3,
-   "pending": false,
-   "places": [
-    "N SCHNEPF  RD TO N HANGING TREE  ST AND E COMBS  RD TO E HASH KNIFE DRAW  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-28T23:45:11Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261227668": "2026-12-22T01:04:48Z",
   "261227725": "2026-12-22T04:04:29Z",
@@ -98,6 +71,7 @@
   "261228416": "2026-12-28T18:34:30Z",
   "261228430": "2026-12-28T20:19:31Z",
   "261228442": "2026-12-28T20:04:29Z",
-  "261228449": "2026-12-28T21:34:30Z"
+  "261228449": "2026-12-28T21:34:30Z",
+  "261228477": "2026-12-29T00:49:30Z"
  }
 }
