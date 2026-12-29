@@ -4,17 +4,17 @@
   "2600003993": {
    "cause": "Underground Cable Replacement",
    "customer_hours_before_first_seen": 9.6,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 7.5,
    "customers": 30,
    "etr": "2026-12-29T21:00:00Z",
    "first_seen": "2026-12-29T17:19:29Z",
    "id": "2600003993",
    "in_progress_first_seen": "2026-12-29T17:19:29Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-29T17:19:29Z",
+   "last_seen": "2026-12-29T17:34:29Z",
    "lat": 43.63582276,
    "lon": -116.38502727,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 30,
    "pending": false,
@@ -32,14 +32,14 @@
   "2600004663": {
    "cause": "Equipment Upgrade",
    "customer_hours_before_first_seen": 4.6,
-   "customer_hours_observed": 9.003333333333332,
+   "customer_hours_observed": 12.003333333333332,
    "customers": 12,
    "etr": "2026-12-29T23:00:00Z",
    "first_seen": "2026-12-29T16:34:28Z",
    "id": "2600004663",
    "in_progress_first_seen": "2026-12-29T16:34:28Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-29T17:19:29Z",
+   "last_seen": "2026-12-29T17:34:29Z",
    "lat": 45.417872,
    "lon": -116.31873974,
    "max_gap_minutes": 15,
@@ -55,6 +55,34 @@
    "status": "On-site",
    "zips": [
     "83549"
+   ]
+  },
+  "2600005145": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 13.6,
+   "customer_hours_observed": 0.0,
+   "customers": 31,
+   "etr": "2026-12-29T19:00:00Z",
+   "first_seen": "2026-12-29T17:34:29Z",
+   "id": "2600005145",
+   "in_progress_first_seen": "2026-12-29T17:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-29T17:34:29Z",
+   "lat": 43.61556697,
+   "lon": -116.50141794,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 31,
+   "pending": false,
+   "places": [
+    "NAMPA"
+   ],
+   "planned": false,
+   "start": "2026-12-29T17:08:08Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83687"
    ]
   }
  },
