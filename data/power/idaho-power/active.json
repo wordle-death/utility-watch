@@ -4,14 +4,14 @@
   "2600005129": {
    "cause": "Not Found",
    "customer_hours_before_first_seen": 2.4,
-   "customer_hours_observed": 3.246388888888889,
+   "customer_hours_observed": 6.5,
    "customers": 13,
    "etr": "2026-12-29T09:30:00Z",
    "first_seen": "2026-12-29T07:19:29Z",
    "id": "2600005129",
    "in_progress_first_seen": "2026-12-29T07:19:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-29T07:34:28Z",
+   "last_seen": "2026-12-29T07:49:29Z",
    "lat": 42.9071496,
    "lon": -112.49213233,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-29T07:08:30Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83202"
    ]
