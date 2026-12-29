@@ -4,19 +4,19 @@
   "2600005145": {
    "cause": "Third-Party Damage",
    "customer_hours_before_first_seen": 13.6,
-   "customer_hours_observed": 108.58611111111112,
-   "customers": 31,
+   "customer_hours_observed": 116.25861111111112,
+   "customers": 54,
    "etr": "2026-12-30T00:00:00Z",
    "first_seen": "2026-12-29T17:34:29Z",
    "id": "2600005145",
    "in_progress_first_seen": "2026-12-29T17:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-29T21:04:39Z",
+   "last_seen": "2026-12-29T21:19:30Z",
    "lat": 43.61556697,
    "lon": -116.50141794,
    "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 31,
+   "peak_customers": 54,
    "pending": false,
    "places": [
     "NAMPA"
@@ -32,14 +32,14 @@
   "2600005164": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 20.3,
-   "customer_hours_observed": 23.089444444444446,
-   "customers": 46,
-   "etr": "2026-12-29T23:30:00Z",
+   "customer_hours_observed": 34.474444444444444,
+   "customers": 25,
+   "etr": "2026-12-30T00:00:00Z",
    "first_seen": "2026-12-29T20:34:32Z",
    "id": "2600005164",
    "in_progress_first_seen": "2026-12-29T20:34:32Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-29T21:04:39Z",
+   "last_seen": "2026-12-29T21:19:30Z",
    "lat": 42.57373239,
    "lon": -114.60874107,
    "max_gap_minutes": 15,
@@ -53,6 +53,34 @@
    "start": "2026-12-29T20:08:05Z",
    "start_basis": "reported",
    "status": "On the Way",
+   "zips": [
+    "83328"
+   ]
+  },
+  "2600005170": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 23.2,
+   "customer_hours_observed": 0.0,
+   "customers": 21,
+   "etr": "2026-12-30T00:30:00Z",
+   "first_seen": "2026-12-29T21:19:30Z",
+   "id": "2600005170",
+   "in_progress_first_seen": "2026-12-29T21:19:30Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-29T21:19:30Z",
+   "lat": 42.57370481,
+   "lon": -114.61114148,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 21,
+   "pending": false,
+   "places": [
+    "FILER"
+   ],
+   "planned": false,
+   "start": "2026-12-29T20:13:09Z",
+   "start_basis": "reported",
+   "status": "Pending",
    "zips": [
     "83328"
    ]
