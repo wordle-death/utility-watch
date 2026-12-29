@@ -1,17 +1,45 @@
 {
  "empty_streak": 0,
  "events": {
+  "2600003993": {
+   "cause": "Underground Cable Replacement",
+   "customer_hours_before_first_seen": 9.6,
+   "customer_hours_observed": 0.0,
+   "customers": 30,
+   "etr": "2026-12-29T21:00:00Z",
+   "first_seen": "2026-12-29T17:19:29Z",
+   "id": "2600003993",
+   "in_progress_first_seen": "2026-12-29T17:19:29Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-29T17:19:29Z",
+   "lat": 43.63582276,
+   "lon": -116.38502727,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 30,
+   "pending": false,
+   "places": [
+    "MERIDIAN"
+   ],
+   "planned": true,
+   "start": "2026-12-29T17:00:12Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83646"
+   ]
+  },
   "2600004663": {
    "cause": "Equipment Upgrade",
    "customer_hours_before_first_seen": 4.6,
-   "customer_hours_observed": 5.996666666666666,
+   "customer_hours_observed": 9.003333333333332,
    "customers": 12,
    "etr": "2026-12-29T23:00:00Z",
    "first_seen": "2026-12-29T16:34:28Z",
    "id": "2600004663",
    "in_progress_first_seen": "2026-12-29T16:34:28Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-29T17:04:27Z",
+   "last_seen": "2026-12-29T17:19:29Z",
    "lat": 45.417872,
    "lon": -116.31873974,
    "max_gap_minutes": 15,
