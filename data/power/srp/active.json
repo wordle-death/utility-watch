@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228496": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 75.2,
+   "customer_hours_observed": 0.0,
+   "customers": 349,
+   "etr": null,
+   "first_seen": "2026-12-29T07:34:28Z",
+   "id": "261228496",
+   "in_progress_first_seen": "2026-12-29T07:34:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-29T07:34:28Z",
+   "lat": 33.5165389561072,
+   "lon": -112.0292530752345,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 349,
+   "pending": false,
+   "places": [
+    "N PIESTEWA  FWY TO N 32ND  ST AND E MARYLAND  DR TO E CAMPBELL  AVE"
+   ],
+   "planned": false,
+   "start": "2026-12-29T07:21:32Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261227733": "2026-12-22T07:49:47Z",
   "261227738": "2026-12-22T16:19:28Z",
