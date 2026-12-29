@@ -1,41 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "1550172": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 0.9997222222222222,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-29T02:49:31Z",
-   "id": "1550172",
-   "in_progress_first_seen": "2026-12-29T02:49:31Z",
-   "kind": null,
-   "last_seen": "2026-12-29T03:49:30Z",
-   "lat": 35.09858,
-   "lon": -89.94094,
-   "max_gap_minutes": 30,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-29T02:41:31Z",
-   "start_basis": "reported",
-   "status": "Customer Svc is working this single customer outage",
-   "zips": []
-  },
   "1550173": {
    "cause": null,
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 0.9997222222222222,
+   "customer_hours_observed": 1.2494444444444444,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-29T02:49:31Z",
    "id": "1550173",
    "in_progress_first_seen": "2026-12-29T02:49:31Z",
    "kind": null,
-   "last_seen": "2026-12-29T03:49:30Z",
+   "last_seen": "2026-12-29T04:04:29Z",
    "lat": 35.26673,
    "lon": -89.78713,
    "max_gap_minutes": 30,
@@ -52,14 +28,14 @@
   "1550174": {
    "cause": null,
    "customer_hours_before_first_seen": 0.5,
-   "customer_hours_observed": 1.0,
+   "customer_hours_observed": 1.4994444444444444,
    "customers": 2,
    "etr": null,
    "first_seen": "2026-12-29T03:19:30Z",
    "id": "1550174",
    "in_progress_first_seen": "2026-12-29T03:19:30Z",
    "kind": null,
-   "last_seen": "2026-12-29T03:49:30Z",
+   "last_seen": "2026-12-29T04:04:29Z",
    "lat": 35.17516,
    "lon": -89.9888,
    "max_gap_minutes": 15,
@@ -75,7 +51,6 @@
   }
  },
  "logged_recent": {
-  "1549293": "2026-12-22T03:49:31Z",
   "1549294": "2026-12-22T04:18:27Z",
   "1549297": "2026-12-22T06:49:29Z",
   "1549326": "2026-12-22T04:04:29Z",
@@ -633,6 +608,7 @@
   "1550168": "2026-12-28T23:04:28Z",
   "1550169": "2026-12-28T23:19:28Z",
   "1550170": "2026-12-29T01:49:29Z",
-  "1550171": "2026-12-29T03:19:30Z"
+  "1550171": "2026-12-29T03:19:30Z",
+  "1550172": "2026-12-29T04:04:29Z"
  }
 }
