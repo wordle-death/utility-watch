@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261228502": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 1.6,
-   "customer_hours_observed": 3.993333333333333,
-   "customers": 8,
-   "etr": null,
-   "first_seen": "2026-12-29T08:34:31Z",
-   "id": "261228502",
-   "in_progress_first_seen": "2026-12-29T08:34:31Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-29T09:04:28Z",
-   "lat": 33.4056821478313,
-   "lon": -112.08123497423,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 8,
-   "pending": false,
-   "places": [
-    "S 15TH  AVE TO S CENTRAL  AVE AND W ELWOOD  ST TO W ROESER  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-29T08:22:45Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261227738": "2026-12-22T16:19:28Z",
   "261227739": "2026-12-22T10:34:30Z",
@@ -99,6 +72,7 @@
   "261228477": "2026-12-29T00:49:30Z",
   "261228490": "2026-12-29T06:34:26Z",
   "261228496": "2026-12-29T08:04:29Z",
-  "261228501": "2026-12-29T09:04:28Z"
+  "261228501": "2026-12-29T09:04:28Z",
+  "261228502": "2026-12-29T09:19:27Z"
  }
 }
