@@ -4,14 +4,14 @@
   "261228521": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 1.7,
-   "customer_hours_observed": 71.99,
+   "customer_hours_observed": 76.50999999999999,
    "customers": 18,
    "etr": null,
    "first_seen": "2026-12-29T15:19:30Z",
    "id": "261228521",
    "in_progress_first_seen": "2026-12-29T15:19:30Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-29T19:19:28Z",
+   "last_seen": "2026-12-29T19:34:32Z",
    "lat": 33.812104960095,
    "lon": -111.78088073513399,
    "max_gap_minutes": 15,
@@ -30,14 +30,14 @@
   "261228537": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 0.1,
-   "customer_hours_observed": 1.7497222222222222,
+   "customer_hours_observed": 2.0008333333333335,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-29T17:34:29Z",
    "id": "261228537",
    "in_progress_first_seen": "2026-12-29T17:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-29T19:19:28Z",
+   "last_seen": "2026-12-29T19:34:32Z",
    "lat": 33.4940093545581,
    "lon": -112.289502412245,
    "max_gap_minutes": 15,
@@ -53,43 +53,17 @@
    "status": null,
    "zips": []
   },
-  "261228548": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 2.250277777777778,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-29T17:04:27Z",
-   "id": "261228548",
-   "in_progress_first_seen": "2026-12-29T17:04:27Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-29T19:19:28Z",
-   "lat": 33.4325548226508,
-   "lon": -111.564042821312,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N DELAWARE  DR TO N SAN MARCOS  DR AND W LOST DUTCHMAN  BLVD TO W TEPEE  ST"
-   ],
-   "planned": true,
-   "start": "2026-12-29T16:53:35Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261228554": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 6.2,
-   "customer_hours_observed": 57.740833333333335,
+   "customer_hours_observed": 66.0275,
    "customers": 33,
    "etr": null,
    "first_seen": "2026-12-29T17:34:29Z",
    "id": "261228554",
    "in_progress_first_seen": "2026-12-29T17:34:29Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-29T19:19:28Z",
+   "last_seen": "2026-12-29T19:34:32Z",
    "lat": 33.504523872212204,
    "lon": -112.01153739843,
    "max_gap_minutes": 15,
@@ -107,7 +81,6 @@
   }
  },
  "logged_recent": {
-  "261227758": "2026-12-22T19:19:32Z",
   "261227797": "2026-12-22T20:04:30Z",
   "261227807": "2026-12-22T20:34:30Z",
   "261227847": "2026-12-23T00:49:42Z",
@@ -175,6 +148,7 @@
   "261228530": "2026-12-29T19:04:28Z",
   "261228532": "2026-12-29T19:04:28Z",
   "261228543": "2026-12-29T17:49:31Z",
-  "261228547": "2026-12-29T18:34:29Z"
+  "261228547": "2026-12-29T18:34:29Z",
+  "261228548": "2026-12-29T19:34:32Z"
  }
 }
