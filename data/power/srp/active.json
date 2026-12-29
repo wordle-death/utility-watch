@@ -1,35 +1,34 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228496": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 75.2,
-   "customer_hours_observed": 87.34694444444445,
-   "customers": 349,
+  "261228501": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
    "etr": null,
-   "first_seen": "2026-12-29T07:34:28Z",
-   "id": "261228496",
-   "in_progress_first_seen": "2026-12-29T07:34:28Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-29T07:49:29Z",
-   "lat": 33.5165389561072,
-   "lon": -112.0292530752345,
-   "max_gap_minutes": 15,
+   "first_seen": "2026-12-29T08:04:29Z",
+   "id": "261228501",
+   "in_progress_first_seen": "2026-12-29T08:04:29Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-29T08:04:29Z",
+   "lat": 33.3882940771462,
+   "lon": -111.545457832641,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 349,
+   "peak_customers": 1,
    "pending": false,
    "places": [
-    "N PIESTEWA  FWY TO N 32ND  ST AND E MARYLAND  DR TO E CAMPBELL  AVE"
+    "S SAN MARCOS  DR TO S ROYAL PALM  RD AND E SOUTHERN  AVE TO E BASELINE  AVE"
    ],
-   "planned": false,
-   "start": "2026-12-29T07:21:32Z",
+   "planned": true,
+   "start": "2026-12-29T07:55:46Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
   }
  },
  "logged_recent": {
-  "261227733": "2026-12-22T07:49:47Z",
   "261227738": "2026-12-22T16:19:28Z",
   "261227739": "2026-12-22T10:34:30Z",
   "261227751": "2026-12-22T15:19:28Z",
@@ -98,6 +97,7 @@
   "261228442": "2026-12-28T20:04:29Z",
   "261228449": "2026-12-28T21:34:30Z",
   "261228477": "2026-12-29T00:49:30Z",
-  "261228490": "2026-12-29T06:34:26Z"
+  "261228490": "2026-12-29T06:34:26Z",
+  "261228496": "2026-12-29T08:04:29Z"
  }
 }
