@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600004663": {
+   "cause": "Equipment Upgrade",
+   "customer_hours_before_first_seen": 4.6,
+   "customer_hours_observed": 0.0,
+   "customers": 12,
+   "etr": "2026-12-29T23:00:00Z",
+   "first_seen": "2026-12-29T16:34:28Z",
+   "id": "2600004663",
+   "in_progress_first_seen": "2026-12-29T16:34:28Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-29T16:34:28Z",
+   "lat": 45.417872,
+   "lon": -116.31873974,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 12,
+   "pending": false,
+   "places": [
+    "RIGGINS"
+   ],
+   "planned": true,
+   "start": "2026-12-29T16:11:14Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83549"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003513": "2026-12-28T19:04:29Z",
   "2600003895": "2026-12-22T19:04:30Z",
