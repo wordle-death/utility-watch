@@ -4,17 +4,17 @@
   "2600005190": {
    "cause": "Third-Party Damage",
    "customer_hours_before_first_seen": 215.1,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 7.724166666666667,
    "customers": 31,
    "etr": "2026-12-30T01:00:00Z",
    "first_seen": "2026-12-30T00:04:32Z",
    "id": "2600005190",
    "in_progress_first_seen": "2026-12-30T00:04:32Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T00:04:32Z",
+   "last_seen": "2026-12-30T00:19:29Z",
    "lat": 43.61556697,
    "lon": -116.50141794,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 31,
    "pending": false,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-29T17:08:08Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83687"
    ]
