@@ -1,63 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600005197": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 11.7,
-   "customer_hours_observed": 100.77583333333335,
-   "customers": 31,
-   "etr": "2026-12-30T09:00:00Z",
-   "first_seen": "2026-12-30T05:19:27Z",
-   "id": "2600005197",
-   "in_progress_first_seen": "2026-12-30T05:19:27Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T08:34:30Z",
-   "lat": 43.6497466,
-   "lon": -116.68496199,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 31,
-   "pending": false,
-   "places": [
-    "CALDWELL"
-   ],
-   "planned": false,
-   "start": "2026-12-30T04:56:45Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83605"
-   ]
-  },
-  "2600005200": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 133.7,
-   "customer_hours_observed": 509.15472222222223,
-   "customers": 511,
-   "etr": "2026-12-30T10:00:00Z",
-   "first_seen": "2026-12-30T07:34:43Z",
-   "id": "2600005200",
-   "in_progress_first_seen": "2026-12-30T07:34:43Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T08:34:30Z",
-   "lat": 42.92316829,
-   "lon": -112.4356153,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 511,
-   "pending": false,
-   "places": [
-    "POCATELLO"
-   ],
-   "planned": false,
-   "start": "2026-12-30T07:19:01Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83201"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
@@ -66,7 +9,6 @@
   "2600003994": "2026-12-29T19:34:32Z",
   "2600004663": "2026-12-29T21:04:39Z",
   "2600004722": "2026-12-23T09:34:44Z",
-  "2600004724": "2026-12-23T08:34:31Z",
   "2600004725": "2026-12-23T09:19:28Z",
   "2600004727": "2026-12-23T13:49:30Z",
   "2600004733": "2026-12-23T15:49:31Z",
@@ -124,6 +66,8 @@
   "2600005164": "2026-12-29T21:34:44Z",
   "2600005170": "2026-12-29T21:34:44Z",
   "2600005171": "2026-12-29T22:34:30Z",
-  "2600005190": "2026-12-30T00:34:30Z"
+  "2600005190": "2026-12-30T00:34:30Z",
+  "2600005197": "2026-12-30T08:49:30Z",
+  "2600005200": "2026-12-30T08:49:30Z"
  }
 }
