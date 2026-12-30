@@ -1,6 +1,37 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600005208": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 399.1,
+   "customer_hours_observed": 0.0,
+   "customers": 921,
+   "etr": "2026-12-30T11:00:00Z",
+   "first_seen": "2026-12-30T09:34:29Z",
+   "id": "2600005208",
+   "in_progress_first_seen": "2026-12-30T09:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-30T09:34:29Z",
+   "lat": 43.53182333,
+   "lon": -116.87395724,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 921,
+   "pending": false,
+   "places": [
+    "HOMEDALE",
+    "MARSING"
+   ],
+   "planned": false,
+   "start": "2026-12-30T09:08:29Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83628",
+    "83639"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
