@@ -4,14 +4,14 @@
   "1550240": {
    "cause": null,
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 12.750277777777773,
+   "customer_hours_observed": 12.999999999999996,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-29T23:19:29Z",
    "id": "1550240",
    "in_progress_first_seen": "2026-12-29T23:19:29Z",
    "kind": null,
-   "last_seen": "2026-12-30T12:04:30Z",
+   "last_seen": "2026-12-30T12:19:29Z",
    "lat": 35.06189,
    "lon": -89.66109,
    "max_gap_minutes": 15,
@@ -22,31 +22,7 @@
    "planned": null,
    "start": "2026-12-29T23:16:59Z",
    "start_basis": "reported",
-   "status": "A crew is currently working on the problem",
-   "zips": []
-  },
-  "1550251": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 0.0,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-30T12:04:30Z",
-   "id": "1550251",
-   "in_progress_first_seen": "2026-12-30T12:04:30Z",
-   "kind": null,
-   "last_seen": "2026-12-30T12:04:30Z",
-   "lat": 35.22693,
-   "lon": -89.82349,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-30T11:47:28Z",
-   "start_basis": "reported",
-   "status": "The extent of the outage has been determined",
+   "status": "Tree Trimming is clearing debris from the area",
    "zips": []
   }
  },
@@ -487,6 +463,7 @@
   "1550247": "2026-12-30T06:49:30Z",
   "1550248": "2026-12-30T05:04:30Z",
   "1550249": "2026-12-30T07:04:30Z",
-  "1550250": "2026-12-30T11:34:43Z"
+  "1550250": "2026-12-30T11:34:43Z",
+  "1550251": "2026-12-30T12:19:29Z"
  }
 }
