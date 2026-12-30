@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600005197": {
+   "cause": "Object In Line",
+   "customer_hours_before_first_seen": 11.7,
+   "customer_hours_observed": 0.0,
+   "customers": 31,
+   "etr": "2026-12-30T07:00:00Z",
+   "first_seen": "2026-12-30T05:19:27Z",
+   "id": "2600005197",
+   "in_progress_first_seen": "2026-12-30T05:19:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-30T05:19:27Z",
+   "lat": 43.6497466,
+   "lon": -116.68496199,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 31,
+   "pending": false,
+   "places": [
+    "CALDWELL"
+   ],
+   "planned": false,
+   "start": "2026-12-30T04:56:45Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83605"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
