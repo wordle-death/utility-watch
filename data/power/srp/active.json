@@ -1,69 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228610": {
-   "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 440.5,
-   "customer_hours_observed": 8722.978055555559,
-   "customers": 140,
-   "etr": null,
-   "first_seen": "2026-12-30T00:04:32Z",
-   "id": "261228610",
-   "in_progress_first_seen": "2026-12-30T00:04:32Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T13:34:30Z",
-   "lat": 33.5599255668726,
-   "lon": -112.2065922602425,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 3097,
-   "pending": false,
-   "places": [
-    "N 79TH  AVE TO N 59TH  AVE AND W MOUNTAIN VIEW  RD TO W ORANGEWOOD  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-29T23:56:00Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "261228610#2": {
-   "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 1769.8,
-   "customer_hours_observed": 140.0,
-   "customers": 140,
-   "etr": null,
-   "first_seen": "2026-12-30T12:34:30Z",
-   "id": "261228610#2",
-   "in_progress_first_seen": "2026-12-30T12:34:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T13:34:30Z",
-   "lat": 33.561504967402854,
-   "lon": -112.2027635694225,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 140,
-   "pending": false,
-   "places": [
-    "N 71ST  AVE TO N 63RD  AVE AND W OLIVE  AVE TO W GRAND  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-29T23:56:00Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261228655": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 13.9,
-   "customer_hours_observed": 63.0,
+   "customer_hours_observed": 78.7325,
    "customers": 63,
    "etr": null,
    "first_seen": "2026-12-30T12:34:30Z",
    "id": "261228655",
    "in_progress_first_seen": "2026-12-30T12:34:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T13:34:30Z",
+   "last_seen": "2026-12-30T13:49:29Z",
    "lat": 33.539842504343355,
    "lon": -112.2304653204905,
    "max_gap_minutes": 15,
@@ -142,7 +90,8 @@
   "261228554": "2026-12-29T21:34:44Z",
   "261228590": "2026-12-30T02:43:44Z",
   "261228594": "2026-12-30T05:04:30Z",
-  "261228610#2": "2026-12-30T01:49:30Z",
+  "261228610": "2026-12-30T13:49:29Z",
+  "261228610#2": "2026-12-30T13:49:29Z",
   "261228648": "2026-12-30T10:19:29Z"
  }
 }
