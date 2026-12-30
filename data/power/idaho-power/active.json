@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600004692": {
-   "cause": "Line Maintenance",
-   "customer_hours_before_first_seen": 13.1,
-   "customer_hours_observed": 23.0,
-   "customers": 46,
-   "etr": "2026-12-30T18:00:00Z",
-   "first_seen": "2026-12-30T17:19:27Z",
-   "id": "2600004692",
-   "in_progress_first_seen": "2026-12-30T17:19:27Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-30T17:49:27Z",
-   "lat": 43.20841892,
-   "lon": -112.38494771,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 46,
-   "pending": false,
-   "places": [
-    "BLACKFOOT"
-   ],
-   "planned": true,
-   "start": "2026-12-30T17:02:20Z",
-   "start_basis": "reported",
-   "status": "Assigned",
-   "zips": [
-    "83221"
-   ]
-  },
   "2600005220": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 201.6,
-   "customer_hours_observed": 3948.305555555556,
+   "customer_hours_observed": 3983.5947222222226,
    "customers": 141,
    "etr": "2026-12-30T18:30:00Z",
    "first_seen": "2026-12-30T11:04:27Z",
    "id": "2600005220",
    "in_progress_first_seen": "2026-12-30T11:04:27Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T17:49:27Z",
+   "last_seen": "2026-12-30T18:04:28Z",
    "lat": 43.62728923,
    "lon": -116.35471285,
    "max_gap_minutes": 15,
@@ -60,19 +32,19 @@
   "2600005244": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 2.8,
-   "customer_hours_observed": 0.0,
-   "customers": 10,
-   "etr": "2026-12-30T21:00:00Z",
+   "customer_hours_observed": 2.5027777777777778,
+   "customers": 56,
+   "etr": "2026-12-30T20:30:00Z",
    "first_seen": "2026-12-30T17:49:27Z",
    "id": "2600005244",
    "in_progress_first_seen": "2026-12-30T17:49:27Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T17:49:27Z",
+   "last_seen": "2026-12-30T18:04:28Z",
    "lat": 44.41127569,
    "lon": -116.01310581,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 10,
+   "peak_customers": 56,
    "pending": false,
    "places": [
     "CASCADE"
@@ -80,7 +52,7 @@
    "planned": false,
    "start": "2026-12-30T17:32:43Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "Assigned",
    "zips": [
     "83611"
    ]
@@ -93,6 +65,7 @@
   "2600003993": "2026-12-29T20:19:29Z",
   "2600003994": "2026-12-29T19:34:32Z",
   "2600004663": "2026-12-29T21:04:39Z",
+  "2600004692": "2026-12-30T18:04:28Z",
   "2600004703": "2026-12-30T16:49:29Z",
   "2600004741": "2026-12-23T18:19:27Z",
   "2600004762": "2026-12-23T22:15:06Z",
