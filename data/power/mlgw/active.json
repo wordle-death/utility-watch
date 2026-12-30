@@ -4,14 +4,14 @@
   "1550240": {
    "cause": null,
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 2.0008333333333335,
+   "customer_hours_observed": 2.250277777777778,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-29T23:19:29Z",
    "id": "1550240",
    "in_progress_first_seen": "2026-12-29T23:19:29Z",
    "kind": null,
-   "last_seen": "2026-12-30T01:19:32Z",
+   "last_seen": "2026-12-30T01:34:30Z",
    "lat": 35.06189,
    "lon": -89.66109,
    "max_gap_minutes": 15,
@@ -28,14 +28,14 @@
   "1550241": {
    "cause": null,
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 1.751111111111111,
+   "customer_hours_observed": 2.0005555555555556,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-29T23:34:28Z",
    "id": "1550241",
    "in_progress_first_seen": "2026-12-29T23:34:28Z",
    "kind": null,
-   "last_seen": "2026-12-30T01:19:32Z",
+   "last_seen": "2026-12-30T01:34:30Z",
    "lat": 35.18053,
    "lon": -89.9286,
    "max_gap_minutes": 15,
@@ -47,30 +47,6 @@
    "start": "2026-12-29T23:32:56Z",
    "start_basis": "reported",
    "status": "Waiting for an available crew to perform repairs",
-   "zips": []
-  },
-  "1550243": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 0.2513888888888889,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-30T01:04:27Z",
-   "id": "1550243",
-   "in_progress_first_seen": "2026-12-30T01:04:27Z",
-   "kind": null,
-   "last_seen": "2026-12-30T01:19:32Z",
-   "lat": 35.1772,
-   "lon": -90.0109,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-30T00:49:01Z",
-   "start_basis": "reported",
-   "status": "Trouble Shooter is determining repairs required",
    "zips": []
   }
  },
@@ -623,6 +599,7 @@
   "1550237": "2026-12-29T22:34:30Z",
   "1550238": "2026-12-29T22:34:30Z",
   "1550239": "2026-12-30T00:49:31Z",
-  "1550242": "2026-12-30T00:34:30Z"
+  "1550242": "2026-12-30T00:34:30Z",
+  "1550243": "2026-12-30T01:34:30Z"
  }
 }
