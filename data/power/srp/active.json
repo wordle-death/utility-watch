@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228590": {
-   "cause": "An underground power cable has failed. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 5.248888888888889,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-29T21:19:30Z",
-   "id": "261228590",
-   "in_progress_first_seen": "2026-12-29T21:19:30Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T02:34:26Z",
-   "lat": 33.5168850404501,
-   "lon": -112.030827386991,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [
-    "N 20TH  ST TO N 28TH  ST AND E BETHANY HOME  RD TO E CAMELBACK  RD"
-   ],
-   "planned": false,
-   "start": "2026-12-29T21:17:16Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261228594": {
    "cause": "An underground power cable has failed. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 4.9,
-   "customer_hours_observed": 45.50277777777777,
+   "customer_hours_observed": 46.43277777777777,
    "customers": 6,
    "etr": null,
    "first_seen": "2026-12-29T21:49:30Z",
    "id": "261228594",
    "in_progress_first_seen": "2026-12-29T21:49:30Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T02:34:26Z",
+   "last_seen": "2026-12-30T02:43:44Z",
    "lat": 33.4344669138858,
    "lon": -111.802431536456,
    "max_gap_minutes": 15,
@@ -56,14 +30,14 @@
   "261228610": {
    "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 440.5,
-   "customer_hours_observed": 6657.948888888889,
+   "customer_hours_observed": 6909.203888888889,
    "customers": 1621,
    "etr": null,
    "first_seen": "2026-12-30T00:04:32Z",
    "id": "261228610",
    "in_progress_first_seen": "2026-12-30T00:04:32Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T02:34:26Z",
+   "last_seen": "2026-12-30T02:43:44Z",
    "lat": 33.5599255668726,
    "lon": -112.2065922602425,
    "max_gap_minutes": 15,
@@ -148,6 +122,7 @@
   "261228547": "2026-12-29T18:34:29Z",
   "261228548": "2026-12-29T19:34:32Z",
   "261228554": "2026-12-29T21:34:44Z",
+  "261228590": "2026-12-30T02:43:44Z",
   "261228610#2": "2026-12-30T01:49:30Z"
  }
 }
