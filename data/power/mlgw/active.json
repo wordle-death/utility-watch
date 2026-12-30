@@ -4,14 +4,14 @@
   "1550240": {
    "cause": null,
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 5.500277777777777,
+   "customer_hours_observed": 5.750277777777777,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-29T23:19:29Z",
    "id": "1550240",
    "in_progress_first_seen": "2026-12-29T23:19:29Z",
    "kind": null,
-   "last_seen": "2026-12-30T04:49:30Z",
+   "last_seen": "2026-12-30T05:04:30Z",
    "lat": 35.06189,
    "lon": -89.66109,
    "max_gap_minutes": 15,
@@ -28,14 +28,14 @@
   "1550247": {
    "cause": null,
    "customer_hours_before_first_seen": 0.0,
-   "customer_hours_observed": 9.256666666666668,
+   "customer_hours_observed": 11.506666666666668,
    "customers": 9,
    "etr": null,
    "first_seen": "2026-12-30T03:34:30Z",
    "id": "1550247",
    "in_progress_first_seen": "2026-12-30T03:34:30Z",
    "kind": null,
-   "last_seen": "2026-12-30T04:49:30Z",
+   "last_seen": "2026-12-30T05:04:30Z",
    "lat": 35.1163,
    "lon": -90.02793,
    "max_gap_minutes": 15,
@@ -48,30 +48,6 @@
    "start_basis": "reported",
    "status": "A crew is currently working on the problem",
    "zips": []
-  },
-  "1550248": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 0.4997222222222222,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2026-12-30T04:19:31Z",
-   "id": "1550248",
-   "in_progress_first_seen": "2026-12-30T04:19:31Z",
-   "kind": null,
-   "last_seen": "2026-12-30T04:49:30Z",
-   "lat": 35.06741,
-   "lon": -89.93494,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2026-12-30T04:08:22Z",
-   "start_basis": "reported",
-   "status": "Customer Svc is working this single customer outage",
-   "zips": []
   }
  },
  "logged_recent": {
@@ -81,7 +57,6 @@
   "1549410": "2026-12-23T05:34:29Z",
   "1549411": "2026-12-23T08:19:29Z",
   "1549415": "2026-12-23T08:49:27Z",
-  "1549416": "2026-12-23T05:04:29Z",
   "1549417": "2026-12-23T07:04:29Z",
   "1549418": "2026-12-23T06:49:30Z",
   "1549419": "2026-12-23T06:49:30Z",
@@ -624,6 +599,7 @@
   "1550243": "2026-12-30T01:34:30Z",
   "1550244": "2026-12-30T03:19:28Z",
   "1550245": "2026-12-30T03:19:28Z",
-  "1550246": "2026-12-30T04:04:27Z"
+  "1550246": "2026-12-30T04:04:27Z",
+  "1550248": "2026-12-30T05:04:30Z"
  }
 }
