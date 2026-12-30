@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228702": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 8.8,
-   "customer_hours_observed": 36.03,
-   "customers": 36,
-   "etr": null,
-   "first_seen": "2026-12-30T17:49:27Z",
-   "id": "261228702",
-   "in_progress_first_seen": "2026-12-30T17:49:27Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T18:49:30Z",
-   "lat": 33.51063043018665,
-   "lon": -112.180248759051,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 36,
-   "pending": false,
-   "places": [
-    "N 59TH  AVE TO N 51ST  AVE AND W MISSOURI  AVE TO W CAMPBELL  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-30T17:34:46Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261228714": {
    "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 8.6,
-   "customer_hours_observed": 13.53,
+   "customer_hours_observed": 27.015,
    "customers": 54,
    "etr": null,
    "first_seen": "2026-12-30T18:34:28Z",
    "id": "261228714",
    "in_progress_first_seen": "2026-12-30T18:34:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T18:49:30Z",
+   "last_seen": "2026-12-30T19:04:29Z",
    "lat": 33.321045194474,
    "lon": -111.85190145369549,
    "max_gap_minutes": 15,
@@ -119,6 +93,7 @@
   "261228655": "2026-12-30T18:34:28Z",
   "261228667": "2026-12-30T18:04:28Z",
   "261228677": "2026-12-30T18:04:28Z",
-  "261228678": "2026-12-30T16:04:30Z"
+  "261228678": "2026-12-30T16:04:30Z",
+  "261228702": "2026-12-30T19:04:29Z"
  }
 }
