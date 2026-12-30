@@ -4,14 +4,14 @@
   "2600005294": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 24.6,
-   "customer_hours_observed": 77.63527777777777,
-   "customers": 104,
+   "customer_hours_observed": 104.12638888888888,
+   "customers": 32,
    "etr": "2026-12-31T00:00:00Z",
    "first_seen": "2026-12-30T22:19:31Z",
    "id": "2600005294",
    "in_progress_first_seen": "2026-12-30T22:19:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T23:04:27Z",
+   "last_seen": "2026-12-30T23:19:44Z",
    "lat": 43.6094339,
    "lon": -116.23556371,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-30T22:05:11Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "Assigned",
    "zips": [
     "83706"
    ]
