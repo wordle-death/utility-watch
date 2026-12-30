@@ -1,17 +1,43 @@
 {
  "empty_streak": 0,
  "events": {
+  "261228691": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 0.3,
+   "customer_hours_observed": 0.0,
+   "customers": 6,
+   "etr": null,
+   "first_seen": "2026-12-30T21:04:44Z",
+   "id": "261228691",
+   "in_progress_first_seen": "2026-12-30T21:04:44Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-30T21:04:44Z",
+   "lat": 33.427022738497996,
+   "lon": -111.797617377521,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 6,
+   "pending": false,
+   "places": [
+    "N STAPLEY  DR TO N GILBERT  RD AND E 8TH  ST TO E UNIVERSITY  DR"
+   ],
+   "planned": false,
+   "start": "2026-12-30T21:02:04Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
   "261228714": {
    "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 8.6,
-   "customer_hours_observed": 121.515,
-   "customers": 54,
+   "customer_hours_observed": 135.24,
+   "customers": 4,
    "etr": null,
    "first_seen": "2026-12-30T18:34:28Z",
    "id": "261228714",
    "in_progress_first_seen": "2026-12-30T18:34:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T20:49:29Z",
+   "last_seen": "2026-12-30T21:04:44Z",
    "lat": 33.321045194474,
    "lon": -111.85190145369549,
    "max_gap_minutes": 15,
@@ -29,7 +55,6 @@
   }
  },
  "logged_recent": {
-  "261227937": "2026-12-23T21:04:29Z",
   "261228037": "2026-12-24T17:49:40Z",
   "261228080": "2026-12-25T01:49:30Z",
   "261228090": "2026-12-25T09:49:31Z",
