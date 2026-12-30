@@ -1,47 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005208": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 399.1,
-   "customer_hours_observed": 1559.4869444444444,
-   "customers": 64,
-   "etr": "2026-12-30T17:00:00Z",
-   "first_seen": "2026-12-30T09:34:29Z",
-   "id": "2600005208",
-   "in_progress_first_seen": "2026-12-30T09:34:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T16:49:29Z",
-   "lat": 43.53182333,
-   "lon": -116.87395724,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 921,
-   "pending": false,
-   "places": [
-    "HOMEDALE",
-    "MARSING"
-   ],
-   "planned": false,
-   "start": "2026-12-30T09:08:29Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83628",
-    "83639"
-   ]
-  },
   "2600005220": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 201.6,
-   "customer_hours_observed": 3807.3838888888895,
+   "customer_hours_observed": 3843.417222222223,
    "customers": 141,
    "etr": "2026-12-30T17:30:00Z",
    "first_seen": "2026-12-30T11:04:27Z",
    "id": "2600005220",
    "in_progress_first_seen": "2026-12-30T11:04:27Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T16:49:29Z",
+   "last_seen": "2026-12-30T17:04:49Z",
    "lat": 43.62728923,
    "lon": -116.35471285,
    "max_gap_minutes": 15,
@@ -125,6 +95,7 @@
   "2600005197": "2026-12-30T08:49:30Z",
   "2600005200": "2026-12-30T08:49:30Z",
   "2600005203": "2026-12-30T16:19:41Z",
+  "2600005208": "2026-12-30T17:04:49Z",
   "2600005222": "2026-12-30T14:04:30Z",
   "2600005224": "2026-12-30T14:49:49Z",
   "2600005227": "2026-12-30T15:34:29Z"
