@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005338": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 38.7,
-   "customer_hours_observed": 120.0,
-   "customers": 96,
-   "etr": "2026-12-31T09:00:00Z",
-   "first_seen": "2026-12-31T07:34:29Z",
-   "id": "2600005338",
-   "in_progress_first_seen": "2026-12-31T07:34:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T08:49:29Z",
-   "lat": 43.67225117,
-   "lon": -116.3555641,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 96,
-   "pending": false,
-   "places": [
-    "EAGLE"
-   ],
-   "planned": false,
-   "start": "2026-12-31T07:10:17Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83616"
-   ]
-  },
   "2600005341": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 19.2,
-   "customer_hours_observed": 75.86222222222221,
+   "customer_hours_observed": 101.16833333333332,
    "customers": 101,
    "etr": "2026-12-31T11:30:00Z",
    "first_seen": "2026-12-31T08:04:25Z",
    "id": "2600005341",
    "in_progress_first_seen": "2026-12-31T08:04:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T08:49:29Z",
+   "last_seen": "2026-12-31T09:04:31Z",
    "lat": 42.44600434,
    "lon": -113.88688233,
    "max_gap_minutes": 15,
@@ -60,14 +32,14 @@
   "2600005342": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 20.1,
-   "customer_hours_observed": 27.782222222222224,
+   "customer_hours_observed": 41.81333333333333,
    "customers": 56,
    "etr": "2026-12-31T11:30:00Z",
    "first_seen": "2026-12-31T08:19:43Z",
    "id": "2600005342",
    "in_progress_first_seen": "2026-12-31T08:19:43Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T08:49:29Z",
+   "last_seen": "2026-12-31T09:04:31Z",
    "lat": 42.16508136,
    "lon": -114.70878746,
    "max_gap_minutes": 15,
@@ -90,17 +62,17 @@
   "2600005344": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 6.1,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 4.51,
    "customers": 18,
    "etr": "2026-12-31T10:30:00Z",
    "first_seen": "2026-12-31T08:49:29Z",
    "id": "2600005344",
    "in_progress_first_seen": "2026-12-31T08:49:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T08:49:29Z",
+   "last_seen": "2026-12-31T09:04:31Z",
    "lat": 43.69277427,
    "lon": -116.57800523,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 18,
    "pending": false,
@@ -113,6 +85,48 @@
    "status": "On-site",
    "zips": [
     "83644"
+   ]
+  },
+  "2600005354": {
+   "cause": "Equipment Issue",
+   "customer_hours_before_first_seen": 2188.1,
+   "customer_hours_observed": 0.0,
+   "customers": 6317,
+   "etr": "2026-12-31T10:30:00Z",
+   "first_seen": "2026-12-31T09:04:31Z",
+   "id": "2600005354",
+   "in_progress_first_seen": "2026-12-31T09:04:31Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T09:04:31Z",
+   "lat": 43.61982742,
+   "lon": -116.97850482,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 6317,
+   "pending": false,
+   "places": [
+    "ADRIAN",
+    "CALDWELL",
+    "GREENLEAF",
+    "HOMEDALE",
+    "MARSING",
+    "PARMA",
+    "RIVERSIDE",
+    "WILDER"
+   ],
+   "planned": false,
+   "start": "2026-12-31T08:43:44Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83607",
+    "83626",
+    "83628",
+    "83639",
+    "83660",
+    "83676",
+    "97901",
+    "97917"
    ]
   }
  },
@@ -187,6 +201,7 @@
   "2600005312": "2026-12-31T02:34:30Z",
   "2600005326": "2026-12-31T03:19:30Z",
   "2600005331": "2026-12-31T04:19:28Z",
-  "2600005336": "2026-12-31T07:19:31Z"
+  "2600005336": "2026-12-31T07:19:31Z",
+  "2600005338": "2026-12-31T09:04:31Z"
  }
 }
