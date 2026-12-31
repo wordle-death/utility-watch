@@ -1,36 +1,88 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005435": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 147.4,
-   "customer_hours_observed": 560.5533333333333,
-   "customers": 564,
-   "etr": "2027-01-01T01:00:00Z",
-   "first_seen": "2026-12-31T22:34:46Z",
-   "id": "2600005435",
-   "in_progress_first_seen": "2026-12-31T22:34:46Z",
+  "2600005448": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 4.6,
+   "customer_hours_observed": 0.0,
+   "customers": 24,
+   "etr": "2027-01-01T03:00:00Z",
+   "first_seen": "2026-12-31T23:49:24Z",
+   "id": "2600005448",
+   "in_progress_first_seen": "2026-12-31T23:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T23:34:24Z",
-   "lat": 42.73233134,
-   "lon": -114.85680203,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-31T23:49:24Z",
+   "lat": 42.69548869,
+   "lon": -114.85678307,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 564,
+   "peak_customers": 24,
    "pending": false,
    "places": [
-    "BUHL",
-    "HAGERMAN",
-    "WENDELL"
+    "BUHL"
    ],
    "planned": false,
-   "start": "2026-12-31T22:19:05Z",
+   "start": "2026-12-31T23:38:00Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "Pending",
    "zips": [
-    "83316",
-    "83332",
-    "83355"
+    "83316"
+   ]
+  },
+  "2600005449": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 4.0,
+   "customer_hours_observed": 0.0,
+   "customers": 21,
+   "etr": "2027-01-01T03:30:00Z",
+   "first_seen": "2026-12-31T23:49:24Z",
+   "id": "2600005449",
+   "in_progress_first_seen": "2026-12-31T23:49:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T23:49:24Z",
+   "lat": 42.70908263,
+   "lon": -114.84656326,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 21,
+   "pending": false,
+   "places": [
+    "BUHL"
+   ],
+   "planned": false,
+   "start": "2026-12-31T23:38:00Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83316"
+   ]
+  },
+  "2600005450": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 4.4,
+   "customer_hours_observed": 0.0,
+   "customers": 23,
+   "etr": "2027-01-01T03:30:00Z",
+   "first_seen": "2026-12-31T23:49:24Z",
+   "id": "2600005450",
+   "in_progress_first_seen": "2026-12-31T23:49:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T23:49:24Z",
+   "lat": 42.74060054,
+   "lon": -114.84771956,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 23,
+   "pending": false,
+   "places": [
+    "BUHL"
+   ],
+   "planned": false,
+   "start": "2026-12-31T23:38:00Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83316"
    ]
   }
  },
@@ -44,7 +96,6 @@
   "2600004668": "2026-12-31T17:04:30Z",
   "2600004692": "2026-12-30T18:04:28Z",
   "2600004703": "2026-12-30T16:49:29Z",
-  "2600004880": "2026-12-24T23:34:30Z",
   "2600004903": "2026-12-25T13:19:29Z",
   "2600004906": "2026-12-25T15:04:30Z",
   "2600004907": "2026-12-25T14:34:29Z",
@@ -129,7 +180,9 @@
   "2600005413": "2026-12-31T19:04:31Z",
   "2600005417": "2026-12-31T19:49:28Z",
   "2600005423": "2026-12-31T20:19:24Z",
+  "2600005425": "2026-12-31T23:49:24Z",
   "2600005428": "2026-12-31T23:04:47Z",
+  "2600005435": "2026-12-31T23:49:24Z",
   "2600005436": "2026-12-31T23:34:24Z"
  }
 }
