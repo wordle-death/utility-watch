@@ -1,20 +1,48 @@
 {
  "empty_streak": 0,
  "events": {
+  "2600005388": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 10.1,
+   "customer_hours_observed": 0.0,
+   "customers": 11,
+   "etr": "2026-12-31T16:30:00Z",
+   "first_seen": "2026-12-31T15:49:27Z",
+   "id": "2600005388",
+   "in_progress_first_seen": "2026-12-31T15:49:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T15:49:27Z",
+   "lat": 42.4588266,
+   "lon": -114.24805795,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 11,
+   "pending": false,
+   "places": [
+    "HANSEN"
+   ],
+   "planned": false,
+   "start": "2026-12-31T14:54:13Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83334"
+   ]
+  },
   "2600005389": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 13.2,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 8.99,
    "customers": 36,
    "etr": "2026-12-31T17:00:00Z",
    "first_seen": "2026-12-31T15:34:28Z",
    "id": "2600005389",
    "in_progress_first_seen": "2026-12-31T15:34:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T15:34:28Z",
+   "last_seen": "2026-12-31T15:49:27Z",
    "lat": 43.588228,
    "lon": -116.81264269,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 36,
    "pending": false,
@@ -24,9 +52,37 @@
    "planned": false,
    "start": "2026-12-31T15:12:31Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "Assigned",
    "zips": [
     "83607"
+   ]
+  },
+  "2600005394": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 13.9,
+   "customer_hours_observed": 0.0,
+   "customers": 48,
+   "etr": "2026-12-31T17:30:00Z",
+   "first_seen": "2026-12-31T15:49:27Z",
+   "id": "2600005394",
+   "in_progress_first_seen": "2026-12-31T15:49:27Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T15:49:27Z",
+   "lat": 43.65542127,
+   "lon": -116.95109791,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 48,
+   "pending": false,
+   "places": [
+    "WILDER"
+   ],
+   "planned": false,
+   "start": "2026-12-31T15:32:04Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83676"
    ]
   }
  },
@@ -39,7 +95,6 @@
   "2600004663": "2026-12-29T21:04:39Z",
   "2600004692": "2026-12-30T18:04:28Z",
   "2600004703": "2026-12-30T16:49:29Z",
-  "2600004866": "2026-12-24T15:34:45Z",
   "2600004880": "2026-12-24T23:34:30Z",
   "2600004903": "2026-12-25T13:19:29Z",
   "2600004906": "2026-12-25T15:04:30Z",
