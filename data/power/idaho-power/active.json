@@ -4,14 +4,14 @@
   "2600005354": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 2188.1,
-   "customer_hours_observed": 12755.666388888889,
+   "customer_hours_observed": 12862.578333333333,
    "customers": 431,
    "etr": "2026-12-31T13:00:00Z",
    "first_seen": "2026-12-31T09:04:31Z",
    "id": "2600005354",
    "in_progress_first_seen": "2026-12-31T09:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T12:34:30Z",
+   "last_seen": "2026-12-31T12:49:23Z",
    "lat": 43.61982742,
    "lon": -116.97850482,
    "max_gap_minutes": 15,
@@ -43,45 +43,17 @@
     "97917"
    ]
   },
-  "2600005376": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 614.5,
-   "customer_hours_observed": 523.415,
-   "customers": 889,
-   "etr": "2026-12-31T14:30:00Z",
-   "first_seen": "2026-12-31T12:04:24Z",
-   "id": "2600005376",
-   "in_progress_first_seen": "2026-12-31T12:04:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T12:34:30Z",
-   "lat": 42.87172231,
-   "lon": -112.44161024,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1192,
-   "pending": false,
-   "places": [
-    "POCATELLO"
-   ],
-   "planned": false,
-   "start": "2026-12-31T11:33:28Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83201"
-   ]
-  },
   "2600005381": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 209.2,
-   "customer_hours_observed": 74.57166666666667,
+   "customer_hours_observed": 149.73250000000002,
    "customers": 303,
    "etr": "2026-12-31T14:30:00Z",
    "first_seen": "2026-12-31T12:19:44Z",
    "id": "2600005381",
    "in_progress_first_seen": "2026-12-31T12:19:44Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T12:34:30Z",
+   "last_seen": "2026-12-31T12:49:23Z",
    "lat": 42.87102617,
    "lon": -112.43902255,
    "max_gap_minutes": 15,
@@ -94,7 +66,7 @@
    "planned": false,
    "start": "2026-12-31T11:38:19Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "Assigned",
    "zips": [
     "83201"
    ]
@@ -181,6 +153,7 @@
   "2600005363": "2026-12-31T10:04:27Z",
   "2600005365": "2026-12-31T11:49:40Z",
   "2600005366": "2026-12-31T10:49:25Z",
-  "2600005367": "2026-12-31T11:49:40Z"
+  "2600005367": "2026-12-31T11:49:40Z",
+  "2600005376": "2026-12-31T12:49:23Z"
  }
 }
