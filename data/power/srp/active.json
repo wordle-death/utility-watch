@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228793": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.1,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-31T06:34:30Z",
+   "id": "261228793",
+   "in_progress_first_seen": "2026-12-31T06:34:30Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-31T06:34:30Z",
+   "lat": 33.195045913800996,
+   "lon": -111.606969337073,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [
+    "N THOMPSON  RD TO N ROYCE  RD AND E EMPIRE  BLVD TO W SAN TAN HEIGHTS  BLVD"
+   ],
+   "planned": true,
+   "start": "2026-12-31T06:29:38Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261228037": "2026-12-24T17:49:40Z",
   "261228080": "2026-12-25T01:49:30Z",
