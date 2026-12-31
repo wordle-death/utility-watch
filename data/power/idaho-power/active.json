@@ -4,14 +4,14 @@
   "2600005312": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 41.9,
-   "customer_hours_observed": 155.0,
+   "customer_hours_observed": 186.17222222222222,
    "customers": 124,
    "etr": "2026-12-31T02:30:00Z",
    "first_seen": "2026-12-31T00:04:29Z",
    "id": "2600005312",
    "in_progress_first_seen": "2026-12-31T00:04:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T01:19:29Z",
+   "last_seen": "2026-12-31T01:34:34Z",
    "lat": 42.16249074,
    "lon": -115.21961834,
    "max_gap_minutes": 15,
@@ -29,6 +29,34 @@
    "zips": [
     "83302",
     "83604"
+   ]
+  },
+  "2600005326": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 3.1,
+   "customer_hours_observed": 0.0,
+   "customers": 12,
+   "etr": "2026-12-31T05:00:00Z",
+   "first_seen": "2026-12-31T01:34:34Z",
+   "id": "2600005326",
+   "in_progress_first_seen": "2026-12-31T01:34:34Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T01:34:34Z",
+   "lat": 42.57143975,
+   "lon": -114.89618983,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 12,
+   "pending": false,
+   "places": [
+    "BUHL"
+   ],
+   "planned": false,
+   "start": "2026-12-31T01:19:08Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83316"
    ]
   }
  },
