@@ -1,32 +1,32 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005384": {
-   "cause": "Not Found",
-   "customer_hours_before_first_seen": 23.1,
-   "customer_hours_observed": 71.78666666666666,
-   "customers": 48,
-   "etr": "2026-12-31T15:00:00Z",
-   "first_seen": "2026-12-31T13:49:41Z",
-   "id": "2600005384",
-   "in_progress_first_seen": "2026-12-31T13:49:41Z",
+  "2600005389": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 13.2,
+   "customer_hours_observed": 0.0,
+   "customers": 36,
+   "etr": "2026-12-31T17:00:00Z",
+   "first_seen": "2026-12-31T15:34:28Z",
+   "id": "2600005389",
+   "in_progress_first_seen": "2026-12-31T15:34:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T15:19:25Z",
-   "lat": 43.65542127,
-   "lon": -116.95109791,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-31T15:34:28Z",
+   "lat": 43.588228,
+   "lon": -116.81264269,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 48,
+   "peak_customers": 36,
    "pending": false,
    "places": [
-    "WILDER"
+    "CALDWELL"
    ],
    "planned": false,
-   "start": "2026-12-31T13:20:48Z",
+   "start": "2026-12-31T15:12:31Z",
    "start_basis": "reported",
-   "status": "On-site",
+   "status": "Pending",
    "zips": [
-    "83676"
+    "83607"
    ]
   }
  },
@@ -117,6 +117,7 @@
   "2600005381": "2026-12-31T13:04:32Z",
   "2600005382": "2026-12-31T15:19:25Z",
   "2600005383": "2026-12-31T13:19:27Z",
+  "2600005384": "2026-12-31T15:34:28Z",
   "2600005385": "2026-12-31T13:49:41Z"
  }
 }
