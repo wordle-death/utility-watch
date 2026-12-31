@@ -4,14 +4,14 @@
   "2600005342": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 20.1,
-   "customer_hours_observed": 125.70444444444445,
+   "customer_hours_observed": 139.72,
    "customers": 56,
    "etr": "2026-12-31T11:30:00Z",
    "first_seen": "2026-12-31T08:19:43Z",
    "id": "2600005342",
    "in_progress_first_seen": "2026-12-31T08:19:43Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T10:34:24Z",
+   "last_seen": "2026-12-31T10:49:25Z",
    "lat": 42.16508136,
    "lon": -114.70878746,
    "max_gap_minutes": 15,
@@ -34,14 +34,14 @@
   "2600005344": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 6.1,
-   "customer_hours_observed": 31.475,
+   "customer_hours_observed": 35.980000000000004,
    "customers": 18,
    "etr": "2026-12-31T10:30:00Z",
    "first_seen": "2026-12-31T08:49:29Z",
    "id": "2600005344",
    "in_progress_first_seen": "2026-12-31T08:49:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T10:34:24Z",
+   "last_seen": "2026-12-31T10:49:25Z",
    "lat": 43.69277427,
    "lon": -116.57800523,
    "max_gap_minutes": 15,
@@ -60,16 +60,16 @@
    ]
   },
   "2600005354": {
-   "cause": "Equipment Issue",
+   "cause": "Object In Line",
    "customer_hours_before_first_seen": 2188.1,
-   "customer_hours_observed": 9461.9675,
-   "customers": 6316,
-   "etr": "2026-12-31T11:30:00Z",
+   "customer_hours_observed": 11042.721944444445,
+   "customers": 1833,
+   "etr": "2026-12-31T13:00:00Z",
    "first_seen": "2026-12-31T09:04:31Z",
    "id": "2600005354",
    "in_progress_first_seen": "2026-12-31T09:04:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T10:34:24Z",
+   "last_seen": "2026-12-31T10:49:25Z",
    "lat": 43.61982742,
    "lon": -116.97850482,
    "max_gap_minutes": 15,
@@ -104,14 +104,14 @@
   "2600005361": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 54.2,
-   "customer_hours_observed": 38.2075,
+   "customer_hours_observed": 50.97166666666667,
    "customers": 51,
    "etr": "2026-12-31T11:30:00Z",
    "first_seen": "2026-12-31T09:49:27Z",
    "id": "2600005361",
    "in_progress_first_seen": "2026-12-31T09:49:27Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T10:34:24Z",
+   "last_seen": "2026-12-31T10:49:25Z",
    "lat": 42.40329997,
    "lon": -114.08371462,
    "max_gap_minutes": 15,
@@ -132,14 +132,14 @@
   "2600005365": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 12.9,
-   "customer_hours_observed": 43.93888888888889,
+   "customer_hours_observed": 54.95111111111111,
    "customers": 44,
    "etr": "2026-12-31T12:00:00Z",
    "first_seen": "2026-12-31T09:34:29Z",
    "id": "2600005365",
    "in_progress_first_seen": "2026-12-31T09:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T10:34:24Z",
+   "last_seen": "2026-12-31T10:49:25Z",
    "lat": 43.6720306,
    "lon": -116.34947754,
    "max_gap_minutes": 15,
@@ -155,34 +155,6 @@
    "status": "On-site",
    "zips": [
     "83616"
-   ]
-  },
-  "2600005366": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 9.7,
-   "customer_hours_observed": 2.7377777777777776,
-   "customers": 11,
-   "etr": "2026-12-31T11:00:00Z",
-   "first_seen": "2026-12-31T10:19:28Z",
-   "id": "2600005366",
-   "in_progress_first_seen": "2026-12-31T10:19:28Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T10:34:24Z",
-   "lat": 42.4919133,
-   "lon": -113.89447779,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 11,
-   "pending": false,
-   "places": [
-    "BURLEY"
-   ],
-   "planned": false,
-   "start": "2026-12-31T09:26:34Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83318"
    ]
   }
  },
@@ -260,6 +232,7 @@
   "2600005336": "2026-12-31T07:19:31Z",
   "2600005338": "2026-12-31T09:04:31Z",
   "2600005341": "2026-12-31T09:19:26Z",
-  "2600005363": "2026-12-31T10:04:27Z"
+  "2600005363": "2026-12-31T10:04:27Z",
+  "2600005366": "2026-12-31T10:49:25Z"
  }
 }
