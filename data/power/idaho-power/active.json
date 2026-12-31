@@ -1,52 +1,22 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005312": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 41.9,
-   "customer_hours_observed": 278.9655555555555,
-   "customers": 124,
-   "etr": "2026-12-31T02:30:00Z",
-   "first_seen": "2026-12-31T00:04:29Z",
-   "id": "2600005312",
-   "in_progress_first_seen": "2026-12-31T00:04:29Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T02:19:28Z",
-   "lat": 42.16249074,
-   "lon": -115.21961834,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 124,
-   "pending": false,
-   "places": [
-    "BRUNEAU",
-    "ROGERSON"
-   ],
-   "planned": false,
-   "start": "2026-12-30T23:44:13Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83302",
-    "83604"
-   ]
-  },
   "2600005326": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 3.1,
-   "customer_hours_observed": 8.98,
-   "customers": 12,
-   "etr": "2026-12-31T05:00:00Z",
+   "customer_hours_observed": 11.986666666666666,
+   "customers": 29,
+   "etr": "2026-12-31T04:30:00Z",
    "first_seen": "2026-12-31T01:34:34Z",
    "id": "2600005326",
    "in_progress_first_seen": "2026-12-31T01:34:34Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T02:19:28Z",
+   "last_seen": "2026-12-31T02:34:30Z",
    "lat": 42.57143975,
    "lon": -114.89618983,
    "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 12,
+   "peak_customers": 29,
    "pending": false,
    "places": [
     "BUHL"
@@ -127,6 +97,7 @@
   "2600005234": "2026-12-30T19:34:29Z",
   "2600005244": "2026-12-30T20:04:27Z",
   "2600005271": "2026-12-30T22:19:31Z",
-  "2600005294": "2026-12-31T00:49:30Z"
+  "2600005294": "2026-12-31T00:49:30Z",
+  "2600005312": "2026-12-31T02:34:30Z"
  }
 }
