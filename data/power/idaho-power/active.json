@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600005336": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 13.0,
+   "customer_hours_observed": 0.0,
+   "customers": 38,
+   "etr": "2026-12-31T09:00:00Z",
+   "first_seen": "2026-12-31T05:49:28Z",
+   "id": "2600005336",
+   "in_progress_first_seen": "2026-12-31T05:49:28Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T05:49:28Z",
+   "lat": 44.24032391,
+   "lon": -116.98370189,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 38,
+   "pending": false,
+   "places": [
+    "ONTARIO"
+   ],
+   "planned": false,
+   "start": "2026-12-31T05:29:01Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "97914"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
