@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "261228813": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
+   "customers": 1,
+   "etr": null,
+   "first_seen": "2026-12-31T15:19:25Z",
+   "id": "261228813",
+   "in_progress_first_seen": "2026-12-31T15:19:25Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-31T15:19:25Z",
+   "lat": 33.3196658337769,
+   "lon": -111.977340444875,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1,
+   "pending": false,
+   "places": [
+    "S 48TH  ST TO S MARICOPA  FWY AND E KNOX  RD TO E THISTLE LANDING  DR"
+   ],
+   "planned": true,
+   "start": "2026-12-31T15:05:13Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261228037": "2026-12-24T17:49:40Z",
   "261228080": "2026-12-25T01:49:30Z",
