@@ -2,21 +2,21 @@
  "empty_streak": 0,
  "events": {
   "2600005428": {
-   "cause": "Under Investigation",
+   "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 8.3,
-   "customer_hours_observed": 0.0,
-   "customers": 22,
+   "customer_hours_observed": 5.561111111111111,
+   "customers": 43,
    "etr": "2026-12-31T23:00:00Z",
    "first_seen": "2026-12-31T21:34:36Z",
    "id": "2600005428",
    "in_progress_first_seen": "2026-12-31T21:34:36Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T21:34:36Z",
+   "last_seen": "2026-12-31T21:49:46Z",
    "lat": 43.68708053,
    "lon": -116.42910096,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 22,
+   "peak_customers": 43,
    "pending": false,
    "places": [
     "EAGLE"
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2026-12-31T21:11:55Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On the Way",
    "zips": [
     "83616"
    ]
