@@ -1,62 +1,20 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005354": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 2188.1,
-   "customer_hours_observed": 12971.405833333332,
-   "customers": 431,
-   "etr": "2026-12-31T13:00:00Z",
-   "first_seen": "2026-12-31T09:04:31Z",
-   "id": "2600005354",
-   "in_progress_first_seen": "2026-12-31T09:04:31Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T13:04:32Z",
-   "lat": 43.61982742,
-   "lon": -116.97850482,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 6317,
-   "pending": false,
-   "places": [
-    "ADRIAN",
-    "CALDWELL",
-    "GREENLEAF",
-    "HOMEDALE",
-    "MARSING",
-    "PARMA",
-    "RIVERSIDE",
-    "WILDER"
-   ],
-   "planned": false,
-   "start": "2026-12-31T08:43:44Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83607",
-    "83626",
-    "83628",
-    "83639",
-    "83660",
-    "83676",
-    "97901",
-    "97917"
-   ]
-  },
   "2600005382": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 10.8,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 3.977777777777778,
    "customers": 16,
    "etr": "2026-12-31T15:30:00Z",
    "first_seen": "2026-12-31T13:04:32Z",
    "id": "2600005382",
    "in_progress_first_seen": "2026-12-31T13:04:32Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T13:04:32Z",
+   "last_seen": "2026-12-31T13:19:27Z",
    "lat": 43.1515179,
    "lon": -112.44073134,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 16,
    "pending": false,
@@ -69,34 +27,6 @@
    "status": "Pending",
    "zips": [
     "83221"
-   ]
-  },
-  "2600005383": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 1712.8,
-   "customer_hours_observed": 0.0,
-   "customers": 1192,
-   "etr": "2026-12-31T15:30:00Z",
-   "first_seen": "2026-12-31T13:04:32Z",
-   "id": "2600005383",
-   "in_progress_first_seen": "2026-12-31T13:04:32Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T13:04:32Z",
-   "lat": 42.87172232,
-   "lon": -112.44161026,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1192,
-   "pending": false,
-   "places": [
-    "POCATELLO"
-   ],
-   "planned": false,
-   "start": "2026-12-31T11:38:19Z",
-   "start_basis": "reported",
-   "status": "Assigned",
-   "zips": [
-    "83201"
    ]
   }
  },
@@ -177,12 +107,14 @@
   "2600005342": "2026-12-31T11:34:29Z",
   "2600005344": "2026-12-31T11:49:40Z",
   "2600005351": "2026-12-31T11:49:40Z",
+  "2600005354": "2026-12-31T13:19:27Z",
   "2600005361": "2026-12-31T11:04:29Z",
   "2600005363": "2026-12-31T10:04:27Z",
   "2600005365": "2026-12-31T11:49:40Z",
   "2600005366": "2026-12-31T10:49:25Z",
   "2600005367": "2026-12-31T11:49:40Z",
   "2600005376": "2026-12-31T12:49:23Z",
-  "2600005381": "2026-12-31T13:04:32Z"
+  "2600005381": "2026-12-31T13:04:32Z",
+  "2600005383": "2026-12-31T13:19:27Z"
  }
 }
