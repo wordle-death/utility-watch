@@ -1,6 +1,63 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2600005413": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 17.9,
+   "customer_hours_observed": 0.0,
+   "customers": 48,
+   "etr": "2026-12-31T20:00:00Z",
+   "first_seen": "2026-12-31T18:34:29Z",
+   "id": "2600005413",
+   "in_progress_first_seen": "2026-12-31T18:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T18:34:29Z",
+   "lat": 43.65542127,
+   "lon": -116.95109791,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 48,
+   "pending": false,
+   "places": [
+    "WILDER"
+   ],
+   "planned": false,
+   "start": "2026-12-31T18:12:03Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83676"
+   ]
+  },
+  "2600005417": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 4.4,
+   "customer_hours_observed": 0.0,
+   "customers": 17,
+   "etr": "2026-12-31T21:00:00Z",
+   "first_seen": "2026-12-31T18:34:29Z",
+   "id": "2600005417",
+   "in_progress_first_seen": "2026-12-31T18:34:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T18:34:29Z",
+   "lat": 42.90349869,
+   "lon": -113.02053401,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 17,
+   "pending": false,
+   "places": [
+    "AMERICAN FALLS"
+   ],
+   "planned": false,
+   "start": "2026-12-31T18:18:55Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83211"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
