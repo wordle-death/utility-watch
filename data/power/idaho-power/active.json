@@ -4,14 +4,14 @@
   "2600005338": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 38.7,
-   "customer_hours_observed": 95.89333333333333,
+   "customer_hours_observed": 120.0,
    "customers": 96,
    "etr": "2026-12-31T09:00:00Z",
    "first_seen": "2026-12-31T07:34:29Z",
    "id": "2600005338",
    "in_progress_first_seen": "2026-12-31T07:34:29Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T08:34:25Z",
+   "last_seen": "2026-12-31T08:49:29Z",
    "lat": 43.67225117,
    "lon": -116.3555641,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2600005341": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 19.2,
-   "customer_hours_observed": 50.5,
+   "customer_hours_observed": 75.86222222222221,
    "customers": 101,
    "etr": "2026-12-31T11:30:00Z",
    "first_seen": "2026-12-31T08:04:25Z",
    "id": "2600005341",
    "in_progress_first_seen": "2026-12-31T08:04:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T08:34:25Z",
+   "last_seen": "2026-12-31T08:49:29Z",
    "lat": 42.44600434,
    "lon": -113.88688233,
    "max_gap_minutes": 15,
@@ -52,22 +52,22 @@
    "planned": false,
    "start": "2026-12-31T07:53:01Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83318"
    ]
   },
   "2600005342": {
-   "cause": "Under Investigation",
+   "cause": "Weather",
    "customer_hours_before_first_seen": 20.1,
-   "customer_hours_observed": 13.719999999999999,
+   "customer_hours_observed": 27.782222222222224,
    "customers": 56,
    "etr": "2026-12-31T11:30:00Z",
    "first_seen": "2026-12-31T08:19:43Z",
    "id": "2600005342",
    "in_progress_first_seen": "2026-12-31T08:19:43Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T08:34:25Z",
+   "last_seen": "2026-12-31T08:49:29Z",
    "lat": 42.16508136,
    "lon": -114.70878746,
    "max_gap_minutes": 15,
@@ -81,10 +81,38 @@
    "planned": false,
    "start": "2026-12-31T07:58:09Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83301",
     "83321"
+   ]
+  },
+  "2600005344": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 6.1,
+   "customer_hours_observed": 0.0,
+   "customers": 18,
+   "etr": "2026-12-31T10:30:00Z",
+   "first_seen": "2026-12-31T08:49:29Z",
+   "id": "2600005344",
+   "in_progress_first_seen": "2026-12-31T08:49:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T08:49:29Z",
+   "lat": 43.69277427,
+   "lon": -116.57800523,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 18,
+   "pending": false,
+   "places": [
+    "MIDDLETON"
+   ],
+   "planned": false,
+   "start": "2026-12-31T08:29:09Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83644"
    ]
   }
  },
