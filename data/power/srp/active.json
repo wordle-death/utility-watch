@@ -1,43 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "261228808": {
-   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
-   "customer_hours_before_first_seen": 1.4,
-   "customer_hours_observed": 3.001666666666667,
-   "customers": 6,
-   "etr": null,
-   "first_seen": "2026-12-31T16:04:29Z",
-   "id": "261228808",
-   "in_progress_first_seen": "2026-12-31T16:04:29Z",
-   "kind": "PLANNED",
-   "last_seen": "2026-12-31T16:34:30Z",
-   "lat": 33.3433148000407,
-   "lon": -111.979899549268,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 6,
-   "pending": false,
-   "places": [
-    "S 48TH  ST TO S MARICOPA  FWY AND E ELLIOT  RD TO E WARNER  RD"
-   ],
-   "planned": true,
-   "start": "2026-12-31T15:50:15Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
   "261228813": {
    "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
    "customer_hours_before_first_seen": 0.2,
-   "customer_hours_observed": 1.251388888888889,
+   "customer_hours_observed": 1.505277777777778,
    "customers": 1,
    "etr": null,
    "first_seen": "2026-12-31T15:19:25Z",
    "id": "261228813",
    "in_progress_first_seen": "2026-12-31T15:19:25Z",
    "kind": "PLANNED",
-   "last_seen": "2026-12-31T16:34:30Z",
+   "last_seen": "2026-12-31T16:49:44Z",
    "lat": 33.3196658337769,
    "lon": -111.977340444875,
    "max_gap_minutes": 15,
@@ -49,6 +23,32 @@
    ],
    "planned": true,
    "start": "2026-12-31T15:05:13Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  },
+  "261228823": {
+   "cause": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+   "customer_hours_before_first_seen": 0.2,
+   "customer_hours_observed": 0.0,
+   "customers": 6,
+   "etr": null,
+   "first_seen": "2026-12-31T16:49:44Z",
+   "id": "261228823",
+   "in_progress_first_seen": "2026-12-31T16:49:44Z",
+   "kind": "PLANNED",
+   "last_seen": "2026-12-31T16:49:44Z",
+   "lat": 33.4209482656837,
+   "lon": -111.6043820405865,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 6,
+   "pending": false,
+   "places": [
+    "N CRISMON  RD TO N SIGNAL BUTTE  RD AND E ADOBE  RD TO E APACHE  TRL"
+   ],
+   "planned": true,
+   "start": "2026-12-31T16:47:20Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -126,6 +126,7 @@
   "261228783": "2026-12-31T04:04:31Z",
   "261228784": "2026-12-31T04:04:31Z",
   "261228793": "2026-12-31T11:19:38Z",
-  "261228800": "2026-12-31T12:04:24Z"
+  "261228800": "2026-12-31T12:04:24Z",
+  "261228808": "2026-12-31T16:49:44Z"
  }
 }
