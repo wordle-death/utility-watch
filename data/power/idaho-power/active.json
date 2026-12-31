@@ -1,32 +1,32 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005417": {
+  "2600005423": {
    "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 4.4,
-   "customer_hours_observed": 16.97638888888889,
-   "customers": 17,
-   "etr": "2026-12-31T21:00:00Z",
-   "first_seen": "2026-12-31T18:34:29Z",
-   "id": "2600005417",
-   "in_progress_first_seen": "2026-12-31T18:34:29Z",
+   "customer_hours_before_first_seen": 24.2,
+   "customer_hours_observed": 0.0,
+   "customers": 65,
+   "etr": "2026-12-31T22:30:00Z",
+   "first_seen": "2026-12-31T19:49:28Z",
+   "id": "2600005423",
+   "in_progress_first_seen": "2026-12-31T19:49:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T19:34:24Z",
-   "lat": 42.90349869,
-   "lon": -113.02053401,
-   "max_gap_minutes": 15,
+   "last_seen": "2026-12-31T19:49:28Z",
+   "lat": 42.72646273,
+   "lon": -114.67940264,
+   "max_gap_minutes": 0,
    "opened_pending": false,
-   "peak_customers": 17,
+   "peak_customers": 65,
    "pending": false,
    "places": [
-    "AMERICAN FALLS"
+    "WENDELL"
    ],
    "planned": false,
-   "start": "2026-12-31T18:18:55Z",
+   "start": "2026-12-31T19:27:05Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On-site",
    "zips": [
-    "83211"
+    "83355"
    ]
   }
  },
@@ -122,6 +122,7 @@
   "2600005388": "2026-12-31T16:04:29Z",
   "2600005389": "2026-12-31T18:04:24Z",
   "2600005394": "2026-12-31T17:19:49Z",
-  "2600005413": "2026-12-31T19:04:31Z"
+  "2600005413": "2026-12-31T19:04:31Z",
+  "2600005417": "2026-12-31T19:49:28Z"
  }
 }
