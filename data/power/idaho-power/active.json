@@ -4,14 +4,14 @@
   "2600005294": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 24.6,
-   "customer_hours_observed": 119.99305555555556,
+   "customer_hours_observed": 127.99305555555556,
    "customers": 32,
    "etr": "2026-12-31T01:00:00Z",
    "first_seen": "2026-12-30T22:19:31Z",
    "id": "2600005294",
    "in_progress_first_seen": "2026-12-30T22:19:31Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-30T23:49:29Z",
+   "last_seen": "2026-12-31T00:04:29Z",
    "lat": 43.6094339,
    "lon": -116.23556371,
    "max_gap_minutes": 15,
@@ -28,6 +28,36 @@
    "zips": [
     "83706"
    ]
+  },
+  "2600005312": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 41.9,
+   "customer_hours_observed": 0.0,
+   "customers": 124,
+   "etr": "2026-12-31T02:30:00Z",
+   "first_seen": "2026-12-31T00:04:29Z",
+   "id": "2600005312",
+   "in_progress_first_seen": "2026-12-31T00:04:29Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2026-12-31T00:04:29Z",
+   "lat": 42.16249074,
+   "lon": -115.21961834,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 124,
+   "pending": false,
+   "places": [
+    "BRUNEAU",
+    "ROGERSON"
+   ],
+   "planned": false,
+   "start": "2026-12-30T23:44:13Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83302",
+    "83604"
+   ]
   }
  },
  "logged_recent": {
@@ -39,7 +69,6 @@
   "2600004663": "2026-12-29T21:04:39Z",
   "2600004692": "2026-12-30T18:04:28Z",
   "2600004703": "2026-12-30T16:49:29Z",
-  "2600004805": "2026-12-23T23:49:45Z",
   "2600004851": "2026-12-24T01:49:28Z",
   "2600004866": "2026-12-24T15:34:45Z",
   "2600004880": "2026-12-24T23:34:30Z",
