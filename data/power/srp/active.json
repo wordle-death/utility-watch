@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "270128925": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 3.4,
+   "customer_hours_observed": 0.0,
+   "customers": 54,
+   "etr": null,
+   "first_seen": "2027-01-01T18:04:26Z",
+   "id": "270128925",
+   "in_progress_first_seen": "2027-01-01T18:04:26Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-01T18:04:26Z",
+   "lat": 33.4061022037949,
+   "lon": -111.62625966305251,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 54,
+   "pending": false,
+   "places": [
+    "S ELLSWORTH  RD TO S CRISMON  RD AND E APACHE  TRL TO E PUEBLO  AVE"
+   ],
+   "planned": false,
+   "start": "2027-01-01T18:00:39Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261228123": "2026-12-25T19:04:30Z",
   "261228133": "2026-12-26T00:19:33Z",
