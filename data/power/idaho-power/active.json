@@ -4,14 +4,14 @@
   "2700000027": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 5.9,
-   "customer_hours_observed": 15.003333333333334,
+   "customer_hours_observed": 18.006666666666668,
    "customers": 12,
    "etr": "2027-01-01T20:30:00Z",
    "first_seen": "2027-01-01T17:49:23Z",
    "id": "2700000027",
    "in_progress_first_seen": "2027-01-01T17:49:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-01T19:04:24Z",
+   "last_seen": "2027-01-01T19:19:25Z",
    "lat": 43.3009615,
    "lon": -114.17077887,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2700000035": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 6.8,
-   "customer_hours_observed": 9.75,
+   "customer_hours_observed": 13.00361111111111,
    "customers": 13,
-   "etr": "2027-01-01T20:30:00Z",
+   "etr": "2027-01-01T19:30:00Z",
    "first_seen": "2027-01-01T18:19:24Z",
    "id": "2700000035",
    "in_progress_first_seen": "2027-01-01T18:19:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-01T19:04:24Z",
+   "last_seen": "2027-01-01T19:19:25Z",
    "lat": 42.76472151,
    "lon": -112.26950475,
    "max_gap_minutes": 15,
@@ -52,7 +52,7 @@
    "planned": false,
    "start": "2027-01-01T17:48:04Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On-site",
    "zips": [
     "83245"
    ]
