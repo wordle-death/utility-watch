@@ -4,14 +4,14 @@
   "2600005450": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 4.4,
-   "customer_hours_observed": 606.9786111111111,
+   "customer_hours_observed": 656.5341666666667,
    "customers": 200,
    "etr": "2027-01-01T04:00:00Z",
    "first_seen": "2026-12-31T23:49:24Z",
    "id": "2600005450",
    "in_progress_first_seen": "2026-12-31T23:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-01T03:04:47Z",
+   "last_seen": "2027-01-01T03:19:39Z",
    "lat": 42.74060054,
    "lon": -114.84771956,
    "max_gap_minutes": 15,
@@ -29,17 +29,47 @@
     "83316"
    ]
   },
+  "2600005454": {
+   "cause": "Under Investigation",
+   "customer_hours_before_first_seen": 326.7,
+   "customer_hours_observed": 0.0,
+   "customers": 94,
+   "etr": "2027-01-01T04:00:00Z",
+   "first_seen": "2027-01-01T03:19:39Z",
+   "id": "2600005454",
+   "in_progress_first_seen": "2027-01-01T03:19:39Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-01T03:19:39Z",
+   "lat": 42.74380129,
+   "lon": -114.86870314,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 94,
+   "pending": false,
+   "places": [
+    "BUHL",
+    "HAGERMAN"
+   ],
+   "planned": false,
+   "start": "2026-12-31T23:51:09Z",
+   "start_basis": "reported",
+   "status": "On-site",
+   "zips": [
+    "83316",
+    "83332"
+   ]
+  },
   "2600005457": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.5,
-   "customer_hours_observed": 46.83972222222223,
+   "customer_hours_observed": 51.05194444444445,
    "customers": 17,
    "etr": "2027-01-01T04:00:00Z",
    "first_seen": "2027-01-01T00:19:28Z",
    "id": "2600005457",
    "in_progress_first_seen": "2027-01-01T00:19:28Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-01T03:04:47Z",
+   "last_seen": "2027-01-01T03:19:39Z",
    "lat": 42.75456094,
    "lon": -114.8625481,
    "max_gap_minutes": 15,
@@ -55,6 +85,34 @@
    "status": "On-site",
    "zips": [
     "83332"
+   ]
+  },
+  "2600005471": {
+   "cause": "Equipment Issue",
+   "customer_hours_before_first_seen": 48.3,
+   "customer_hours_observed": 0.0,
+   "customers": 91,
+   "etr": "2027-01-01T04:30:00Z",
+   "first_seen": "2027-01-01T03:19:39Z",
+   "id": "2600005471",
+   "in_progress_first_seen": "2027-01-01T03:19:39Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-01T03:19:39Z",
+   "lat": 43.53409912,
+   "lon": -116.7507614,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 91,
+   "pending": false,
+   "places": [
+    "CALDWELL"
+   ],
+   "planned": false,
+   "start": "2027-01-01T02:47:50Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83607"
    ]
   }
  },
