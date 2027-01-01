@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2600005476": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 21.5,
-   "customer_hours_observed": 157.57,
-   "customers": 126,
-   "etr": "2027-01-01T07:00:00Z",
-   "first_seen": "2027-01-01T03:49:23Z",
-   "id": "2600005476",
-   "in_progress_first_seen": "2027-01-01T03:49:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-01T05:04:25Z",
-   "lat": 43.96674756,
-   "lon": -116.81952125,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 126,
-   "pending": false,
-   "places": [
-    "NEW PLYMOUTH"
-   ],
-   "planned": false,
-   "start": "2027-01-01T03:39:09Z",
-   "start_basis": "reported",
-   "status": "On the Way",
-   "zips": [
-    "83655"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
@@ -136,6 +107,7 @@
   "2600005457": "2027-01-01T04:19:25Z",
   "2600005463": "2027-01-01T02:34:29Z",
   "2600005471": "2027-01-01T04:04:26Z",
+  "2600005476": "2027-01-01T05:19:24Z",
   "2600005479": "2027-01-01T04:04:26Z"
  }
 }
