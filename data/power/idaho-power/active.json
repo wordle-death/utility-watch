@@ -1,6 +1,35 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "2700000023": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 23.1,
+   "customer_hours_observed": 0.0,
+   "customers": 50,
+   "etr": "2027-01-01T19:00:00Z",
+   "first_seen": "2027-01-01T16:49:24Z",
+   "id": "2700000023",
+   "in_progress_first_seen": "2027-01-01T16:49:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-01T16:49:24Z",
+   "lat": 42.87492411,
+   "lon": -112.25117368,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 50,
+   "pending": false,
+   "places": [
+    "INKOM"
+   ],
+   "planned": false,
+   "start": "2027-01-01T16:21:39Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83245"
+   ]
+  }
+ },
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
