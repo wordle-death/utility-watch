@@ -1,78 +1,22 @@
 {
  "empty_streak": 0,
  "events": {
-  "2600005448": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 4.6,
-   "customer_hours_observed": 0.0,
-   "customers": 24,
-   "etr": "2027-01-01T03:00:00Z",
-   "first_seen": "2026-12-31T23:49:24Z",
-   "id": "2600005448",
-   "in_progress_first_seen": "2026-12-31T23:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T23:49:24Z",
-   "lat": 42.69548869,
-   "lon": -114.85678307,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 24,
-   "pending": false,
-   "places": [
-    "BUHL"
-   ],
-   "planned": false,
-   "start": "2026-12-31T23:38:00Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83316"
-   ]
-  },
-  "2600005449": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 4.0,
-   "customer_hours_observed": 0.0,
-   "customers": 21,
-   "etr": "2027-01-01T03:30:00Z",
-   "first_seen": "2026-12-31T23:49:24Z",
-   "id": "2600005449",
-   "in_progress_first_seen": "2026-12-31T23:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T23:49:24Z",
-   "lat": 42.70908263,
-   "lon": -114.84656326,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 21,
-   "pending": false,
-   "places": [
-    "BUHL"
-   ],
-   "planned": false,
-   "start": "2026-12-31T23:38:00Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83316"
-   ]
-  },
   "2600005450": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 4.4,
-   "customer_hours_observed": 0.0,
-   "customers": 23,
-   "etr": "2027-01-01T03:30:00Z",
+   "customer_hours_observed": 5.756388888888889,
+   "customers": 200,
+   "etr": "2027-01-01T03:00:00Z",
    "first_seen": "2026-12-31T23:49:24Z",
    "id": "2600005450",
    "in_progress_first_seen": "2026-12-31T23:49:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2026-12-31T23:49:24Z",
+   "last_seen": "2027-01-01T00:04:25Z",
    "lat": 42.74060054,
    "lon": -114.84771956,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 23,
+   "peak_customers": 200,
    "pending": false,
    "places": [
     "BUHL"
@@ -80,7 +24,7 @@
    "planned": false,
    "start": "2026-12-31T23:38:00Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "Assigned",
    "zips": [
     "83316"
    ]
@@ -183,6 +127,8 @@
   "2600005425": "2026-12-31T23:49:24Z",
   "2600005428": "2026-12-31T23:04:47Z",
   "2600005435": "2026-12-31T23:49:24Z",
-  "2600005436": "2026-12-31T23:34:24Z"
+  "2600005436": "2026-12-31T23:34:24Z",
+  "2600005448": "2027-01-01T00:04:25Z",
+  "2600005449": "2027-01-01T00:04:25Z"
  }
 }
