@@ -1,33 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "261228828": {
-   "cause": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
-   "customer_hours_before_first_seen": 52.0,
-   "customer_hours_observed": 5116.5519444444435,
-   "customers": 17,
-   "etr": null,
-   "first_seen": "2026-12-31T17:19:49Z",
-   "id": "261228828",
-   "in_progress_first_seen": "2026-12-31T17:19:49Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-01T01:19:24Z",
-   "lat": 33.5113709344295,
-   "lon": -112.0963865880385,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1949,
-   "pending": false,
-   "places": [
-    "N BLACK CANYON  HWY TO N CENTRAL  AVE AND W BETHANY HOME  RD TO W CAMPBELL  AVE"
-   ],
-   "planned": false,
-   "start": "2026-12-31T17:18:13Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  }
- },
+ "events": {},
  "logged_recent": {
   "261228080": "2026-12-25T01:49:30Z",
   "261228090": "2026-12-25T09:49:31Z",
@@ -103,6 +76,7 @@
   "261228808": "2026-12-31T16:49:44Z",
   "261228813": "2026-12-31T17:34:23Z",
   "261228813#2": "2026-12-31T17:34:23Z",
-  "261228823": "2026-12-31T17:34:23Z"
+  "261228823": "2026-12-31T17:34:23Z",
+  "261228828": "2027-01-01T01:34:24Z"
  }
 }
