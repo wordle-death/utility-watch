@@ -4,14 +4,14 @@
   "270128952": {
    "cause": "We are investigating the cause of the outage.",
    "customer_hours_before_first_seen": 1.9,
-   "customer_hours_observed": 9.299444444444445,
+   "customer_hours_observed": 18.799444444444447,
    "customers": 38,
    "etr": null,
    "first_seen": "2027-01-02T00:04:43Z",
    "id": "270128952",
    "in_progress_first_seen": "2027-01-02T00:04:43Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T00:19:24Z",
+   "last_seen": "2027-01-02T00:34:24Z",
    "lat": 33.4096415034411,
    "lon": -111.9813756758785,
    "max_gap_minutes": 15,
@@ -29,7 +29,6 @@
   }
  },
  "logged_recent": {
-  "261228133": "2026-12-26T00:19:33Z",
   "261228135": "2026-12-26T01:49:40Z",
   "261228166": "2026-12-26T04:19:29Z",
   "261228170": "2026-12-26T13:19:39Z",
