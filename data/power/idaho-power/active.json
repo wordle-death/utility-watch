@@ -4,14 +4,14 @@
   "2700000087": {
    "cause": "Under Investigation",
    "customer_hours_before_first_seen": 84.0,
-   "customer_hours_observed": 68.57277777777777,
+   "customer_hours_observed": 125.82277777777777,
    "customers": 229,
    "etr": "2027-01-02T19:30:00Z",
    "first_seen": "2027-01-02T16:31:26Z",
    "id": "2700000087",
    "in_progress_first_seen": "2027-01-02T16:31:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T16:49:24Z",
+   "last_seen": "2027-01-02T17:04:24Z",
    "lat": 42.77484761,
    "lon": -114.88367319,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2700000089": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 358.5,
-   "customer_hours_observed": 369.51444444444445,
+   "customer_hours_observed": 678.0144444444445,
    "customers": 1234,
    "etr": "2027-01-02T20:00:00Z",
    "first_seen": "2027-01-02T16:31:26Z",
    "id": "2700000089",
    "in_progress_first_seen": "2027-01-02T16:31:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T16:49:24Z",
+   "last_seen": "2027-01-02T17:04:24Z",
    "lat": 43.77797029,
    "lon": -114.49361891,
    "max_gap_minutes": 15,
@@ -58,34 +58,6 @@
     "83340",
     "83353"
    ]
-  },
-  "2700000097": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 2.4,
-   "customer_hours_observed": 0.0,
-   "customers": 14,
-   "etr": "2027-01-02T19:30:00Z",
-   "first_seen": "2027-01-02T16:49:24Z",
-   "id": "2700000097",
-   "in_progress_first_seen": "2027-01-02T16:49:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T16:49:24Z",
-   "lat": 43.68292292,
-   "lon": -114.36655178,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 14,
-   "pending": false,
-   "places": [
-    "KETCHUM"
-   ],
-   "planned": false,
-   "start": "2027-01-02T16:38:54Z",
-   "start_basis": "reported",
-   "status": "Pending",
-   "zips": [
-    "83340"
-   ]
   }
  },
  "logged_recent": {
@@ -100,7 +72,6 @@
   "2600004703": "2026-12-30T16:49:29Z",
   "2600004934": "2026-12-26T21:19:29Z",
   "2600004942": "2026-12-26T18:04:30Z",
-  "2600004946": "2026-12-26T16:49:28Z",
   "2600004961": "2026-12-26T19:01:03Z",
   "2600004964": "2026-12-26T19:19:31Z",
   "2600004979": "2026-12-27T05:34:34Z",
@@ -201,6 +172,7 @@
   "2700000065": "2027-01-02T11:34:23Z",
   "2700000066": "2027-01-02T06:34:24Z",
   "2700000069": "2027-01-02T10:49:25Z",
-  "2700000077": "2027-01-02T16:19:33Z"
+  "2700000077": "2027-01-02T16:19:33Z",
+  "2700000097": "2027-01-02T17:04:24Z"
  }
 }
