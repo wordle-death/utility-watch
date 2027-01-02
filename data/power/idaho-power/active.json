@@ -4,14 +4,14 @@
   "2700000053": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 13.0,
+   "customer_hours_observed": 16.246388888888887,
    "customers": 13,
    "etr": "2027-01-02T05:00:00Z",
    "first_seen": "2027-01-01T23:49:25Z",
    "id": "2700000053",
    "in_progress_first_seen": "2027-01-01T23:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T00:49:25Z",
+   "last_seen": "2027-01-02T01:04:24Z",
    "lat": 42.56294054,
    "lon": -113.89487851,
    "max_gap_minutes": 15,
@@ -32,17 +32,17 @@
   "2700000054": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 13.4,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 17.73027777777778,
    "customers": 71,
    "etr": "2027-01-02T03:00:00Z",
    "first_seen": "2027-01-02T00:49:25Z",
    "id": "2700000054",
    "in_progress_first_seen": "2027-01-02T00:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T00:49:25Z",
+   "last_seen": "2027-01-02T01:04:24Z",
    "lat": 42.80379888,
    "lon": -112.41002601,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 71,
    "pending": false,
@@ -52,9 +52,37 @@
    "planned": false,
    "start": "2027-01-02T00:38:08Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83204"
+   ]
+  },
+  "2700000055": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 9.0,
+   "customer_hours_observed": 0.0,
+   "customers": 23,
+   "etr": "2027-01-02T02:30:00Z",
+   "first_seen": "2027-01-02T01:04:24Z",
+   "id": "2700000055",
+   "in_progress_first_seen": "2027-01-02T01:04:24Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-02T01:04:24Z",
+   "lat": 43.54175089,
+   "lon": -116.79935711,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 23,
+   "pending": false,
+   "places": [
+    "MARSING"
+   ],
+   "planned": false,
+   "start": "2027-01-02T00:40:56Z",
+   "start_basis": "reported",
+   "status": "On the Way",
+   "zips": [
+    "83639"
    ]
   }
  },
