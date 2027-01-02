@@ -4,51 +4,25 @@
   "270129023": {
    "cause": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
    "customer_hours_before_first_seen": 1.6,
-   "customer_hours_observed": 65.87333333333332,
-   "customers": 24,
+   "customer_hours_observed": 71.86666666666666,
+   "customers": 31,
    "etr": null,
    "first_seen": "2027-01-02T08:34:43Z",
    "id": "270129023",
    "in_progress_first_seen": "2027-01-02T08:34:43Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T11:19:24Z",
+   "last_seen": "2027-01-02T11:34:23Z",
    "lat": 33.522013875163054,
    "lon": -112.1024074365395,
    "max_gap_minutes": 15,
    "opened_pending": false,
-   "peak_customers": 24,
+   "peak_customers": 31,
    "pending": false,
    "places": [
     "N 23RD  AVE TO N 15TH  AVE AND W MARYLAND  AVE TO W MISSOURI  AVE"
    ],
    "planned": false,
    "start": "2027-01-02T08:30:44Z",
-   "start_basis": "reported",
-   "status": null,
-   "zips": []
-  },
-  "270129039": {
-   "cause": "We are investigating the cause of the outage.",
-   "customer_hours_before_first_seen": 154.0,
-   "customer_hours_observed": 838.5,
-   "customers": 1118,
-   "etr": null,
-   "first_seen": "2027-01-02T10:34:24Z",
-   "id": "270129039",
-   "in_progress_first_seen": "2027-01-02T10:34:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T11:19:24Z",
-   "lat": 33.54900685624385,
-   "lon": -112.240534232279,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 1118,
-   "pending": false,
-   "places": [
-    "N AGUA FRIA  FWY TO N 71ST  AVE AND W OLIVE  AVE TO W GLENDALE  AVE"
-   ],
-   "planned": false,
-   "start": "2027-01-02T10:26:08Z",
    "start_basis": "reported",
    "status": null,
    "zips": []
@@ -133,6 +107,7 @@
   "270128989": "2027-01-02T08:34:43Z",
   "270128990": "2027-01-02T08:34:43Z",
   "270128991": "2027-01-02T08:34:43Z",
-  "270129012": "2027-01-02T08:19:46Z"
+  "270129012": "2027-01-02T08:19:46Z",
+  "270129039": "2027-01-02T11:34:23Z"
  }
 }

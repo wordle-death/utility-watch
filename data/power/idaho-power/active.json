@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2700000065": {
-   "cause": "Equipment Issue",
-   "customer_hours_before_first_seen": 10.2,
-   "customer_hours_observed": 157.98999999999995,
-   "customers": 16,
-   "etr": "2027-01-02T12:00:00Z",
-   "first_seen": "2027-01-02T04:34:25Z",
-   "id": "2700000065",
-   "in_progress_first_seen": "2027-01-02T04:34:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T11:19:24Z",
-   "lat": 42.57752206,
-   "lon": -114.61035302,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 36,
-   "pending": false,
-   "places": [
-    "FILER"
-   ],
-   "planned": false,
-   "start": "2027-01-02T04:17:21Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83328"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
@@ -140,6 +111,7 @@
   "2700000055": "2027-01-02T02:31:23Z",
   "2700000060": "2027-01-02T02:04:24Z",
   "2700000061": "2027-01-02T03:49:23Z",
+  "2700000065": "2027-01-02T11:34:23Z",
   "2700000066": "2027-01-02T06:34:24Z",
   "2700000069": "2027-01-02T10:49:25Z"
  }
