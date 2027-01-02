@@ -1,35 +1,6 @@
 {
  "empty_streak": 0,
- "events": {
-  "2700000061": {
-   "cause": "Weather",
-   "customer_hours_before_first_seen": 3.8,
-   "customer_hours_observed": 25.005555555555553,
-   "customers": 20,
-   "etr": "2027-01-02T04:00:00Z",
-   "first_seen": "2027-01-02T02:19:23Z",
-   "id": "2700000061",
-   "in_progress_first_seen": "2027-01-02T02:19:23Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T03:34:24Z",
-   "lat": 43.41373995,
-   "lon": -116.7094451,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 20,
-   "pending": false,
-   "places": [
-    "MELBA"
-   ],
-   "planned": false,
-   "start": "2027-01-02T02:07:55Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83641"
-   ]
-  }
- },
+ "events": {},
  "logged_recent": {
   "2600003511": "2026-12-29T21:04:39Z",
   "2600003513": "2026-12-28T19:04:29Z",
@@ -139,6 +110,7 @@
   "2700000053": "2027-01-02T03:34:24Z",
   "2700000054": "2027-01-02T01:34:25Z",
   "2700000055": "2027-01-02T02:31:23Z",
-  "2700000060": "2027-01-02T02:04:24Z"
+  "2700000060": "2027-01-02T02:04:24Z",
+  "2700000061": "2027-01-02T03:49:23Z"
  }
 }
