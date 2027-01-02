@@ -4,14 +4,14 @@
   "2700000053": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 25.996388888888887,
+   "customer_hours_observed": 29.246388888888887,
    "customers": 13,
    "etr": "2027-01-02T05:00:00Z",
    "first_seen": "2027-01-01T23:49:25Z",
    "id": "2700000053",
    "in_progress_first_seen": "2027-01-01T23:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T01:49:24Z",
+   "last_seen": "2027-01-02T02:04:24Z",
    "lat": 42.56294054,
    "lon": -113.89487851,
    "max_gap_minutes": 15,
@@ -32,14 +32,14 @@
   "2700000055": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 9.0,
-   "customer_hours_observed": 17.25,
+   "customer_hours_observed": 23.0,
    "customers": 23,
    "etr": "2027-01-02T02:30:00Z",
    "first_seen": "2027-01-02T01:04:24Z",
    "id": "2700000055",
    "in_progress_first_seen": "2027-01-02T01:04:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T01:49:24Z",
+   "last_seen": "2027-01-02T02:04:24Z",
    "lat": 43.54175089,
    "lon": -116.79935711,
    "max_gap_minutes": 15,
@@ -55,34 +55,6 @@
    "status": "On-site",
    "zips": [
     "83639"
-   ]
-  },
-  "2700000060": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 15.8,
-   "customer_hours_observed": 23.98027777777778,
-   "customers": 71,
-   "etr": "2027-01-02T03:00:00Z",
-   "first_seen": "2027-01-02T01:19:25Z",
-   "id": "2700000060",
-   "in_progress_first_seen": "2027-01-02T01:19:25Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T01:49:24Z",
-   "lat": 42.8017043,
-   "lon": -112.40954657,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 71,
-   "pending": false,
-   "places": [
-    "POCATELLO"
-   ],
-   "planned": false,
-   "start": "2027-01-02T00:41:36Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83204"
    ]
   }
  },
@@ -192,6 +164,7 @@
   "2700000027": "2027-01-01T19:34:24Z",
   "2700000029": "2027-01-01T18:49:25Z",
   "2700000035": "2027-01-01T19:34:24Z",
-  "2700000054": "2027-01-02T01:34:25Z"
+  "2700000054": "2027-01-02T01:34:25Z",
+  "2700000060": "2027-01-02T02:04:24Z"
  }
 }
