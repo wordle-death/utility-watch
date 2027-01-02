@@ -4,14 +4,14 @@
   "2700000065": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 10.2,
-   "customer_hours_observed": 35.99,
+   "customer_hours_observed": 44.99,
    "customers": 36,
    "etr": "2027-01-02T08:00:00Z",
    "first_seen": "2027-01-02T04:34:25Z",
    "id": "2700000065",
    "in_progress_first_seen": "2027-01-02T04:34:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T05:34:24Z",
+   "last_seen": "2027-01-02T05:49:24Z",
    "lat": 42.57752206,
    "lon": -114.61035302,
    "max_gap_minutes": 15,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2027-01-02T04:17:21Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83328"
    ]
@@ -32,14 +32,14 @@
   "2700000066": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 32.1,
-   "customer_hours_observed": 58.52166666666666,
+   "customer_hours_observed": 78.02166666666666,
    "customers": 78,
    "etr": "2027-01-02T07:30:00Z",
    "first_seen": "2027-01-02T04:49:23Z",
    "id": "2700000066",
    "in_progress_first_seen": "2027-01-02T04:49:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T05:34:24Z",
+   "last_seen": "2027-01-02T05:49:24Z",
    "lat": 42.86550371,
    "lon": -112.47463517,
    "max_gap_minutes": 15,
