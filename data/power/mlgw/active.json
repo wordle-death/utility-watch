@@ -4,14 +4,14 @@
   "1550546": {
    "cause": null,
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 32.50277777777778,
+   "customer_hours_observed": 35.00277777777778,
    "customers": 10,
    "etr": null,
    "first_seen": "2027-01-02T09:04:24Z",
    "id": "1550546",
    "in_progress_first_seen": "2027-01-02T09:04:24Z",
    "kind": null,
-   "last_seen": "2027-01-02T12:19:25Z",
+   "last_seen": "2027-01-02T12:34:25Z",
    "lat": 35.15364,
    "lon": -89.9259,
    "max_gap_minutes": 15,
@@ -28,14 +28,14 @@
   "1550547": {
    "cause": null,
    "customer_hours_before_first_seen": 1.8,
-   "customer_hours_observed": 4.505,
+   "customer_hours_observed": 6.755,
    "customers": 9,
    "etr": null,
    "first_seen": "2027-01-02T11:49:23Z",
    "id": "1550547",
    "in_progress_first_seen": "2027-01-02T11:49:23Z",
    "kind": null,
-   "last_seen": "2027-01-02T12:19:25Z",
+   "last_seen": "2027-01-02T12:34:25Z",
    "lat": 35.09919,
    "lon": -90.04621,
    "max_gap_minutes": 15,
@@ -47,30 +47,6 @@
    "start": "2027-01-02T11:37:07Z",
    "start_basis": "reported",
    "status": "Trouble Shooter is determining repairs required",
-   "zips": []
-  },
-  "1550548": {
-   "cause": null,
-   "customer_hours_before_first_seen": 0.3,
-   "customer_hours_observed": 0.0,
-   "customers": 1,
-   "etr": null,
-   "first_seen": "2027-01-02T12:19:25Z",
-   "id": "1550548",
-   "in_progress_first_seen": "2027-01-02T12:19:25Z",
-   "kind": null,
-   "last_seen": "2027-01-02T12:19:25Z",
-   "lat": 35.07792,
-   "lon": -90.0325,
-   "max_gap_minutes": 0,
-   "opened_pending": false,
-   "peak_customers": 1,
-   "pending": false,
-   "places": [],
-   "planned": null,
-   "start": "2027-01-02T12:03:22Z",
-   "start_basis": "reported",
-   "status": "Customer Svc is working this single customer outage",
    "zips": []
   }
  },
@@ -487,6 +463,7 @@
   "1550545": "2027-01-02T03:04:39Z",
   "1550546#2": "2027-01-02T09:19:24Z",
   "1550546#3": "2027-01-02T09:19:24Z",
-  "1550546#4": "2027-01-02T09:19:24Z"
+  "1550546#4": "2027-01-02T09:19:24Z",
+  "1550548": "2027-01-02T12:34:25Z"
  }
 }
