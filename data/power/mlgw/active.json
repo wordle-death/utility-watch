@@ -4,14 +4,14 @@
   "1550546": {
    "cause": null,
    "customer_hours_before_first_seen": 1.2,
-   "customer_hours_observed": 7.499999999999999,
+   "customer_hours_observed": 10.002777777777776,
    "customers": 10,
    "etr": null,
    "first_seen": "2027-01-02T09:04:24Z",
    "id": "1550546",
    "in_progress_first_seen": "2027-01-02T09:04:24Z",
    "kind": null,
-   "last_seen": "2027-01-02T09:49:24Z",
+   "last_seen": "2027-01-02T10:04:25Z",
    "lat": 35.15364,
    "lon": -89.9259,
    "max_gap_minutes": 15,
@@ -22,7 +22,7 @@
    "planned": null,
    "start": "2027-01-02T08:56:59Z",
    "start_basis": "reported",
-   "status": "Trouble Shooter is determining repairs required",
+   "status": "Waiting for an available crew to perform repairs",
    "zips": []
   }
  },
