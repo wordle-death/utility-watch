@@ -2,16 +2,16 @@
  "empty_streak": 0,
  "events": {
   "2700000053": {
-   "cause": "Object In Line",
+   "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 9.74638888888889,
+   "customer_hours_observed": 13.0,
    "customers": 13,
-   "etr": "2027-01-02T03:30:00Z",
+   "etr": "2027-01-02T05:00:00Z",
    "first_seen": "2027-01-01T23:49:25Z",
    "id": "2700000053",
    "in_progress_first_seen": "2027-01-01T23:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T00:34:24Z",
+   "last_seen": "2027-01-02T00:49:25Z",
    "lat": 42.56294054,
    "lon": -113.89487851,
    "max_gap_minutes": 15,
@@ -24,9 +24,37 @@
    "planned": false,
    "start": "2027-01-01T23:34:30Z",
    "start_basis": "reported",
-   "status": "On the Way",
+   "status": "On-site",
    "zips": [
     "83336"
+   ]
+  },
+  "2700000054": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 13.4,
+   "customer_hours_observed": 0.0,
+   "customers": 71,
+   "etr": "2027-01-02T03:00:00Z",
+   "first_seen": "2027-01-02T00:49:25Z",
+   "id": "2700000054",
+   "in_progress_first_seen": "2027-01-02T00:49:25Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-02T00:49:25Z",
+   "lat": 42.80379888,
+   "lon": -112.41002601,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 71,
+   "pending": false,
+   "places": [
+    "POCATELLO"
+   ],
+   "planned": false,
+   "start": "2027-01-02T00:38:08Z",
+   "start_basis": "reported",
+   "status": "Assigned",
+   "zips": [
+    "83204"
    ]
   }
  },
