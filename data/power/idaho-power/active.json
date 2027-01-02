@@ -4,14 +4,14 @@
   "2700000053": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 29.246388888888887,
+   "customer_hours_observed": 32.492777777777775,
    "customers": 13,
    "etr": "2027-01-02T05:00:00Z",
    "first_seen": "2027-01-01T23:49:25Z",
    "id": "2700000053",
    "in_progress_first_seen": "2027-01-01T23:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T02:04:24Z",
+   "last_seen": "2027-01-02T02:19:23Z",
    "lat": 42.56294054,
    "lon": -113.89487851,
    "max_gap_minutes": 15,
@@ -30,16 +30,16 @@
    ]
   },
   "2700000055": {
-   "cause": "Weather",
+   "cause": "Object In Line",
    "customer_hours_before_first_seen": 9.0,
-   "customer_hours_observed": 23.0,
+   "customer_hours_observed": 28.74361111111111,
    "customers": 23,
    "etr": "2027-01-02T02:30:00Z",
    "first_seen": "2027-01-02T01:04:24Z",
    "id": "2700000055",
    "in_progress_first_seen": "2027-01-02T01:04:24Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T02:04:24Z",
+   "last_seen": "2027-01-02T02:19:23Z",
    "lat": 43.54175089,
    "lon": -116.79935711,
    "max_gap_minutes": 15,
@@ -55,6 +55,34 @@
    "status": "On-site",
    "zips": [
     "83639"
+   ]
+  },
+  "2700000061": {
+   "cause": "Weather",
+   "customer_hours_before_first_seen": 3.8,
+   "customer_hours_observed": 0.0,
+   "customers": 20,
+   "etr": "2027-01-02T04:00:00Z",
+   "first_seen": "2027-01-02T02:19:23Z",
+   "id": "2700000061",
+   "in_progress_first_seen": "2027-01-02T02:19:23Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-02T02:19:23Z",
+   "lat": 43.41373995,
+   "lon": -116.7094451,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 20,
+   "pending": false,
+   "places": [
+    "MELBA"
+   ],
+   "planned": false,
+   "start": "2027-01-02T02:07:55Z",
+   "start_basis": "reported",
+   "status": "Pending",
+   "zips": [
+    "83641"
    ]
   }
  },
