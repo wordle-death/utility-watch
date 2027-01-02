@@ -1,45 +1,17 @@
 {
  "empty_streak": 0,
  "events": {
-  "2700000087": {
-   "cause": "Under Investigation",
-   "customer_hours_before_first_seen": 84.0,
-   "customer_hours_observed": 183.2,
-   "customers": 145,
-   "etr": "2027-01-02T19:30:00Z",
-   "first_seen": "2027-01-02T16:31:26Z",
-   "id": "2700000087",
-   "in_progress_first_seen": "2027-01-02T16:31:26Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T17:19:26Z",
-   "lat": 42.77484761,
-   "lon": -114.88367319,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 229,
-   "pending": false,
-   "places": [
-    "HAGERMAN"
-   ],
-   "planned": false,
-   "start": "2027-01-02T16:09:26Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83332"
-   ]
-  },
   "2700000089": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 358.5,
-   "customer_hours_observed": 987.2,
+   "customer_hours_observed": 1295.7,
    "customers": 1234,
    "etr": "2027-01-02T20:00:00Z",
    "first_seen": "2027-01-02T16:31:26Z",
    "id": "2700000089",
    "in_progress_first_seen": "2027-01-02T16:31:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T17:19:26Z",
+   "last_seen": "2027-01-02T17:34:26Z",
    "lat": 43.77797029,
    "lon": -114.49361891,
    "max_gap_minutes": 15,
@@ -60,19 +32,19 @@
    ]
   },
   "2700000099": {
-   "cause": "Under Investigation",
+   "cause": "Weather",
    "customer_hours_before_first_seen": 245.3,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 151.0,
    "customers": 604,
-   "etr": "2027-01-02T20:00:00Z",
+   "etr": "2027-01-02T18:30:00Z",
    "first_seen": "2027-01-02T17:19:26Z",
    "id": "2700000099",
    "in_progress_first_seen": "2027-01-02T17:19:26Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T17:19:26Z",
+   "last_seen": "2027-01-02T17:34:26Z",
    "lat": 42.76597521,
    "lon": -114.68040868,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 604,
    "pending": false,
@@ -82,7 +54,7 @@
    "planned": false,
    "start": "2027-01-02T16:55:04Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83355"
    ]
@@ -201,6 +173,7 @@
   "2700000066": "2027-01-02T06:34:24Z",
   "2700000069": "2027-01-02T10:49:25Z",
   "2700000077": "2027-01-02T16:19:33Z",
+  "2700000087": "2027-01-02T17:34:26Z",
   "2700000097": "2027-01-02T17:04:24Z"
  }
 }
