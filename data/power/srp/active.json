@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "270128959": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 33.0,
+   "customer_hours_observed": 0.0,
+   "customers": 1825,
+   "etr": null,
+   "first_seen": "2027-01-02T05:19:23Z",
+   "id": "270128959",
+   "in_progress_first_seen": "2027-01-02T05:19:23Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-02T05:19:23Z",
+   "lat": 33.4465350866136,
+   "lon": -111.5453778492725,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 1825,
+   "pending": false,
+   "places": [
+    "N MERIDIAN  RD TO N APACHE  TRL AND UNKNOWN TO E JUNCTION  ST"
+   ],
+   "planned": false,
+   "start": "2027-01-02T05:18:18Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261228170": "2026-12-26T13:19:39Z",
   "261228170#2": "2026-12-26T13:19:39Z",
