@@ -4,14 +4,14 @@
   "2700000053": {
    "cause": "Equipment Issue",
    "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 32.492777777777775,
+   "customer_hours_observed": 35.092777777777776,
    "customers": 13,
    "etr": "2027-01-02T05:00:00Z",
    "first_seen": "2027-01-01T23:49:25Z",
    "id": "2700000053",
    "in_progress_first_seen": "2027-01-01T23:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T02:19:23Z",
+   "last_seen": "2027-01-02T02:31:23Z",
    "lat": 42.56294054,
    "lon": -113.89487851,
    "max_gap_minutes": 15,
@@ -29,48 +29,20 @@
     "83336"
    ]
   },
-  "2700000055": {
-   "cause": "Object In Line",
-   "customer_hours_before_first_seen": 9.0,
-   "customer_hours_observed": 28.74361111111111,
-   "customers": 23,
-   "etr": "2027-01-02T02:30:00Z",
-   "first_seen": "2027-01-02T01:04:24Z",
-   "id": "2700000055",
-   "in_progress_first_seen": "2027-01-02T01:04:24Z",
-   "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T02:19:23Z",
-   "lat": 43.54175089,
-   "lon": -116.79935711,
-   "max_gap_minutes": 15,
-   "opened_pending": false,
-   "peak_customers": 23,
-   "pending": false,
-   "places": [
-    "MARSING"
-   ],
-   "planned": false,
-   "start": "2027-01-02T00:40:56Z",
-   "start_basis": "reported",
-   "status": "On-site",
-   "zips": [
-    "83639"
-   ]
-  },
   "2700000061": {
    "cause": "Weather",
    "customer_hours_before_first_seen": 3.8,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 4.0,
    "customers": 20,
    "etr": "2027-01-02T04:00:00Z",
    "first_seen": "2027-01-02T02:19:23Z",
    "id": "2700000061",
    "in_progress_first_seen": "2027-01-02T02:19:23Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-02T02:19:23Z",
+   "last_seen": "2027-01-02T02:31:23Z",
    "lat": 43.41373995,
    "lon": -116.7094451,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 12,
    "opened_pending": false,
    "peak_customers": 20,
    "pending": false,
@@ -80,7 +52,7 @@
    "planned": false,
    "start": "2027-01-02T02:07:55Z",
    "start_basis": "reported",
-   "status": "Pending",
+   "status": "On the Way",
    "zips": [
     "83641"
    ]
@@ -193,6 +165,7 @@
   "2700000029": "2027-01-01T18:49:25Z",
   "2700000035": "2027-01-01T19:34:24Z",
   "2700000054": "2027-01-02T01:34:25Z",
+  "2700000055": "2027-01-02T02:31:23Z",
   "2700000060": "2027-01-02T02:04:24Z"
  }
 }
