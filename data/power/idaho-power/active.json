@@ -4,17 +4,17 @@
   "2700000053": {
    "cause": "Object In Line",
    "customer_hours_before_first_seen": 3.2,
-   "customer_hours_observed": 0.0,
+   "customer_hours_observed": 3.315,
    "customers": 13,
-   "etr": "2027-01-02T02:30:00Z",
+   "etr": "2027-01-02T03:30:00Z",
    "first_seen": "2027-01-01T23:49:25Z",
    "id": "2700000053",
    "in_progress_first_seen": "2027-01-01T23:49:25Z",
    "kind": "UNPLANNED",
-   "last_seen": "2027-01-01T23:49:25Z",
+   "last_seen": "2027-01-02T00:04:43Z",
    "lat": 42.56294054,
    "lon": -113.89487851,
-   "max_gap_minutes": 0,
+   "max_gap_minutes": 15,
    "opened_pending": false,
    "peak_customers": 13,
    "pending": false,
@@ -24,7 +24,7 @@
    "planned": false,
    "start": "2027-01-01T23:34:30Z",
    "start_basis": "reported",
-   "status": "Assigned",
+   "status": "On the Way",
    "zips": [
     "83336"
    ]

@@ -1,6 +1,33 @@
 {
  "empty_streak": 0,
- "events": {},
+ "events": {
+  "270128952": {
+   "cause": "We are investigating the cause of the outage.",
+   "customer_hours_before_first_seen": 1.9,
+   "customer_hours_observed": 0.0,
+   "customers": 38,
+   "etr": null,
+   "first_seen": "2027-01-02T00:04:43Z",
+   "id": "270128952",
+   "in_progress_first_seen": "2027-01-02T00:04:43Z",
+   "kind": "UNPLANNED",
+   "last_seen": "2027-01-02T00:04:43Z",
+   "lat": 33.4096415034411,
+   "lon": -111.9813756758785,
+   "max_gap_minutes": 0,
+   "opened_pending": false,
+   "peak_customers": 38,
+   "pending": false,
+   "places": [
+    "S 44TH  ST TO S 48TH  ST AND E ELWOOD  ST TO E BROADWAY  RD"
+   ],
+   "planned": false,
+   "start": "2027-01-02T00:01:40Z",
+   "start_basis": "reported",
+   "status": null,
+   "zips": []
+  }
+ },
  "logged_recent": {
   "261228133": "2026-12-26T00:19:33Z",
   "261228135": "2026-12-26T01:49:40Z",
